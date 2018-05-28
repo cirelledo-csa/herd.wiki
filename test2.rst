@@ -19,20 +19,3 @@ Welcome to the Herd project.
         * verb - to form a group or move as a group
 
         .. _Herd: https://www.merriam-webster.com/dictionary/herd
-
-.. toctree::
-   :maxdepth: 2
-   :caption: Contents:
-
-   intro
-   aws
-   dunno
-
-
-
-Indices and tables
-==================
-
-* :ref:`genindex`
-* :ref:`modindex`
-* :ref:`search`
