@@ -5,15 +5,15 @@ Amazon Web Services (AWS_) is a global compute services provider
 
     .. _AWS: https://aws.amazon.com/
 
-How
----
+Want to be a good rancher?
+--------------------------
 
 We should adhere to the WellArchitected_ frame work provided by AWS.
 
     .. _WellArchitected: https://aws.amazon.com/architecture/well-architected/
 
-Where
------
+Where do we graze our cattle?
+-----------------------------
 
 AWS has Regions_ distributed across the globe. Our default region is us-west-2
 (oregon) because it's cheap and fast. us-east-1 is our second choice because it
@@ -22,8 +22,8 @@ availibility zones within a region for durability of applications.
 
     .. _Regions: https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Concepts.RegionsAndAvailabilityZones.html
 
-What
-----
+How do we protect the herd?
+---------------------------
 
 .. note:: EVERYTHING is code!   Say it again! EVERYTHING is code!
 
@@ -41,9 +41,9 @@ Developer Tools
     .. _Codepipeline: https://aws.amazon.com/codepipeline/
     .. _Codebuild: https://aws.amazon.com/codebuild/
 
-  * Use the online AWS ide service Cloud9_
+  * Use the online AWS ide service cloud9_
 
-    .. _Cloud9: https://aws.amazon.com/cloud9/
+    .. _cloud9: https://aws.amazon.com/cloud9/
 
 Management
 ^^^^^^^^^^
@@ -56,7 +56,10 @@ Management
 
       * A few things can not be created via cft, but most everything can
 
-        * use python/boto for these exceptions
+        * use python boto_ or awscli_ for these exceptions
+
+        .. _boto: https://github.com/boto/boto
+        .. _awscli: https://aws.amazon.com/cli/
 
     * Use python code to create cft with Troposphere_
 
