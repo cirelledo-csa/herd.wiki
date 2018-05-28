@@ -1,36 +1,46 @@
-Question, possible answers
+Questions, possible answers
 ==========================
 
-  * How do we enable anyone to be make recommendations, feature requests,
-    requirements, criticisms, etc and incorporate them into the road map for
-    cloud first applications ?
+  * How do we enable incorporate recommendations, feature requests,
+    requirements, criticisms, etc into the road map for cloud first
+    applications?
     
-    * github has an [issues](https://github.com/ucopacme/herd/issues) page
+    * use github issues_ 
+
+      .. _issues: https://github.com/ucopacme/herd/issues
+
+  * How do we track, prioritize and work on issues?
+
+    * use github projects_ 
+
+      .. _projects: https://github.com/ucopacme/herd/projects
+
+  * How do we control what code is incorporated into our cloud first code base?
+
+    * use github PullRequests_
+
+      .. _PullRequests: https://github.com/ucopacme/herd/pulls
+
+  * How do we document our evolving cloud first practices?
+
+    * use github wiki_
+
+      .. _wiki: https://github.com/ucopacme/herd/wiki
 
   * Can we use agile methodology to deliver the services we require for cloud
     first applications?
 
     * Let's try
 
-  * How do we track, prioritize and work on issues?
+  * Who is allowed to contribute?
 
-    * github has projects [issues](https://github.com/ucopacme/herd/projects)
-      page
+    * Any ucop employee
 
   * Will there be a core team responsible for building foundational services in
     aws?
 
-    * hope so
+    * Hope so
 
   * Will we observe the two pizza rule? one pizza?
 
     * pizza eating throughput should be proportional to technical skills 
-
-  * How do we control what code is incorporated into our cloud first code base?
-
-    * github allows you to use
-      [pull requests](https://github.com/ucopacme/herd/pulls)
-
-  * How do we document our evolving cloud first practices?
-
-    * use a [wiki](https://github.com/ucopacme/herd/wiki)
