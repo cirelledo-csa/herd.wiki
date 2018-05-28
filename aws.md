@@ -2,7 +2,7 @@ aws details here
 Amazon Web Services
 ===================
 
-Amazon Web Services [AWS](https://aws.amazon.com/) is a global compute services provider
+[Amazon Web Services](https://aws.amazon.com/) is a global compute services provider
 
     .. _AWS: https://aws.amazon.com/
 
