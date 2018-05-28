@@ -1,17 +1,14 @@
-aws details here
 Amazon Web Services
 ===================
 
-[Amazon Web Services](https://aws.amazon.com/) is a global compute services provider
+[AWS](https://aws.amazon.com/) is a global compute services provider
 
-    .. _AWS: https://aws.amazon.com/
 
 How
 ---
 
-We should adhere to the WellArchitected_ frame work provided by AWS.
-
-    .. _WellArchitected: https://aws.amazon.com/architecture/well-architected/
+Use the [Well Architected framework] (https://aws.amazon.com/architecture/well-architected/)
+provided by AWS.
 
 Where
 -----
