@@ -7,7 +7,7 @@ Amazon Web Services
 How
 ---
 
-Use the [Well Architected framework] (https://aws.amazon.com/architecture/well-architected/)
+Use the [Well Architected framework](https://aws.amazon.com/architecture/well-architected/)
 provided by AWS.
 
 Where
