@@ -1,9 +1,8 @@
 Questions, possible answers
 ==========================
 
-  * How do we enable incorporate recommendations, feature requests,
-    requirements, criticisms, etc into the road map for cloud first
-    applications?
+  * How do we incorporate recommendations, feature requests, requirements,
+    criticisms, etc into the road map for cloud first applications?
     
     * use github issues_ 
 

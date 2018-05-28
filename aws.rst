@@ -5,8 +5,8 @@ Amazon Web Services (AWS_) is a global compute services provider
 
     .. _AWS: https://aws.amazon.com/
 
-Want to be a good rancher?
---------------------------
+Want to be a good AWS rancher?
+------------------------------
 
 Respect the WellArchitected_ frame work provided by AWS.
 
