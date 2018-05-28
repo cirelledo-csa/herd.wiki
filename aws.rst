@@ -8,7 +8,7 @@ Amazon Web Services (AWS_) is a global compute services provider
 Want to be a good rancher?
 --------------------------
 
-We should adhere to the WellArchitected_ frame work provided by AWS.
+Respect the WellArchitected_ frame work provided by AWS.
 
     .. _WellArchitected: https://aws.amazon.com/architecture/well-architected/
 
