@@ -8,19 +8,19 @@ Amazon Web Services (AWS_) is a global compute services provider
 Want to be a good AWS rancher?
 ------------------------------
 
-Respect the WellArchitected_ frame work provided by AWS.
+Respect the wellArchitected_ frame work provided by AWS.
 
-    .. _WellArchitected: https://aws.amazon.com/architecture/well-architected/
+    .. _wellArchitected: https://aws.amazon.com/architecture/well-architected/
 
 Where do we graze our cattle?
 -----------------------------
 
-AWS has Regions_ distributed across the globe. Our default region is us-west-2
+AWS has regions_ distributed across the globe. Our default region is us-west-2
 (oregon) because it's cheap and fast. us-east-1 is our second choice because it
 always has the services running in us-west-2. We typically try to use all
 availibility zones within a region for durability of applications.
 
-    .. _Regions: https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Concepts.RegionsAndAvailabilityZones.html
+    .. _regions: https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Concepts.RegionsAndAvailabilityZones.html
 
 How do we protect the herd?
 ---------------------------
@@ -30,16 +30,17 @@ How do we protect the herd?
 Developer Tools
 ^^^^^^^^^^^^^^^
 
-  * Use the Codecommit_ Git_ service provided by AWS 
+  * Use the codecommit_ git_ service provided by AWS  or github_
 
-    .. _Codecommit: https://aws.amazon.com/codecommit/
-    .. _Git: https://git-scm.com/
+    .. _codecommit: https://aws.amazon.com/codecommit/
+    .. _git: https://git-scm.com/
+    .. _github: https://github.com/
 
   * Use the native AWS continuous integration continuous delivery services
-    Codepipeline_ and Codebuild_
+    codepipeline_ and codebuild_
 
-    .. _Codepipeline: https://aws.amazon.com/codepipeline/
-    .. _Codebuild: https://aws.amazon.com/codebuild/
+    .. _codepipeline: https://aws.amazon.com/codepipeline/
+    .. _codebuild: https://aws.amazon.com/codebuild/
 
   * Use the online AWS ide service cloud9_
 
@@ -48,11 +49,11 @@ Developer Tools
 Management
 ^^^^^^^^^^
 
-  * Use the free Cloudformation_ service provided by AWS 
+  * Use the free cloudformation_ service provided by AWS 
 
-  .. _Cloudformation: https://aws.amazon.com/cloudformation/
+  .. _cloudformation: https://aws.amazon.com/cloudformation/
 
-    * Cloudformation templates (cft) build aws infrastructure as stacks
+    * cloudformation templates (cft) build aws infrastructure as stacks
 
       * A few things can not be created via cft, but most everything can
 
@@ -61,51 +62,54 @@ Management
         .. _boto: https://github.com/boto/boto
         .. _awscli: https://aws.amazon.com/cli/
 
-    * Use python code to create cft with Troposphere_
+    * Use python code to create cft with troposphere_
 
-    .. _Troposphere: https://github.com/cloudtools/troposphere
+    .. _troposphere: https://github.com/cloudtools/troposphere
 
-    * Use python code to orchestrate cft creation and deployment with Sceptre_
+    * Use python code to orchestrate cft creation and deployment with sceptre_
 
-    .. _Sceptre: https://sceptre.cloudreach.com/latest/docs/index.html
+    .. _sceptre: https://sceptre.cloudreach.com/latest/docs/index.html
 
     * Cloudformation stacks should have useful outputs
 
-  * Log all AWS api calls with AWS service Cloudtrail_
+  * Log all AWS api calls with AWS service cloudtrail_
 
-    .. _Cloudtrail: https://aws.amazon.com/cloudtrail/
+    .. _cloudtrail: https://aws.amazon.com/cloudtrail/
 
-  * If it moves log it! Log everything to AWS service Cloudwatch_ or S3_
+  * If it moves log it! Log everything to AWS service cloudwatch_ or s3_
 
-    .. _Cloudwatch: https://aws.amazon.com/cloudwatch/
-    .. _S3: https://aws.amazon.com/s3/
+    .. _cloudwatch: https://aws.amazon.com/cloudwatch/
+    .. _s3: https://aws.amazon.com/s3/
 
   * Record and enforce configuration state in each AWS region with the AWS
-    service Config_
+    service config_
 
-    .. _Config: https://aws.amazon.com/config/
+    .. _config: https://aws.amazon.com/config/
 
-  * Create accounts within AWS service Organizations_ and use
+  * Create accounts within AWS service organizations_ and use
     ServiceControlPolicies_ to limit services as needed
 
-    .. _Organizations: https://aws.amazon.com/organizations/
+    .. _organizations: https://aws.amazon.com/organizations/
     .. _ServiceControlPolicies: https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_about-scps.html
 
-  * Use SystemsManager_ AWS service to manage all ec2 instances
+  * Use systemsManager_ AWS service to manage all ec2 instances
+    
+    .. note:: this can also be used for on prem vms!
 
-    .. _SystemsManager: https://aws.amazon.com/systems-manager/
+    .. _systemsManager: https://aws.amazon.com/systems-manager/
+
 
 Networking
 ^^^^^^^^^^
 
 
-  * Record network traffic in every VPC with the AWS service Flowlogs_
+  * Record network traffic in every VPC with the AWS service flowlogs_
 
-    .. _Flowlogs: https://docs.aws.amazon.com/AmazonVPC/latest/UserGuide/flow-logs.html
+    .. _flowlogs: https://docs.aws.amazon.com/AmazonVPC/latest/UserGuide/flow-logs.html
 
-  * use AWS DNS service Route53_
+  * use AWS DNS service route53_
 
-  .. _Route53: https://aws.amazon.com/route53/
+  .. _route53: https://aws.amazon.com/route53/
 
     * ucop-its account contains the nameserver records for devops.ucop.edu and
       universityofcalifornia.devops.ucop.edu
@@ -125,17 +129,17 @@ Use native AWS security, identity and compiance services:
     .. _SecretsManager: https://aws.amazon.com/secrets-manager/
 
   * Analyse cloudtrail, network traffic and DNS activity with the AWS service
-    Guardduty_
+    guardduty_
 
-    .. _Guardduty: https://aws.amazon.com/guardduty/
+    .. _guardduty: https://aws.amazon.com/guardduty/
 
-  * Scan ec2 instances with AWS service Inspector_
+  * Scan ec2 instances with AWS service inspector_
 
-    .. _Inspector: https://aws.amazon.com/inspector/
+    .. _inspector: https://aws.amazon.com/inspector/
 
-  * Scan s3 contents with Macie_
+  * Scan s3 contents with macie_
 
-    .. _Macie: https://aws.amazon.com/macie/
+    .. _macie: https://aws.amazon.com/macie/
 
   * Access to AWS should use AWS SingleSignOn_ service based on our corporate
     Active Directory service using IdentityFederation_
