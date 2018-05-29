@@ -49,7 +49,8 @@ Developer Tools
 Management
 ^^^^^^^^^^
 
-  * Use the free cloudformation_ service provided by AWS 
+  * Use the free cloudformation_ service provided by AWS to build AWS
+    infrastructure 
 
   .. _cloudformation: https://aws.amazon.com/cloudformation/
 
@@ -70,7 +71,7 @@ Management
 
     .. _sceptre: https://sceptre.cloudreach.com/latest/docs/index.html
 
-    * Cloudformation stacks should have useful outputs
+    * cloudformation stacks should have useful outputs
 
   * Log all AWS api calls with AWS service cloudtrail_
 
