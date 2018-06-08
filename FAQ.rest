@@ -10,7 +10,7 @@ How do we get anything done?
           .. note:: everything is code, your deliverables should be code.
 
       * shorter sprints have too much overhead, longer sprints are... too long
-      * daily 10 minute standups for all sprint team members: tribal peer pressure is an effective motivator
+      * daily 10 minute standups for all sprint team members: tribal peer pressure is an effective motivator. In person olde fashioned analog communication is surprisingly effective.
       * rinse and repeat until projects are done
 
 How do we know who is doing what?
