@@ -1,0 +1,43 @@
+Questions, possible answers
+==========================
+
+How do we get anything done? 
+
+    * Do everything in two week sprints with teams of 3-6 people
+
+      * allocate an hour with all sprint team members to plan each two week sprint and commit to your deliverables
+
+        * hint: everything is code, your deliverables should be code.
+
+      * shorter sprints have too much overhead, longer sprints are... too long
+      * daily 10 minute standups for all sprint team members: tribal peer pressure is an effective motivator
+      * rinse and repeat until projects are done
+
+How do we know who is doing what?
+
+    * Use github as collaboration tool (you're looking at it right now!)
+
+How do we incorporate recommendations, feature requests, requirements, criticisms, etc into the road map for cloud first applications?
+    
+    * use github issues_ 
+
+      .. _issues: https://github.com/ucopacme/herd/issues
+
+How do we track, prioritize and work on issues?
+
+    * use github projects_ 
+
+      .. _projects: https://github.com/ucopacme/herd/projects
+
+How do we control what code is incorporated into our cloud first code base?
+
+    * use github PullRequests_
+
+      .. _PullRequests: https://github.com/ucopacme/herd/pulls
+
+How do we document our evolving cloud first practices?
+
+    * use github wiki_
+
+      .. _wiki: https://github.com/ucopacme/herd/wiki
+
