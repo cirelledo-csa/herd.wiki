@@ -5,9 +5,9 @@ How do we get anything done?
 
     * Do everything in two week sprints with teams of 3-6 people
 
-      * allocate an hour with all sprint team members to plan each two week sprint and commit to your deliverables
+      * start and end each sprint cycle with an hour long meeting that is half autopsy of the completed sprint, half planning session for the next sprint. Make sure your deliverables are well defined and you have the resources to complete your sprint. Time is a resource.
 
-        * hint: everything is code, your deliverables should be code.
+          .. note:: everything is code, your deliverables should be code.
 
       * shorter sprints have too much overhead, longer sprints are... too long
       * daily 10 minute standups for all sprint team members: tribal peer pressure is an effective motivator
