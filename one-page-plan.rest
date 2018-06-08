@@ -1,0 +1,7 @@
+Do everything in two week sprints with teams of 3-6 people
+  * shorter sprint have too much overhead, longer sprints are... too long
+  * daily 10 minute standups for all sprint team members: tribal peer pressure is an effective motivator
+
+Use github as collaboration tool
+  * everything is code!
+  * 
