@@ -3,7 +3,7 @@ Amazon Web Services
 
 Amazon Web Services (AWS_) is a global compute services provider
 
-    .. _AWS: https://aws.amazon.com/
+    .. _AWS: https://docs.aws.amazon.com/cli/latest/reference/index.html?highlight=services%20list
 
 Want to be a good AWS rancher?
 ------------------------------
