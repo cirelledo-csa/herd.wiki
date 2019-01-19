@@ -23,18 +23,18 @@ Always use the native AWS services unless there is a compelling
 technical reason not to. ~~This is how we're used to running this~~ is not a
 compelling technical reason. Some examples are:
 
-  * use [AWS RDS](https://aws.amazon.com/rds/) instead of deploying a database on ec2
+  * use [AWS RDS](https://aws.amazon.com/rds/) instead of deploying a database on ec2.
 
-  * use [AWS developer tools](https://docs.aws.amazon.com/aws-technical-content/latest/aws-overview/developer-tools.html) tools for CI/CD
+  * use [AWS developer tools](https://docs.aws.amazon.com/aws-technical-content/latest/aws-overview/developer-tools.html) tools for CI/CD.
 
-  * use [AWS directory service](https://aws.amazon.com/directoryservice/) instead of deploying ldap on ec2
+  * use [AWS directory service](https://aws.amazon.com/directoryservice/) instead of deploying ldap on ec2.
 
 
 ## Want to be a good AWS rancher?
 
   * Respect the [well architected](https://aws.amazon.com/architecture/well-architected/) frame work provided by AWS.
 
-  *  Cattle not Pets.
+  * Cattle not Pets aka [Immutable Cattle](https://martinfowler.com/bliki/ImmutableServer.html).
 
   * Treat infrastructure like it's software.
 
@@ -57,8 +57,10 @@ AWS is thoroughly [documented](https://docs.aws.amazon.com/index.html#lang/en_us
 
   * Don't be shy about asking for advice.
 
-    * Ask your peers 
-    * Ask AWS for advice
+    * Ask your peers.
+
+    * Ask AWS for advice.
+
     * Second opinions can be of great help.
 
 
@@ -70,14 +72,14 @@ AWS is thoroughly [documented](https://docs.aws.amazon.com/index.html#lang/en_us
 #### Infrastructure as code
 
   * Deploy all [AWS services](https://aws.amazon.com/) using
-  [CloudFormation Service](https://aws.amazon.com/cloudformation/). You read
+  [CloudFormation service](https://aws.amazon.com/cloudformation/). You read
   that right, use a service to deploy a service! This can lead to the
   interesting situation of using a service to deploy itself resulting in nested
   CloudFormation stacks.
 
   *  A few things can not be created via cloudformation, but most everything can
 
-        * use [awscli](https://aws.amazon.com/cli/) for these exceptions
+        * use [awscli](https://aws.amazon.com/cli/) for these exceptions.
 
 
   * Use python to create cloudformtion:
@@ -103,7 +105,7 @@ AWS is thoroughly [documented](https://docs.aws.amazon.com/index.html#lang/en_us
 
  * Create accounts within [AWS organizations service](https://aws.amazon.com/organizations/) and use
  [ServiceControlPolicies](https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_about-scps.html)
- to limit services as needed
+ to limit services as needed.
 
 #### Logging
 
@@ -115,13 +117,13 @@ AWS is thoroughly [documented](https://docs.aws.amazon.com/index.html#lang/en_us
 
  * Log all AWS api calls in all regions of all accounts to an S3 bucket with [AWS cloudtrail service](https://aws.amazon.com/cloudtrail/)
 
-   * you can replicate cloudtrail to multiple buckets if needed
-   * enforce cloudtrail checksum so you know the veracity of the logs
+   * you can replicate cloudtrail to multiple buckets if needed.
+   * enforce cloudtrail checksum so you know the veracity of the logs.
    
 #### Configuration
 
  * Record and enforce configuration state in each AWS region with the 
- [AWS config service](https://aws.amazon.com/config/)
+ [AWS config service](https://aws.amazon.com/config/).
 
  * Use [systemsManager](https://aws.amazon.com/systems-manager/) AWS service to manage all ec2 instances ** this can also be used for on prem vms! **
 
@@ -141,11 +143,11 @@ Use native AWS security, identity and compiance services:
 
  * Store secrets in [AWS SecretsManager service](https://aws.amazon.com/secrets-manager/)
 
- * Analyse cloudtrail, network traffic and DNS activity with the AWS  service [guardduty](https://aws.amazon.com/guardduty/)
+ * Analyse cloudtrail, network traffic and DNS activity with the [AWS guardduty service](https://aws.amazon.com/guardduty/)
 
  * Consult the [AWS trusted advisor service](https://aws.amazon.com/premiumsupport/technology/trusted-advisor/)
 
- * Scan ec2 instances with [AWS service inspector](https://aws.amazon.com/inspector/)
+ * Scan ec2 instances with [AWS inspector service](https://aws.amazon.com/inspector/)
 
  * Scan s3 contents with [macie](https://aws.amazon.com/macie/)
 
@@ -160,4 +162,4 @@ corporate Active Directory service using [IdentityFederation](https://aws.amazon
    * Production applications will have dedicated certs created for $your_app.ucop.edu
 
    
- * Encrypt everything using [AWS Key Management Service](https://aws.amazon.com/kms/)
+ * Encrypt everything using [AWS Key Management service](https://aws.amazon.com/kms/)
