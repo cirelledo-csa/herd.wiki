@@ -1,0 +1,164 @@
+
+# Amazon Web Services
+
+
+Amazon Web Services [AWS](https://aws.amazon.com/) is a global compute services provider
+
+## Why use AWS Services?
+
+ Because they are services! Generally any Amazon service that provides
+ the technical requirements you need will probably be better than
+ anything you build for reasons of:
+
+  * availability
+  * capability
+  * consistency
+  * convenience
+  * cost
+  * full stack integration
+  * scale
+  * standing on the shoulders of giants
+
+Always use the native AWS services unless there is a compelling
+technical reason not to. ~~This is how we're used to running this~~ is not a
+compelling technical reason. Some examples are:
+
+  * use [AWS RDS](https://aws.amazon.com/rds/) instead of deploying a database on ec2
+
+  * use [AWS developer tools](https://docs.aws.amazon.com/aws-technical-content/latest/aws-overview/developer-tools.html) tools for CI/CD
+
+  * use [AWS directory service](https://aws.amazon.com/directoryservice/) instead of deploying ldap on ec2
+
+
+## Want to be a good AWS rancher?
+
+  * Respect the [well architected](https://aws.amazon.com/architecture/well-architected/) frame work provided by AWS.
+
+  *  Cattle not Pets.
+
+  * Treat infrastructure like it's software.
+
+  * Don't rely on static resources.
+
+## Where do we graze our cattle?
+
+AWS has [regions](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Concepts.RegionsAndAvailabilityZones.html)
+distributed across the globe. Our default region is us-west-2 (oregon) because
+it's cheap and fast. us-east-1 always has the services running in us-west-2.  
+us-east-2 is probably also ok for DR. We typically try to use all
+availability zones within a region for durability of applications.
+
+
+### Herd Management
+
+#### RTFM
+
+AWS is thoroughly [documented](https://docs.aws.amazon.com/index.html#lang/en_us)
+
+  * Don't be shy about asking for advice.
+
+    * Ask your peers 
+    * Ask AWS for advice
+    * Second opinions can be of great help.
+
+
+  * Don't assume you know everything about AWS Services.
+
+    * There are too many and they continue to grow in breadth and depth with surprising new features.
+
+
+#### Infrastructure as code
+
+  * Deploy all [AWS services](https://aws.amazon.com/) using
+  [CloudFormation Service](https://aws.amazon.com/cloudformation/). You read
+  that right, use a service to deploy a service! This can lead to the
+  interesting situation of using a service to deploy itself resulting in nested
+  CloudFormation stacks.
+
+  *  A few things can not be created via cloudformation, but most everything can
+
+        * use [awscli](https://aws.amazon.com/cli/) for these exceptions
+
+
+  * Use python to create cloudformtion:
+
+    * [troposphere](https://github.com/cloudtools/troposphere)
+    * [aws cdk](https://github.com/awslabs/aws-cdk)
+
+
+  * Use python code to orchestrate cloudformaton creation and deployment:
+
+    * [sceptre](https://sceptre.cloudreach.com/latest/docs/index.html)
+    * [aws cdk](https://github.com/awslabs/aws-cdk)
+
+
+  * cloudformation stacks should have useful outputs
+
+  * Store your cloudformation code in [git](https://git-scm.com/), eg:
+
+    * [codecommit](https://aws.amazon.com/codecommit/)
+    * [github](https://github.com/)
+
+
+ * Log all AWS api calls in all regions of all accounts to an S3 bucket with [AWS cloudtrail service](https://aws.amazon.com/cloudtrail/)
+
+   * you can replicate to multiple buckets
+   * enforce checksum so you know the veracity of the logs
+
+
+#### Logging
+
+ * If it moves log it! Log everything to AWS an service:
+
+   * [cloudwatch](https://aws.amazon.com/cloudwatch/)  
+   * [s3](https://aws.amazon.com/s3/)
+   
+#### Configuration
+
+ * Record and enforce configuration state in each AWS region with the 
+ [AWS config service](https://aws.amazon.com/config/)
+
+#### Accounts
+
+ * Create accounts within [AWS organizations service](https://aws.amazon.com/organizations/) and use
+ [ServiceControlPolicies](https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_about-scps.html)
+ to limit services as needed
+
+ * Use [systemsManager](https://aws.amazon.com/systems-manager/) AWS service to manage all ec2 instances ** this can also be used for on prem vms! **
+
+### Networking
+
+ * Record network traffic in every VPC with the [AWS flowlogs service](https://docs.aws.amazon.com/AmazonVPC/latest/UserGuide/flow-logs.html)
+
+ * use [AWS DNS route53 service](https://aws.amazon.com/route53/)
+
+ * run non production version of applications in non production accounts
+
+ * use [AWS vpcs](https://aws.amazon.com/vpc/) to isolate applications
+
+### Security, Identity & Compliance
+
+Use native AWS security, identity and compiance services:
+
+ * Store secrets in [AWS SecretsManager service](https://aws.amazon.com/secrets-manager/)
+
+ * Analyse cloudtrail, network traffic and DNS activity with the AWS  service [guardduty](https://aws.amazon.com/guardduty/)
+
+ * Consult the [AWS trusted advisor service](https://aws.amazon.com/premiumsupport/technology/trusted-advisor/)
+
+ * Scan ec2 instances with [AWS service inspector](https://aws.amazon.com/inspector/)
+
+ * Scan s3 contents with [macie](https://aws.amazon.com/macie/)
+
+ * Access to AWS should use [AWS SingleSignOn service](https://aws.amazon.com/single-sign-on/) based on our
+corporate Active Directory service using [IdentityFederation](https://aws.amazon.com/identity/federation/)
+
+ * Use the native [AWS CertificateManager service](https://aws.amazon.com/certificate-manager/) for public and
+ private certs
+
+   * Non production application endpoints are allowed to use internal wildcard certificates
+   
+   * Production applications will have dedicated certs created for $your_app.ucop.edu
+
+   
+ * Encrypt everything using [AWS Key Management Service](https://aws.amazon.com/kms/)
