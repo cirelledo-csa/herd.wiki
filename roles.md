@@ -8,8 +8,9 @@
     * program development
 
 
-  * Collaboration with development and operations teams to adopt [organizational standards and best practices](cf https://aws.amazon.com/blogs/apn/the-5-pillars-of-the-aws-well-architected-framework/) 
-for managing existing and new workloads in AWS. 
+  * Collaboration with development and operations teams for managing existing
+  and new workloads in AWS using
+  [organizational standards and best practices](https://aws.amazon.com/blogs/apn/the-5-pillars-of-the-aws-well-architected-framework/) 
 
 
   * Teaching and promoting the adoption of: 
