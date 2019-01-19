@@ -99,12 +99,11 @@ AWS is thoroughly [documented](https://docs.aws.amazon.com/index.html#lang/en_us
     * [codecommit](https://aws.amazon.com/codecommit/)
     * [github](https://github.com/)
 
+#### Accounts
 
- * Log all AWS api calls in all regions of all accounts to an S3 bucket with [AWS cloudtrail service](https://aws.amazon.com/cloudtrail/)
-
-   * you can replicate to multiple buckets
-   * enforce checksum so you know the veracity of the logs
-
+ * Create accounts within [AWS organizations service](https://aws.amazon.com/organizations/) and use
+ [ServiceControlPolicies](https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_about-scps.html)
+ to limit services as needed
 
 #### Logging
 
@@ -112,17 +111,17 @@ AWS is thoroughly [documented](https://docs.aws.amazon.com/index.html#lang/en_us
 
    * [cloudwatch](https://aws.amazon.com/cloudwatch/)  
    * [s3](https://aws.amazon.com/s3/)
+
+
+ * Log all AWS api calls in all regions of all accounts to an S3 bucket with [AWS cloudtrail service](https://aws.amazon.com/cloudtrail/)
+
+   * you can replicate cloudtrail to multiple buckets if needed
+   * enforce cloudtrail checksum so you know the veracity of the logs
    
 #### Configuration
 
  * Record and enforce configuration state in each AWS region with the 
  [AWS config service](https://aws.amazon.com/config/)
-
-#### Accounts
-
- * Create accounts within [AWS organizations service](https://aws.amazon.com/organizations/) and use
- [ServiceControlPolicies](https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_about-scps.html)
- to limit services as needed
 
  * Use [systemsManager](https://aws.amazon.com/systems-manager/) AWS service to manage all ec2 instances ** this can also be used for on prem vms! **
 
