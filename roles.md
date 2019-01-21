@@ -1,4 +1,4 @@
-# AWS Cloud Solutions Architect aka devops cloud services evangelist 
+# AWS Cloud Solutions Architect aka fullstack devops cloud services evangelist 
 
   * Collaboration with architecture colleagues in the formulation of AWS:
 
