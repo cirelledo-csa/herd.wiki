@@ -1,4 +1,6 @@
 
+# THIS IS A DRAFT!
+
 # Amazon Web Services
 
 
@@ -140,6 +142,13 @@ AWS is thoroughly [documented](https://docs.aws.amazon.com/index.html#lang/en_us
 ### Security, Identity & Compliance
 
 Use native AWS security, identity and compiance services:
+
+ * mfa protection for everything (as much as possible)
+
+    * root mfa protection with a hardware token stored in a secure locked
+      location
+
+    * mfa protection for all assumed roles used by humans
 
  * Store secrets in [AWS SecretsManager service](https://aws.amazon.com/secrets-manager/)
 
