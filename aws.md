@@ -105,9 +105,26 @@ AWS is thoroughly [documented](https://docs.aws.amazon.com/index.html#lang/en_us
 
 #### Accounts
 
- * Create accounts within [AWS organizations service](https://aws.amazon.com/organizations/) and use
+ * Create accounts within [AWS Organizations Service](https://aws.amazon.com/organizations/) and use
  [ServiceControlPolicies](https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_about-scps.html)
  to limit services as needed.
+
+ * create a shared services account(s) for core functions like AD.
+
+   * which account hosts shared services?
+
+ * run non production version of applications in non production accounts
+
+ * only run production version of applications in production accounts
+
+   * restrict access to production accounts as much as possible
+   * create a role that allows a build account to deploy production workloads
+   * do NOT allow humans to directly deploy to production workloads
+
+     * allow humans to change code in a dev account
+     * allow build account to compile code and
+       deploy to production endpoints
+
 
 #### Logging
 
@@ -135,7 +152,11 @@ AWS is thoroughly [documented](https://docs.aws.amazon.com/index.html#lang/en_us
 
  * use [AWS DNS route53 service](https://aws.amazon.com/route53/)
 
- * run non production version of applications in non production accounts
+ * use [AWS Transit Gateway](https://aws.amazon.com/transit-gateway/) to
+   centralize networking and provide a scalable consistent network architecture
+   for all accounts.
+
+   * which account host transit gateway?
 
  * use [AWS vpcs](https://aws.amazon.com/vpc/) to isolate applications
 
@@ -148,7 +169,10 @@ Use native AWS security, identity and compiance services:
     * root mfa protection with a hardware token stored in a secure locked
       location
 
-    * mfa protection for all assumed roles used by humans
+    * mfa protection for all human assumed roles
+
+ * Deploy  [AWS Security Hub](https://aws.amazon.com/security-hub) in all
+   accounts
 
  * Store secrets in [AWS SecretsManager service](https://aws.amazon.com/secrets-manager/)
 
