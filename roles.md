@@ -1,30 +1,23 @@
-# AWS Cloud Solutions Architect aka fullstack devops cloud services evangelist 
+# Cloud Solutions Architect Role definition
 
-  * Collaboration with architecture colleagues in the formulation of AWS:
+works with the AWS Infrastructure Scrum, Application Development, Cloud Hosting, and Architecture teams to:
 
-    * organizational policies
-    * processes
-    * resources
-    * program development
+  * Evangelize our cloud strategy by collaborating with development and operations teams to adopt and promote best practices for managing workloads in AWS:
+
+    * operational excellence
+    * security
+    * reliability
+    * performance
+    * efficiency
+    * cost optimization
 
 
-  * Collaboration with development and operations teams for managing existing
-  and new workloads in AWS using
-  [organizational standards and best practices](https://aws.amazon.com/blogs/apn/the-5-pillars-of-the-aws-well-architected-framework/) 
+  * Engineer our AWS cloud journey by developing:
+
+    * design patterns
+    * account frameworks
+    * standard tools
+    * approaches
 
 
-  * Teaching and promoting the adoption of: 
-
-    *  standard AWS services 
-
-    *  automation (CI/CD) 
-
-    *  standard tools 
-
-    *  infrastructure as code 
-
-    *  reusable modular code 
-
-    *  cost reduction 
-
-    *  devops (an agile method of delivering technology)
+  * Teach and coach our cloud practitioners in the development and operations teams to embrace Agile DevOps and automation as the means to deliver value in the AWS cloud
