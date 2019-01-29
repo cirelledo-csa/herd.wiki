@@ -109,6 +109,10 @@ AWS is thoroughly [documented](https://docs.aws.amazon.com/index.html#lang/en_us
  [ServiceControlPolicies](https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_about-scps.html)
  to limit services as needed.
 
+ * name the accounts sensibly, $Team-$Env
+
+ * Use the account name $Team-$Env for email $Team-$Env@$HostedZone
+
  * create a shared services account(s) for core functions like AD.
 
    * which account hosts shared services?
@@ -141,6 +145,8 @@ AWS is thoroughly [documented](https://docs.aws.amazon.com/index.html#lang/en_us
    
 #### Configuration
 
+ * Use [AWS Control Tower service](https://aws.amazon.com/controltower/) to set up and govern a secure, compliant multi-account AWS environment
+
  * Record and enforce configuration state in each AWS region with the 
  [AWS config service](https://aws.amazon.com/config/).
 
@@ -151,6 +157,9 @@ AWS is thoroughly [documented](https://docs.aws.amazon.com/index.html#lang/en_us
  * Record network traffic in every VPC with the [AWS flowlogs service](https://docs.aws.amazon.com/AmazonVPC/latest/UserGuide/flow-logs.html)
 
  * use [AWS DNS route53 service](https://aws.amazon.com/route53/)
+
+   * use root hosted zones in a DNS account
+   * delegate hosted zones for accounts $account-name.$hostedzoneroot
 
  * use [AWS Transit Gateway](https://aws.amazon.com/transit-gateway/) to
    centralize networking and provide a scalable consistent network architecture
@@ -168,6 +177,8 @@ Use native AWS security, identity and compiance services:
 
     * root mfa protection with a hardware token stored in a secure locked
       location
+
+    * log use of hardware token
 
     * mfa protection for all human assumed roles
 
