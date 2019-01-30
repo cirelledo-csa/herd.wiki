@@ -5,7 +5,7 @@
 
 works with the AWS Infrastructure Scrum, Application Development, Cloud Hosting, and Architecture teams to:
 
-  * Evangelize our cloud strategy by collaborating with development and operations teams to adopt and promote best practices for managing workloads in AWS:
+  * Evangelize our cloud strategy by working with development and operations teams to adopt and promote best practices for managing workloads in AWS:
 
     * operational excellence
     * security
