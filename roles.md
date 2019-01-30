@@ -68,6 +68,6 @@ works with the AWS Infrastructure Scrum, Application Development, Cloud Hosting,
 
   * Architecture Team
 
-    * regular colllaboration to set standards
+    * regular collaboration to set standards
 
     * implementation of standards in project work
