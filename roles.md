@@ -1,3 +1,6 @@
+
+# THIS IS A DRAFT!
+
 # Cloud Solutions Architect Role definition
 
 works with the AWS Infrastructure Scrum, Application Development, Cloud Hosting, and Architecture teams to:
