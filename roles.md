@@ -49,18 +49,20 @@ works with the AWS Infrastructure Scrum, Application Development, Cloud Hosting,
 
   * Cloud Hosting Services Team
 
-    * removal from CHS SN ticket assignments
+    * Removal from CHS SN ticket assignments
 
-    * will not attend CHS standups
+    * Will not attend CHS standups
 
-    * will or will not attend weekly CHS team mtgs?
+    * Will (or will not) attend weekly CHS team mtgs?
 
-    * resources provided by CHS resource manager to projects
+    * Resources provided by CHS resource manager to projects
+
+    * Available for consultation to CHS resources on AWS related issues
 
     * CHS resources will learn how to deploy standards based infrastructure
     within context of project work
 
-    * success based on ability of CHS resources to teach CHS peers how to
+    * Mentor/Coach CHS resources to teach CHS peers how to
     deploy/maintain standards based infrastructure
 
     * CHS resources may inherit limited (ie simple) AWS SN work while on projects
