@@ -10,14 +10,13 @@
   * ansible/packer stored in git for ami creation in AWS
 
   * default base ami should be recent [Amazon Linux 2](https://aws.amazon.com/amazon-linux-2/)
-    * how to find latest Amazon Linux 2 image? here's the latest image on
-      190201:
+    * how to find latest Amazon Linux 2 image?
+
       ```
       aws ec2 describe-images --owners amazon --filters 'Name=name,Values=amzn2-ami-hvm-2.0.????????-x86_64-gp2' 'Name=state,Values=available' --output json | jq -r '.Images | sort_by(.CreationDate) | last(.[]).ImageId'
-ami-032509850cf9ee54e
       ```
 
-      This is the description of this ami:
+      This is the description of this ami on 190201:
 
       ```
       aws ec2 describe-images --image-id `aws ec2 describe-images --owners amazon --filters 'Name=name,Values=amzn2-ami-hvm-2.0.????????-x86_64-gp2' 'Name=state,Values=available' --output json | jq -r '.Images | sort_by(.CreationDate) | last(.[]).ImageId'` | jq .
