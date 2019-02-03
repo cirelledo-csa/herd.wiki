@@ -24,8 +24,7 @@ Ansible is written in python and can be installed with:
     pip install ansible
     ```
 
-  Initialize a new role with: (this will create directory tree that includes
-  the templates to create an ansible-galaxy role.
+  Initialize a new ansible-galaxy role with:
 
     ```
     molecule init role -r ucopacme.your-incredible-role -d docker

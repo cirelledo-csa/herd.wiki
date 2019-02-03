@@ -7,7 +7,10 @@
 
   * legacy puppet 3 for legacy systems
 
-  * ansible/packer stored in git for ami creation in AWS
+  * Use [ansible](https://github.com/ucopacme/herd/wiki/ansible) to configure OS and Applications
+  
+  * Use [packer](https://github.com/ucopacme/herd/wiki/packer) to build standard images with our default ansible
+    roles. Store packer templates in git.
 
   * Use [AWS systems manager](https://docs.aws.amazon.com/systems-manager/latest/userguide/what-is-systems-manager.html)
 
