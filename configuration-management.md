@@ -22,6 +22,8 @@
 
 ## AWS
 
+  * Control configuration state with [AWS control tower (preview)](https://aws.amazon.com/controltower/)
+
   * Record configuration state with [AWS config service](https://docs.aws.amazon.com/config/latest/developerguide/WhatIsConfig.html)
 
   * Deploy infrastructure as code using [AWS cloud formation](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/Welcome.html)
