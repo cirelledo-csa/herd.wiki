@@ -1,13 +1,9 @@
 
 # THIS IS A DRAFT!
 
-# Amazon Web Services Accounts
+# Amazon Web Services Accounts and Roles
 
-
-
-  
-
-## [Secure cross account application delivery](https://aws.amazon.com/blogs/devops/aws-building-a-secure-cross-account-continuous-delivery-pipeline/)
+## We allocate accounts to fit into a [secure cross account application delivery scheme](https://aws.amazon.com/blogs/devops/aws-building-a-secure-cross-account-continuous-delivery-pipeline/)
 
 ### Account types
 
