@@ -13,7 +13,7 @@
 
 #### Dev
 
-  Devs and Ops have full control over this account.
+  Devs and Ops have admin rights in this account.
 
     * with great power comes great responsibility
 
@@ -28,8 +28,8 @@
 
 #### Tools
 
-  Devs have limited/read-only access in this account. Ops has full control.
+  Devs have limited/read-only role in tools account. Ops has admin role.
 
 #### Test/Prod
 
-  Dev and Ops team have limited/read-only access
+  Dev and Ops team have limited/read-only role
