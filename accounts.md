@@ -20,7 +20,7 @@
     * if you're not sure about what you're doing ask for guidance
 
     * generally you should restrict access to your poc efforts to our on prem
-  network
+    network
 
       * Creating security group ingress 0.0.0.0/0? Don't do it!
 
