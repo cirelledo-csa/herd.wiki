@@ -21,7 +21,7 @@ Ansible is written in python and can be installed with:
   to create small reuseable tested role(s). Install molecule with pip:
 
     ```
-    pip install ansible
+    pip install molecule
     ```
 
   Initialize a new ansible-galaxy role with:
@@ -30,4 +30,27 @@ Ansible is written in python and can be installed with:
     molecule init role -r ucopacme.your-incredible-role -d docker
     ```
 
+  Test your role with:
 
+    ```
+    cd ucopacme.your-incredible-role
+    molecule converge
+    ```
+
+  Develop your role locally with:
+
+    ```
+    cd ucopacme.your-incredible-role
+    molecule converge
+    #hack
+    molecule converge
+    #more hacking
+    molecule converge
+    ```
+
+  Molecule converge runs a persistent local docker container so that you don't
+  have to start from scratch. You can debug by doing:
+
+    ```
+    docker exec -it $container bash
+    ```
