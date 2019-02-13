@@ -16,6 +16,7 @@
 
     * email will be forwarded to security team
 
+
   * Two factor authentication must be enabled for root using a hardware token
     owned by the security team
   * Root useage shall be monitored and reported to security
@@ -23,8 +24,8 @@
 #### Account requests
 
   New  accounts shall be requested through our central ticketing system.
-  Requests must include Team Name, Account Owner and email contact, technical
-  owner and email contact, optional billing limit, environment (dev/test/prod) 
+  Requests must include Team Name, Account contacts, optional billing limit and
+  environment (dev/test/prod/etc) 
 
 #### Account names
 
@@ -36,32 +37,6 @@
 
   * Account owner - name and email
   * Technical owner - name and email
-
-#### DNS
-
-  We have a root level hosted zone in AWS. Accounts generally inherit a hosted
-  zone of the from $accountname.$roothostedzone. The central hosted zone is
-  responsible for managing the propagation of NS records for 
-  $accountname.$roothostedzone
-
-#### Tags
-
-  Useful tags should be deployed, cf
-  [tagging strategy](https://aws.amazon.com/answers/account-management/aws-tagging-strategies/)
-  Consider the use of a namespace if you have a tag standard you want, eg
-  mytags: so that you can isolate your mytags from yourtags.
-
-#### Billing
-
-  Set a budget and know what you're spending! Look at the Billing and think about how to reduce
-  cost. We should have a billing alert that notifies account owners when
-  they're likely to overspend. Tags should be in place to estimate cost per
-  service, application, team, env, etc.
-
-#### Cloudtrail
-
-  Cloudtrail must be enabled in all regions and shipped with checksums to a
-  central S3 bucket.
 
 ## Account types
 
@@ -91,3 +66,31 @@
   Dev and Ops team have limited/read-only role
 
 ### Account conventions and services
+
+  Accounts come with certain default configurations
+
+#### DNS
+
+  We have a root level hosted zone in AWS. Accounts generally inherit a hosted
+  zone of the from $accountname.$roothostedzone. The central hosted zone is
+  responsible for managing the propagation of NS records for 
+  $accountname.$roothostedzone
+
+#### Tags
+
+  Useful tags should be deployed, cf
+  [tagging strategy](https://aws.amazon.com/answers/account-management/aws-tagging-strategies/)
+  Consider the use of a namespace if you have a tag standard you want, eg
+  mytags: so that you can isolate your mytags from yourtags.
+
+#### Billing
+
+  Set a budget and know what you're spending! Look at the Billing and think about how to reduce
+  cost. We should have a billing alert that notifies account owners when
+  they're likely to overspend. Tags should be in place to estimate cost per
+  service, application, team, env, etc.
+
+#### Cloudtrail
+
+  Cloudtrail must be enabled in all regions and shipped with checksums to a
+  central S3 bucket.
