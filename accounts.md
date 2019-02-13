@@ -20,6 +20,12 @@
     owned by the security team
   * Root useage shall be monitored and reported to security
 
+#### Account requests
+
+  New  accounts shall be requested through our central ticketing system.
+  Requests must include Team Name, Account Owner and email contact, technical
+  owner and email contact, optional billing limit, environment (dev/test/prod) 
+
 #### Account names
 
   accounts are generally named after the team and environment, eg myteam-dev
