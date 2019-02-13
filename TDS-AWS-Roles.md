@@ -1,9 +1,14 @@
 
 # THIS IS A DRAFT!
 
-# Cloud Solutions Architect (CSA)
+# AWS SCRUM Team Lead 
+# Enterprise Architecture
+# AWS IAM 
+# AWS Security 
+# AWS Network
 
-works with the AWS Infrastructure Scrum, Application Development, Cloud Hosting, and Architecture teams to:
+# Cloud Solutions Architect (CSA)
+Works with the AWS Infrastructure Scrum, Application Development, Cloud Hosting, and Architecture teams to:
 
   * Evangelize our cloud strategy by working with development and operations teams to adopt and promote best practices for managing workloads in AWS:
 
@@ -16,7 +21,6 @@ works with the AWS Infrastructure Scrum, Application Development, Cloud Hosting,
 
 
   * Engineer our AWS cloud journey by developing:
-
     * design patterns
     * account frameworks
     * standard tools
