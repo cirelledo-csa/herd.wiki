@@ -48,6 +48,9 @@
 
     * with great power comes great responsibility
 
+      * pay attention to cost
+      * pay attention to security
+
     * if you're not sure about what you're doing ask for guidance
 
     * generally you should restrict access to your poc efforts to our on prem
@@ -69,6 +72,19 @@
 
   Accounts come with certain default configurations
 
+#### Certficates
+
+  [ACM](https://aws.amazon.com/certificate-manager/) should be used to create
+  certificates for use with AWS infrastructure (eg load balancers)
+
+#### Wild Card Certficates
+
+  wild card ACM certificates for *.$hostedzone are allowed in non-production
+  environments. This is provided for convenience to allow developers to create
+  development endpoints without having to allocate certificates for each
+  application in development. Production certs must have a valid cert for
+  $app.fqdn
+
 #### DNS
 
   We have a root level hosted zone in AWS. Accounts generally inherit a hosted
@@ -82,15 +98,31 @@
   [tagging strategy](https://aws.amazon.com/answers/account-management/aws-tagging-strategies/)
   Consider the use of a namespace if you have a tag standard you want, eg
   mytags: so that you can isolate your mytags from yourtags.
+  
+  Minimum tagging requirement:
+  
+  Tattoo all infrastructure with:
 
-#### Billing
+  * team
+
+  * app
+
+  * env
+
+#### [Billing](https://console.aws.amazon.com/billing/home?#/)
 
   Set a budget and know what you're spending! Look at the Billing and think about how to reduce
   cost. We should have a billing alert that notifies account owners when
   they're likely to overspend. Tags should be in place to estimate cost per
   service, application, team, env, etc.
 
-#### Cloudtrail
+#### [Cloudtrail](https://aws.amazon.com/cloudtrail/)
 
   Cloudtrail must be enabled in all regions and shipped with checksums to a
   central S3 bucket.
+
+#### [Guard Duty](https://aws.amazon.com/guardduty/)
+
+  should be enabled
+
+
