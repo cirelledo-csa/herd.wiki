@@ -53,14 +53,20 @@
       * pay attention to security
 
 
-    * if you're not sure about what you're doing ask for guidance
+    * not sure about what you're doing? ask for guidance. Ask your peers, Ask
+      AWS.
+
 
     * generally you should restrict access to your poc efforts to our on prem
     network
 
+
       * Creating security group ingress 0.0.0.0/0? Don't do it!
 
       * don't know what that means? ask!
+
+    * DO NOT ASSUME THAT BECAUSE IT WORKS IN DEV THAT IT IS READY TO BE PUT IN
+      PRODUCTION
 
 #### Tools
 
