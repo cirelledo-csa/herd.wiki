@@ -49,7 +49,9 @@
     * with great power comes great responsibility
 
       * pay attention to cost
+
       * pay attention to security
+
 
     * if you're not sure about what you're doing ask for guidance
 
@@ -125,4 +127,6 @@
 
   should be enabled
 
+#### [Trusted Advisor](https://console.aws.amazon.com/trustedadvisor/home?#/dashboard)
 
+  Consult it. This is where you can see service limits.
