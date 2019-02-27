@@ -4,6 +4,7 @@
    contain the root `toctree` directive.
 
 Welcome to the Herd project.
+The wiki part of this project is the mechanism we are using to identify the areas where we need standards and define our standards. Look to the nav bar on the right side of the page on wiki tab to see the list so far
 ============================
 
       .. figure:: images/herd.jpg
