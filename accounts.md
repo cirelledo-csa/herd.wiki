@@ -130,9 +130,9 @@ Devs and Ops have admin rights in dev account.
   Cloudtrail must be enabled in all regions and shipped with checksums to a
   central S3 bucket.
 
-#### [Guard Duty](https://aws.amazon.com/guardduty/)
+#### [Security Hub](https://aws.amazon.com/security-hub/)
 
-  should be enabled
+  shall be enabled, consult it and see what it has to say about your account.
 
 #### [Trusted Advisor](https://console.aws.amazon.com/trustedadvisor/home?#/dashboard)
 
