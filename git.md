@@ -32,11 +32,12 @@ Otherwise it will appear the cloud9 instance is making commits.
   sudo yum install jq -y
   ```
 
-* here's how to clone repo using the http clone url, also available in
+* here's how to get the http clone url of a codecommit repo, also available in
   [console](https://us-west-2.console.aws.amazon.com/codesuite/codecommit/repositories?region=us-west-2):
 
+
   ```
-  git clone `aws codecommit get-repository --repository-name my-app | jq -r .repositoryMetadata.cloneUrlHttp`
+  aws codecommit get-repository --repository-name my-app | jq -r .repositoryMetadata.cloneUrlHttp
   ```
 
 * here's how to set remote to existing repo:
