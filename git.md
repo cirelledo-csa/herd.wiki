@@ -6,8 +6,7 @@ git.
 * codecommit is AWS git service. Here's how to create a repo:
 
   ```
-  aws codecommit create-repository --repository-name "my-prj-repo"
-  --repository-description "my prj details..."
+  aws codecommit create-repository --repository-name "my-app" --repository-description "my app details..."
   ```
 
 * If you're using codecommit make sure git is configured to use your aws
@@ -37,16 +36,21 @@ Otherwise it will appear the cloud9 instance is making commits.
   [console](https://us-west-2.console.aws.amazon.com/codesuite/codecommit/repositories?region=us-west-2):
 
   ```
-  git clone `aws codecommit get-repository --repository-name my-prj-repo | jq -r .repositoryMetadata.cloneUrlHttp`
+  git clone `aws codecommit get-repository --repository-name my-app | jq -r .repositoryMetadata.cloneUrlHttp`
+  ```
+
+* here's how to set remote to existing repo:
+
+  ```
+  git remote add origin "https://git-codecommit.us-west-2.amazonaws.com/v1/repos/my-app"
   ```
 
 * Start with README.md at the root of new repo
 
   ```
-  cd my-prj-repo;echo "# My Project purpose" > README.md
+  cd my-app;echo "# My Project purpose" > README.md
   git add README.md
-  git diff
-  git commit "initial project commit" README.md
+  git commit -m "initial project commit" README.md
   git push
   git log -p
   ```
