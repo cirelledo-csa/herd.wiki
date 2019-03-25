@@ -1,4 +1,3 @@
-# THIS IS A DRAFT!
 # [Ansible](https://www.ansible.com/)
 
 Our default automation tool for OS and Application Configuration is Ansible.
@@ -16,6 +15,28 @@ Ansible is written in python and can be installed with:
     ```
     ansible-galaxy search db2
     ```
+
+# Quick start
+
+  * howto run ansible locally and get list of ansible variables
+
+    ```
+    ansible -i "localhost," all -m setup -c local
+    ```
+
+  * howto run ansible on a remote  with remote user and get list of ansible variables
+
+    ```
+    ansible -i "$remote_host," all -m setup -u $remote_user
+    ```
+
+  * howto run adhoc raw command on a remote  with remote user
+
+    ```
+    ansible -i "$remote_host," all -m raw -a uptime -u $remote_user
+    ```
+
+# Roles
 
   * Need a custom ansible role? Use [molecule](https://molecule.readthedocs.io/en/latest/)
   to create small reuseable tested role(s). Install molecule with pip:
