@@ -1,6 +1,3 @@
-
-# THIS IS A DRAFT!
-
 # Amazon Web Services Accounts and Roles - 
 
 ## We create accounts using the  [AWS Organizations Service](https://aws.amazon.com/organizations/)
@@ -77,6 +74,22 @@ Devs and Ops have admin rights in dev account.
 
   Dev and Ops team have limited/read-only role
 
+### Account Roles
+
+#### Attach [AWS managed policies](https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies_job-functions.html)
+to roles assumed by people according to their responsibilites:
+
+    * Administrator
+    * Billing
+    * Database Administrator
+    * Data Scientist
+    * Developer Power User
+    * Network Administrator
+    * Security Auditor
+    * Support User
+    * System Administrator
+    * View-Only User
+
 ### Account conventions and services
 
   Accounts come with certain default configurations
@@ -106,11 +119,11 @@ Devs and Ops have admin rights in dev account.
   Useful tags should be deployed, cf
   [tagging strategy](https://aws.amazon.com/answers/account-management/aws-tagging-strategies/)
   Consider the use of a namespace if you have a tag standard you want, eg
-  mytags: so that you can isolate your mytags from yourtags.
+  mytags: so that you can isolate mytags from yourtags.
   
   Minimum tagging requirement:
   
-  Tattoo all infrastructure with:
+  Tattoo all taggable infrastructure with:
 
   * team
 
@@ -120,10 +133,10 @@ Devs and Ops have admin rights in dev account.
 
 #### [Billing](https://console.aws.amazon.com/billing/home?#/)
 
-  Set a budget and know what you're spending! Look at the Billing and think about how to reduce
-  cost. We should have a billing alert that notifies account owners when
-  they're likely to overspend. Tags should be in place to estimate cost per
-  service, application, team, env, etc.
+  Set a budget and know what you're spending! Look at the Billing and think
+  about how to reduce cost. create a billing alert that notifies account owners
+  when they're likelyto overspend. Tags should be in place to estimate cost
+  per service, application, team, env, etc.
 
 #### [Cloudtrail](https://aws.amazon.com/cloudtrail/)
 
