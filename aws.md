@@ -1,6 +1,3 @@
-
-# THIS IS A DRAFT!
-
 # Amazon Web Services
 
 
@@ -183,7 +180,9 @@ Use native AWS security, identity and compiance services:
     * mfa protection for all human assumed roles
 
  * Deploy  [AWS Security Hub](https://aws.amazon.com/security-hub) in all
-   accounts
+   accounts and aggregate in central security account
+
+   * ensure accounts are [CIS compliant](https://us-west-2.console.aws.amazon.com/securityhub/home?region=us-west-2#/standards/cis)
 
  * Store secrets in [AWS SecretsManager service](https://aws.amazon.com/secrets-manager/)
 
