@@ -25,5 +25,8 @@
 
   * Deploy infrastructure as code using [AWS cloud formation](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/Welcome.html)
 
-  * store code and parameters that creates cloudformation in git
+  * store code that creates cloudformation in git
+
+  * store parameters in [secrets manager](https://aws.amazon.com/secrets-manager/) or
+  [parameter store](https://docs.aws.amazon.com/systems-manager/latest/userguide/systems-manager-paramstore.html)
 
