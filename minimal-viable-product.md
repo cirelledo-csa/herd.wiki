@@ -1,6 +1,3 @@
-
-# THIS IS A DRAFT!
-
 # Minimal viable product guidelines 
 
 ## Applications must have:

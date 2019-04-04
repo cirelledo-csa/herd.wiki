@@ -1,4 +1,3 @@
-# THIS IS A DRAFT!
 # [Packer](https://www.packer.io/)
 
 Packer is an automation tool that builds images. Written in go and able to

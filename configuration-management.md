@@ -1,6 +1,3 @@
-
-# THIS IS A DRAFT!
-
 # Configuration Management
 
 ## Linux

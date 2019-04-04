@@ -1,6 +1,3 @@
-j
-# THIS IS A DRAFT!
-
 # Why devops?
 
 We strive to delight customers with the continuous and frequent delivery of

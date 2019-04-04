@@ -1,5 +1,3 @@
-# this is not a DRAFT!
-
 # AWS IAM roles are the role that you assume in AWS to perform specific functions. 
 
 we generally want to encourage the use of roles/policies and avoid the creation

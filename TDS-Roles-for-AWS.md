@@ -1,6 +1,3 @@
-
-# THIS IS A DRAFT!
-
 # AWS SCRUM Team Lead 
 # Enterprise Architecture
 # AWS IAM 

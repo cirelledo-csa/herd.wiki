@@ -1,4 +1,3 @@
-# THIS IS A DRAFT!
 # EC2
 
 Running naked ec2?! Don't do it! Look at services like lambda/fargate/rds/load balancers + launch configuration/etc
