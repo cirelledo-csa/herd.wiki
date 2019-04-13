@@ -73,7 +73,7 @@ But if you must...
 
   * Deploy behind a [Load Balancer](https://aws.amazon.com/elasticloadbalancing/)
 
-  * [Tag] (https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/Using_Tags.html)
+  * [Tag](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/Using_Tags.html)
   it like it's a blank freeway overpass 
 
     * Tags should be used. If you're not using the tags for function or purpose
