@@ -1,11 +1,15 @@
 # EC2
 
-Running naked ec2?! Don't do it! Look at services like lambda/fargate/rds/load balancers + launch configuration/etc
-but if you must then use our std ec2 delivery method which is currently very much still in development:
+Running naked ec2?! Don't do it! Look at services like lambda/fargate/rds/etc.
 
-# Default amis for AWS
+But if you must...
+
+# Linux
+
+## Default amis for AWS
 
   * default base ami should be recent [Amazon Linux 2](https://aws.amazon.com/amazon-linux-2/)
+
     * how to find latest Amazon Linux 2 image?
 
       ```
@@ -53,18 +57,50 @@ but if you must then use our std ec2 delivery method which is currently very muc
       }
       ```
 
-## howto build ec2 images with packer/ansible: https://doc.devops.ucop.edu/salami/index.html
+## Do 
 
-  * ansible/packer stored in git for ami creation in AWS
+  * Install [SSM](https://docs.aws.amazon.com/systems-manager/latest/userguide/what-is-systems-manager.html)
 
-howto deploy ec2 instances in aws:
+  * Install [CloudWatch agent](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/WhatIsCloudWatch.html)
 
-Login to cloud9
+    * collect OS logs
 
-git clone https://git-codecommit.us-west-2.amazonaws.com/v1/repos/amigo
+    * collect system metrics
 
-cd amigo
-source venv-python3/bin/activate
-cd aws
+  * Install [Inspector agent](https://aws.amazon.com/inspector/)
 
-Look at the Readme.txt
+    * Run it every time you create a new image
+
+  * Deploy behind a [Load Balancer](https://aws.amazon.com/elasticloadbalancing/)
+
+  * [Tag] (https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/Using_Tags.html)
+  it like it's a blank freeway overpass 
+
+    * Tags should be used. If you're not using the tags for function or purpose
+    then your tags are probably not the right ones or you're not paying
+    attention.
+
+## Never do
+
+  * ~~ssh~~ - unless you're providing an ssh service, if so then look at
+  [AWS Transfer fof SFTP.](https://aws.amazon.com/sftp/) If you need to access
+  and ec2 then use ssm. But why would you need to do that? You've coded the
+  deployment of your application in a pipeline right?
+
+  * ~~Local Users~~
+
+  * ~~Network Users like ldap~~
+
+  * ~~Keep data on instances~~, keep it somewhere else like:
+
+    * [EFS](https://aws.amazon.com/efs/)
+    * [A managed database](https://aws.amazon.com/products/databases/)
+    * [S3](https://aws.amazon.com/s3/)
+
+
+  * Allow direct network access from outside AWS
+
+  * Allow EC2 instances to run for more than 30 days
+
+    * You're creating new images and promoting them as the next version of your
+      application right?
