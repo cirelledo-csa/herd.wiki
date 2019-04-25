@@ -5,13 +5,14 @@ software
 
 ## How to devops
 
-  * Work in small cross functional project teams on 2 week sprints
+  * Work in small cross functional teams
+  * Adopt a 2 week sprint cadence
 
     * developers and customers must collaborate daily
     * in person conversation is best
 
 
-  * Project teams need to be empowered and trusted to complete projects
+  * Teams must be empowered and trusted to deliver their services
 
   * Build project teams around highly motivated cooperative individuals
 
