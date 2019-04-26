@@ -1,4 +1,4 @@
-# Some random influences
+# Some random internet wisdom
 
 ## Bezos Mandate
 In 2002 Jeff Bezos, the CEO and founder of Amazon, sent a memo to the the
