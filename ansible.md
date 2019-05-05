@@ -18,22 +18,46 @@ Ansible is written in python and can be installed with:
 
 # Quick start
 
-  * howto run ansible locally and get list of ansible variables
+  * run ansible locally and get list of ansible variables
 
     ```
     ansible -i "localhost," all -m setup -c local
     ```
 
-  * howto run ansible on a remote  with remote user and get list of ansible variables
+  * run ping host
 
     ```
-    ansible -i "$remote_host," all -m setup -u $remote_user
+    ansible -i "$host," all -m setup -u $user --key-file $key_file
     ```
 
-  * howto run adhoc raw command on a remote  with remote user
+  * run ansible on a host as a user and get list of ansible variables
 
     ```
-    ansible -i "$remote_host," all -m raw -a uptime -u $remote_user
+    ansible -i "$host," all -m setup -u $user --key-file $key_file
+    ```
+
+  * list host but don't do anything
+
+    ```
+    ansible -i $inventory all -m setup -u $user --key-file $key_file -f 15 -t /tmp/setup --list-hosts
+    ```
+
+  * limit hosts
+
+    ```
+    ansible -i $inventory all -m setup -u $user --key-file $key_file -f 15 -t /tmp/setup --limit $hostname
+    ```
+
+  * run ansible with 15 concurrent sessions on an inventory and save results per host
+
+    ```
+    ansible -i $inventory all -m setup -u $user --key-file $key_file -f 15 -t /tmp/setup
+    ```
+
+  * run adhoc raw command on a host
+
+    ```
+    ansible -i "$host," all -m raw -a uptime -u $user --key-file $key_file
     ```
 
 # Roles
