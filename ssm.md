@@ -8,19 +8,19 @@ install:
 list online instances:
 
 ```
- aws ssm describe-instance-information   | jq -r '.InstanceInformationList[]  | select (.PingStatus=="Online") | [.InstanceId,.ComputerName] | @tsv'
+ aws ssm describe-instance-information  --output json | jq -r '.InstanceInformationList[]  | select (.PingStatus=="Online") | [.InstanceId,.ComputerName] | @tsv'
 ```
 
 run a command:
 
 ```
- cid=$(aws ssm send-command --instance-ids "$iid" --document-name "AWS-RunShellScript" --comment "ssm runs as who?" --parameters commands=whoami | jq -r .Command.CommandId)
+ cid=$(aws ssm send-command --instance-ids "$iid" --document-name "AWS-RunShellScript" --comment "ssm runs as who?" --parameters commands=whoami --output json | jq -r .Command.CommandId)
 ```
 
 get output of a ssm command:
 
 ```
-aws ssm list-command-invocations --command-id $cid --details | jq -r  .CommandInvocations[].CommandPlugins[].Output
+aws ssm list-command-invocations --command-id $cid --details --output json | jq -r  .CommandInvocations[].CommandPlugins[].Output
 root
 ```
 
