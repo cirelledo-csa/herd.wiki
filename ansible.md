@@ -1,4 +1,4 @@
-# [Ansible](https://www.ansible.com/)
+# [Automation Scripting Tool]
 
 Our default automation tool for OS and Application Configuration is Ansible.
 Ansible is written in python and can be installed with:
