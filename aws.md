@@ -68,6 +68,39 @@ AWS is thoroughly [documented](https://docs.aws.amazon.com/index.html#lang/en_us
     * There are too many and they continue to grow in breadth and depth with surprising new features.
 
 
+#### Accounts
+
+* Control configuration state with [AWS control tower (preview)](https://aws.amazon.com/controltower/).
+
+* Record and enforce configuration state in each AWS region with the
+ [AWS config service](https://aws.amazon.com/config/).
+
+ * Create accounts within [AWS Organizations Service](https://aws.amazon.com/organizations/) and use
+ [ServiceControlPolicies](https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_about-scps.html)
+ to limit services as needed.
+
+ * name accounts sensibly, $Team$Env
+
+ * Use the account name $Team$Env for email $Team$Env@$HostedZone
+
+ * Create shared services account(s) for core functions like AD, logging,
+   network, security, etc.
+
+   * which account(s) hosts shared services?
+
+ * run non production version of applications in non production accounts
+
+ * only run production version of applications in production accounts
+
+   * restrict access to production accounts as much as possible
+   * create a role that allows a build account to deploy production workloads
+   * do NOT allow humans to directly deploy to production workloads
+
+     * grant developers access to change almost everything in a dev account
+     * developers are responsible for what they create in their accounts
+     * allow build account to compile code and
+       deploy to production endpoints
+
 #### Infrastructure as code
 
   * Deploy all [AWS services](https://aws.amazon.com/) using
@@ -80,18 +113,9 @@ AWS is thoroughly [documented](https://docs.aws.amazon.com/index.html#lang/en_us
 
         * use [awscli](https://aws.amazon.com/cli/) for these exceptions.
 
+  * Use code to orchestrate cloudformaton creation and deployment:
 
-  * Use python to create cloudformtion:
-
-    * [troposphere](https://github.com/cloudtools/troposphere)
-    * [aws cdk](https://github.com/awslabs/aws-cdk)
-
-
-  * Use python code to orchestrate cloudformaton creation and deployment:
-
-    * [sceptre](https://sceptre.cloudreach.com/latest/docs/index.html)
-    * [aws cdk](https://github.com/awslabs/aws-cdk)
-
+    * [Cloud Development Kit](https://docs.aws.amazon.com/cdk/latest/guide/home.html)
 
   * cloudformation stacks should have useful outputs
 
@@ -100,31 +124,11 @@ AWS is thoroughly [documented](https://docs.aws.amazon.com/index.html#lang/en_us
     * [codecommit](https://aws.amazon.com/codecommit/)
     * [github](https://github.com/)
 
-#### Accounts
 
- * Create accounts within [AWS Organizations Service](https://aws.amazon.com/organizations/) and use
- [ServiceControlPolicies](https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_about-scps.html)
- to limit services as needed.
+  * Store code that creates cloudformation in git
 
- * name the accounts sensibly, $Team-$Env
-
- * Use the account name $Team-$Env for email $Team-$Env@$HostedZone
-
- * create a shared services account(s) for core functions like AD.
-
-   * which account hosts shared services?
-
- * run non production version of applications in non production accounts
-
- * only run production version of applications in production accounts
-
-   * restrict access to production accounts as much as possible
-   * create a role that allows a build account to deploy production workloads
-   * do NOT allow humans to directly deploy to production workloads
-
-     * allow humans to change code in a dev account
-     * allow build account to compile code and
-       deploy to production endpoints
+  * Store parameters in [secrets manager](https://aws.amazon.com/secrets-manager/) or
+  [parameter store](https://docs.aws.amazon.com/systems-manager/latest/userguide/systems-manager-paramstore.html)
 
 
 #### Logging
@@ -139,15 +143,6 @@ AWS is thoroughly [documented](https://docs.aws.amazon.com/index.html#lang/en_us
 
    * you can replicate cloudtrail to multiple buckets if needed.
    * enforce cloudtrail checksum so you know the veracity of the logs.
-   
-#### Configuration
-
- * Use [AWS Control Tower service](https://aws.amazon.com/controltower/) to set up and govern a secure, compliant multi-account AWS environment
-
- * Record and enforce configuration state in each AWS region with the 
- [AWS config service](https://aws.amazon.com/config/).
-
- * Use [systemsManager](https://aws.amazon.com/systems-manager/) AWS service to manage all ec2 instances ** this can also be used for on prem vms! **
 
 ### Networking
 
@@ -158,11 +153,13 @@ AWS is thoroughly [documented](https://docs.aws.amazon.com/index.html#lang/en_us
    * use root hosted zones in a DNS account
    * delegate hosted zones for accounts $account-name.$hostedzoneroot
 
+
  * use [AWS Transit Gateway](https://aws.amazon.com/transit-gateway/) to
    centralize networking and provide a scalable consistent network architecture
    for all accounts.
 
    * which account host transit gateway?
+
 
  * use [AWS vpcs](https://aws.amazon.com/vpc/) to isolate applications
 
@@ -184,6 +181,7 @@ Use native AWS security, identity and compiance services:
 
    * ensure accounts are [CIS compliant](https://us-west-2.console.aws.amazon.com/securityhub/home?region=us-west-2#/standards/cis)
 
+
  * Store secrets in [AWS SecretsManager service](https://aws.amazon.com/secrets-manager/)
 
  * Analyse cloudtrail, network traffic and DNS activity with the [AWS guardduty service](https://aws.amazon.com/guardduty/)
@@ -201,7 +199,7 @@ corporate Active Directory service using [IdentityFederation](https://aws.amazon
  private certs
 
    * Non production application endpoints are allowed to use internal wildcard certificates
-   
+
    * Production applications will have dedicated certs created for $your_app.ucop.edu
 
    
