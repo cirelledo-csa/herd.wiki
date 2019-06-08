@@ -3,7 +3,7 @@
 # Linux
 
 ##
-Our default automation tool for OS and Application Configuration is Ansible.
+Our default automation tool for OS and Application Configuration is ansible.
 Ansible is written in python and can be installed with:
 
   ```

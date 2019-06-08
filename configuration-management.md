@@ -14,15 +14,15 @@
 
   * Install [Amazon Systems manager](https://github.com/ucopacme/herd/wiki/SystemsManager)
 
-  * Install a logging agent that sends logs to S3 - many ways to do this, eg [fluentd](https://www.fluentd.org/)
+  * Install a logging agent that sends logs to S3 - many ways to do this, EG [fluentd](https://www.fluentd.org/)
 
 ## Run
 
   * Use [AWS systems manager](https://docs.aws.amazon.com/systems-manager/latest/userguide/what-is-systems-manager.html) (Hint) [Howto SSM](https://github.com/ucopacme/herd/wiki/SystemsManager)
 
-  * Legacy puppet 3 for legacy linux systems until it can be depracted with something better
+  * Legacy puppet 3 for legacy Linux systems until it can be deprecated with something better
 
-  * ??? windows hosts ???
+  * ??? Windows hosts ???
 
   * Deliver images as instances running your app(s) with a CI/CD pipeline.
 
@@ -33,7 +33,7 @@
 
   * Build immutable containers from code stored in git with a CI/CD pipeline.
 
-  * Store images in a secure repository, eg [Amazon Elastic Container Registry](https://aws.amazon.com/ecr/).
+  * Store images in a secure repository, EG [Amazon Elastic Container Registry](https://aws.amazon.com/ecr/).
 
 ## Run
 
