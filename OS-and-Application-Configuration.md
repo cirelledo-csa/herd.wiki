@@ -1,5 +1,8 @@
 # [OS and Application Configuration]
 
+# Linux
+
+##
 Our default automation tool for OS and Application Configuration is Ansible.
 Ansible is written in python and can be installed with:
 
@@ -99,3 +102,5 @@ Ansible is written in python and can be installed with:
     ```
     docker exec -it $container bash
     ```
+
+# Windows
