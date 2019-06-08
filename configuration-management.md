@@ -1,32 +1,46 @@
 # Configuration Management
 
-## Linux
 
-  * legacy puppet 3 for legacy systems
+# VMS/EC2
 
-  * Use [ansible](https://github.com/ucopacme/herd/wiki/ansible) to configure OS and Applications
-  
-  * Use [packer](https://github.com/ucopacme/herd/wiki/packer) to build standard images with our default ansible
-    roles. Store packer templates in git.
+## Build
 
-  * Use [AWS systems manager](https://docs.aws.amazon.com/systems-manager/latest/userguide/what-is-systems-manager.html)
+  * Use [packer](https://github.com/ucopacme/herd/wiki/packer) or similar in a
+  CI/CD pipeline to create immutable images. Store packer templates in git.
 
-  * Encrypt custom amis
+  * Use [ansible](https://github.com/ucopacme/herd/wiki/ansible) or similar to configure OS and Applications
 
-## Windows
+  * Encrypt images
 
-  * puppet for legacy systems
+  * Install [Amazon Systems manager](https://github.com/ucopacme/herd/wiki/SystemsManager)
 
-## AWS
+  * Install a logging agent that sends logs to S3 - many ways to do this, eg [fluentd](https://www.fluentd.org/)
 
-  * Control configuration state with [AWS control tower (preview)](https://aws.amazon.com/controltower/)
+## Run
 
-  * Record configuration state with [AWS config service](https://docs.aws.amazon.com/config/latest/developerguide/WhatIsConfig.html)
+  * Use [AWS systems manager](https://docs.aws.amazon.com/systems-manager/latest/userguide/what-is-systems-manager.html) (Hint) [Howto SSM](https://github.com/ucopacme/herd/wiki/SystemsManager)
 
-  * Deploy infrastructure as code using [AWS cloud formation](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/Welcome.html)
+  * Legacy puppet 3 for legacy linux systems until it can be depracted with something better
 
-  * store code that creates cloudformation in git
+  * ??? windows hosts ???
 
-  * store parameters in [secrets manager](https://aws.amazon.com/secrets-manager/) or
-  [parameter store](https://docs.aws.amazon.com/systems-manager/latest/userguide/systems-manager-paramstore.html)
+  * Deliver images as instances running your app(s) with a CI/CD pipeline.
 
+
+# Containers
+
+## Build
+
+  * Build immutable containers from code stored in git with a CI/CD pipeline.
+
+  * Store images in a secure repository, eg [Amazon Elastic Container Registry](https://aws.amazon.com/ecr/).
+
+## Run
+
+  * Deploy images as containers with a CI/CD pipeline.
+
+# Serverless
+
+## Run
+
+  * Deliver functions via CI/CD pipeline.
