@@ -15,13 +15,15 @@ Agenda
 
 *  Hello - Eric Odell 5 minutes
 
-  ### BookClub
+### BookClub
 
-  * [Enterprise Architecture](https://sp.ucop.edu/sites/its/apptech/enterprisearchitecture/default.aspx)
-  * [SRE to my SlO](https://landing.google.com/sre/books/)
-  * [CDK FTW](https://sanderknape.com/2019/05/building-serverless-applications-aws-cdk/)
-  * [Docker Image Creation](https://pythonspeed.com/articles/dockerizing-python-is-hard/)
+* [Enterprise Architecture](https://sp.ucop.edu/sites/its/apptech/enterprisearchitecture/default.aspx)
+* [SRE to my SlO](https://landing.google.com/sre/books/)
+* [CDK FTW](https://sanderknape.com/2019/05/building-serverless-applications-aws-cdk/)
+* [Docker Image Creation](https://pythonspeed.com/articles/dockerizing-python-is-hard/)
 
+
+### Guest Lecturers
 
 *  Hello security - Tim Hanson 10 minutes
 *  Hello finaps - JP Kirton 30 minutes
