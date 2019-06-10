@@ -2,5 +2,37 @@
 
 ## regular scheduled time is 10-11 am, 2nd Monday of every month.
 
-10:00 am 5/13 Carol brothers will speak on the use of the
-[cdk](https://docs.aws.amazon.com/CDK/latest/userguide/what-is.html)
+## 190513 10:00 am
+Agenda
+
+*  Howto use the [cdk](https://docs.aws.amazon.com/CDK/latest/userguide/what-is.html) Carol Brothers 45 minutes
+
+*  Going to war with AWS - Ryan Hunt 15 minutes
+
+## 190610 10:00 am
+
+Agenda
+
+*  Hello - Eric Odell 5 minutes
+
+  ### BookClub
+
+  * [Enterprise Architecture](https://sp.ucop.edu/sites/its/apptech/enterprisearchitecture/default.aspx)
+  * [SRE to my SlO](https://landing.google.com/sre/books/)
+  * [CDK FTW](https://sanderknape.com/2019/05/building-serverless-applications-aws-cdk/)
+  * [Docker Image Creation](https://pythonspeed.com/articles/dockerizing-python-is-hard/)
+
+
+*  Hello security - Tim Hanson 10 minutes
+*  Hello finaps - JP Kirton 30 minutes
+*  What's new in AWS - Ryan Hunt 15 minutes
+
+## 190709 10:00 am
+
+*  Hello serverless datalake - Theresa Nguyen 20 minutes
+
+Agenda
+
+## 190812 10:00 am
+
+Agenda
