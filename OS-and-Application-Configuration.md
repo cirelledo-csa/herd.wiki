@@ -2,105 +2,110 @@
 
 # Linux
 
-##
+## Ansible
 Our default automation tool for OS and Application Configuration is ansible.
+
+### Install
+
 Ansible is written in python and can be installed with:
 
-  ```
-  pip install ansible
-  ```
+```
+pip install ansible
+```
 
-  * Use our baseline ucopacme.$roles ansible roles to create standard Amazon Machine Images
-  * Read the friendly manuals [RTFM](https://docs.ansible.com/ansible/latest/index.html)
-  * Looking to build something new?
-  search [Ansible Galaxy](https://galaxy.ansible.com/):
+* Read the friendly manuals [RTFM](https://docs.ansible.com/ansible/latest/index.html)
+* Looking to build something new? search and see if there's an existing role you can adapt to suit your needs [Ansible Galaxy](https://galaxy.ansible.com/):
 
-    ```
-    ansible-galaxy search db2
-    ```
+```
+ansible-galaxy search db2
+```
 
-# Quick start
+* Create/Use ansible roles to create standard images
 
-  * run ansible locally and get list of ansible variables
+### Quick start
 
-    ```
-    ansible -i "localhost," all -m setup -c local
-    ```
+#### run ansible locally and get list of ansible variables
 
-  * run ping host
+```
+ansible -i "localhost," all -m setup -c local
+```
 
-    ```
-    ansible -i "$host," all -m setup -u $user --key-file $key_file
-    ```
+#### run ping host
 
-  * run ansible on a host as a user and get list of ansible variables
+```
+ansible -i "$host," all -m setup -u $user --key-file $key_file
+```
 
-    ```
-    ansible -i "$host," all -m setup -u $user --key-file $key_file
-    ```
+#### run ansible on a host as a user and get list of ansible variables
 
-  * list host but don't do anything
+```
+ansible -i "$host," all -m setup -u $user --key-file $key_file
+```
 
-    ```
-    ansible -i $inventory all -m setup -u $user --key-file $key_file -f 15 -t /tmp/setup --list-hosts
-    ```
+#### list host but don't do anything
 
-  * limit hosts
+```
+ansible -i $inventory all -m setup -u $user --key-file $key_file -f 15 -t /tmp/setup --list-hosts
+```
 
-    ```
-    ansible -i $inventory all -m setup -u $user --key-file $key_file -f 15 -t /tmp/setup --limit $hostname
-    ```
+#### limit hosts
 
-  * run ansible with 15 concurrent sessions on an inventory and save results per host
+```
+ansible -i $inventory all -m setup -u $user --key-file $key_file -f 15 -t /tmp/setup --limit $hostname
+```
 
-    ```
-    ansible -i $inventory all -m setup -u $user --key-file $key_file -f 15 -t /tmp/setup
-    ```
+#### run ansible with 15 concurrent sessions on an inventory and save results per host
 
-  * run adhoc raw command on a host
+```
+ansible -i $inventory all -m setup -u $user --key-file $key_file -f 15 -t /tmp/setup
+```
 
-    ```
-    ansible -i "$host," all -m raw -a uptime -u $user --key-file $key_file
-    ```
+#### run adhoc raw command on a host
 
-# Roles
-
-  * Need a custom ansible role? Use [molecule](https://molecule.readthedocs.io/en/latest/)
-  to create small reuseable tested role(s). Install molecule with pip:
-
-    ```
-    pip install molecule
+```
+ansible -i "$host," all -m raw -a uptime -u $user --key-file $key_file
     ```
 
-  Initialize a new ansible-galaxy role with:
+### Creating Roles with Molecule
 
-    ```
-    molecule init role -r ucopacme.your-incredible-role -d docker
-    ```
+Need a custom ansible role? Use [molecule](https://molecule.readthedocs.io/en/latest/) to create small re-useable tested role(s).
 
-  Test your role with:
+#### Install
 
-    ```
-    cd ucopacme.your-incredible-role
-    molecule converge
-    ```
+```
+pip install molecule
+```
 
-  Develop your role locally with:
+#### Initialize
 
-    ```
-    cd ucopacme.your-incredible-role
-    molecule converge
-    #hack
-    molecule converge
-    #more hacking
-    molecule converge
-    ```
+```
+molecule init role -r ucopacme.your-incredible-role -d docker
+```
 
-  Molecule converge runs a persistent local docker container so that you don't
-  have to start from scratch. You can debug by doing:
+#### Test
 
-    ```
-    docker exec -it $container bash
-    ```
+```
+cd ucopacme.your-incredible-role
+molecule converge
+```
+
+#### Local Development
+
+```
+cd ucopacme.your-incredible-role
+molecule converge
+#hack
+molecule converge
+#more hacking
+molecule converge
+```
+
+Molecule converge runs a persistent local docker container so that you don't
+have to start from scratch. You can debug by doing:
+
+```
+docker exec -it $container bash
+```
 
 # Windows
+???

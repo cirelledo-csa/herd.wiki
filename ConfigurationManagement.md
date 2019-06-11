@@ -2,7 +2,7 @@
 
 # Storage
 
-Configuration Management shall be done through code stored in [git](https://github.com/ucopacme/herd/wiki/git)
+Configuration Management should be stored in [git](https://github.com/ucopacme/herd/wiki/git)
 
 # Logging
 
@@ -17,13 +17,13 @@ Services >> Serverless >> Containers >> Servers
 
 ## Run
 
-* Deliver services via CI/CD [pipeline](https://docs.aws.amazon.com/codepipeline/latest/userguide/welcome.html).
+* Deliver services via CD [pipeline](https://docs.aws.amazon.com/codepipeline/latest/userguide/welcome.html).
 
 # Serverless
 
 ## Run
 
-* Deliver functions via CI/CD [pipeline](https://docs.aws.amazon.com/codepipeline/latest/userguide/welcome.html).
+* Deliver functions via CD [pipeline](https://docs.aws.amazon.com/codepipeline/latest/userguide/welcome.html).
 
 # Containers
 
