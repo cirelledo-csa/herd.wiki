@@ -1,15 +1,18 @@
 # [Systems Manager](https://docs.aws.amazon.com/systems-manager/latest/userguide/what-is-systems-manager.html)
 
-By default we will install [ssm agent](https://docs.aws.amazon.com/systems-manager/latest/userguide/systems-manager-managedinstances.html)
+Install [Systems Manager (ssm) agent](https://docs.aws.amazon.com/systems-manager/latest/userguide/systems-manager-managedinstances.html)
 on all (vm/ec2) OS we manage.
 
 Consult [best practices](https://docs.aws.amazon.com/systems-manager/latest/userguide/systems-manager-best-practices.html)
 
-
-
 ## howto:
 
 ### install:
+
+ssm agent comes pre-installed on [amazon linux](https://aws.amazon.com/amazon-linux-2/) and modern [windows 2016/2019](https://docs.aws.amazon.com/systems-manager/latest/userguide/sysman-install-ssm-win.html)
+
+Here's a way to install Systems Manager on legacy linux systems:
+
 [ansible role](https://github.com/ucopacme/ansible-aws-ssm/tree/master/ucopacme.aws-ssm-agent)
 
 ### list online instances:
