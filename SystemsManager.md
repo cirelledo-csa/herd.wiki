@@ -30,17 +30,18 @@ aws ssm describe-instance-information  --output json | jq -r '.InstanceInformati
 ### run a command:
 
 ```
- cid=$(aws ssm send-command --instance-ids "$iid" --document-name "AWS-RunShellScript" --comment "ssm runs as who?" --parameters commands=whoami --output json | jq -r .Command.CommandId)
+ cid=$(aws ssm send-command --instance-ids "$iid" --document-name "AWS-RunShellScript" --comment "how you doing?" --parameters commands=uptime --output json | jq -r .Command.CommandId)
 ```
 
 ### get output of a ssm command:
 
 ```
 aws ssm list-command-invocations --command-id $cid --details --output json | jq -r  .CommandInvocations[].CommandPlugins[].Output
-root
 ```
 
-**Notice that ssm runs as root! with great power comes great responsibility**
+**ssm runs as root! with great power comes great responsibility**
+
+## Associations
 
 ### gather software inventory 1x/day:
 
@@ -52,10 +53,4 @@ root
 
 ```
  aws ssm create-association --targets Key=InstanceIds,Values=* --name AWS-UpdateSSMAgent --schedule-expression "cron(0 0 2 ? * SUN *)"
-```
-
-### query inventory  for application names and versions
-
-```
- aws ssm get-inventory --aggregators "Expression=AWS:Application.Name"aws ssm get-inventory --aggregators '[{"Expression": "AWS:Application.Name", "Aggregators":[{"Expression": "AWS:Application.Version"}]}]'|jq -r '.Entities[].Data' |jq -r '.["AWS:Application"].Content[] | [.Name,.Version,.Count] | @csv'
 ```
