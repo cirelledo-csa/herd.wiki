@@ -27,10 +27,56 @@ Here's a way to install Systems Manager on legacy linux systems:
 aws ssm describe-instance-information  --output json | jq -r '.InstanceInformationList[] | select (.PlatformType=="Windows") '
 ```
 
-### run a command:
+## Session Manager
+
+### start a session:
+
+```
+aws ssm start-session --target $iid
+```
+
+### list session history:
+
+```
+aws ssm describe-sessions --state History
+```
+
+## Run Command
+
+### list documents:
+
+```
+ aws ssm list-documents
+```
+
+### list documents you can run:
+
+```
+aws ssm list-documents |jq -r .DocumentIdentifiers[].Name |grep Run
+AWS-RunAnsiblePlaybook
+AWS-RunDockerAction
+AWS-RunDocument
+AWS-RunInspecChecks
+AWS-RunPatchBaseline
+AWS-RunPowerShellScript
+AWS-RunRemoteScript
+AWS-RunSaltState
+AWS-RunShellScript
+AWSSupport-RunEC2RescueForWindowsTool
+AWSEC2-RunSysprep
+SSM-SessionManagerRunShell
+```
+
+### run a shell script:
 
 ```
  cid=$(aws ssm send-command --instance-ids "$iid" --document-name "AWS-RunShellScript" --comment "how you doing?" --parameters commands=uptime --output json | jq -r .Command.CommandId)
+```
+
+### run a powershell script:
+
+```
+ cid=$(aws ssm send-command --instance-ids "$iid" --document-name "AWS-RunPowerShellScript"  --parameters commands=["whoami"] --output json | jq -r .Command.CommandId)
 ```
 
 ### get output of a ssm command:
