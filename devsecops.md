@@ -31,7 +31,10 @@ Agenda
 
 ## 190709 10:00 am
 
+*  Hello - Eric Odell 5 minutes
 *  Hello serverless datalake - Theresa Nguyen 20 minutes
+*  Hello ssm - Eric Odell 15 minutes
+*  Hello Re:inforce - Tim Hanson 15 minutes
 
 Agenda
 
