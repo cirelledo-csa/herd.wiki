@@ -29,9 +29,16 @@ Agenda
 *  Hello finaps - JP Kirton 30 minutes
 *  What's new in AWS - Ryan Hunt 15 minutes
 
-## 190709 10:00 am
+## 190708 10:00 am
+
+Agenda
 
 *  Hello - Eric Odell 5 minutes
+
+### BookClub
+
+### Guest Lecturers
+
 *  Hello serverless datalake - Theresa Nguyen 20 minutes
 *  Hello ssm - Eric Odell 15 minutes
 *  Hello Re:inforce - Tim Hanson 15 minutes
