@@ -1,14 +1,15 @@
-# [Systems Manager](https://docs.aws.amazon.com/systems-manager/latest/userguide/what-is-systems-manager.html)
+# Systems Manager
 
 Install [Systems Manager (ssm) agent](https://docs.aws.amazon.com/systems-manager/latest/userguide/systems-manager-managedinstances.html)
 on all (vm/ec2) OS we manage.
 
-Consult [best practices](https://docs.aws.amazon.com/systems-manager/latest/userguide/systems-manager-best-practices.html)
-Here's a condensed view of
+Consult [best practices for howto](https://docs.aws.amazon.com/systems-manager/latest/userguide/systems-manager-best-practices.html)
 
-## Benefits
+Here's the [what](https://docs.aws.amazon.com/systems-manager/latest/userguide/what-is-systems-manager.html)
 
-### PROBLEM DETECTION 
+## Here's the why:
+
+### PROBLEM DETECTION
 
 * view operational data for groups of resources
 * quickly identify issues that impact applications
@@ -45,7 +46,7 @@ Here's a condensed view of
 
 ## what is it?
 
-Provides a managed service for 
+Provides a managed service for
 
 ### Automation
 
