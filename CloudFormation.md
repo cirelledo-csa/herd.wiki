@@ -15,6 +15,12 @@ aws cloudformation validate-template --template-body file://your/template.json
 
 Use [cfn_nag](https://github.com/stelligent/cfn_nag)
 
+### Install
+
+ ```
+ gem install cfn-nag
+ ```
+
  ```
  # list all current stacks in a file
  aws cloudformation list-stacks --stack-status-filter CREATE_IN_PROGRESS CREATE_COMPLETE ROLLBACK_IN_PROGRESS ROLLBACK_FAILED ROLLBACK_COMPLETE DELETE_IN_PROGRESS DELETE_FAILED UPDATE_IN_PROGRESS UPDATE_COMPLETE_CLEANUP_IN_PROGRESS UPDATE_COMPLETE UPDATE_ROLLBACK_IN_PROGRESS UPDATE_ROLLBACK_FAILED UPDATE_ROLLBACK_COMPLETE_CLEANUP_IN_PROGRESS UPDATE_ROLLBACK_COMPLETE REVIEW_IN_PROGRESS > /tmp/stacks2.json
