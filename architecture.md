@@ -8,15 +8,15 @@ as a general framework to evaluate applications for production fitness.
 
 
 ## Process
-There are two stages.
+There are two stages to complete a WAG.
 
-### Evaluation
-Developers and solution architects run through all sections of the AWS WAR answering
+### WAG Evaluation
+Developers and solution architects run through all sections of the AWS WAT answering
 all questions to the best of their ability. You should seek advice on any of the issues from sme's. The evaluation phase typically takes 6-8 hours for the uninitiated.
 Prior evaluations are likely useful in reducing the effort to conduct this phase.
 
 
-### Presentation
+### WAG Presentation
 A WAG prestentation typically takes 6-8 hours for the uninitiated, practice should bring this
 down to ~20 minutes. There are key roles that must participate:
 
@@ -27,7 +27,7 @@ down to ~20 minutes. There are key roles that must participate:
 
 ##### Nopes
 
-These specialized roles have the power of NO, like "You will not run an app that allows rdp from anywhere".
+These specialized roles have the power of NO, like "You will NOT run that app that allows rdp from anywhere!"
 
 * Security - Evaluates security findings
 * Data - Evaluates data security, stewardship, classification, ownership, etc
