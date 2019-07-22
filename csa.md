@@ -1,6 +1,13 @@
 # Cloud Solutions Architect
 ## A picture is worth 1000 words
-[[https://github.com/username/repository/blob/master/img/octocat.png|alt=octocat]]
+
+[[https://github.com/ucopacme/herd.wiki/blob/master/images/csa.pdf|alt=csa]]
+
+      .. figure:: images/csa.pdf
+        :align: center
+        :alt: cloud solutions architect
+        :figclass: align-center
+
 
 ## Main Responsibilities
 
