@@ -48,3 +48,12 @@ Agenda
 ## 190812 10:00 am
 
 Agenda
+
+*  Hello - Eric Odell 5 minutes
+
+### BookClub
+
+### Guest Speakers
+
+* inheritable architecture standards IAC/CICD/Testing - Eric Odell 20 minutes
+* finapps 2.0 with cdk - JP Kirton 30 minutes
