@@ -167,6 +167,8 @@ AWS is thoroughly [documented](https://docs.aws.amazon.com/index.html#lang/en_us
 
 Use native AWS security, identity and compiance services:
 
+ * Hint, consult [AWS IAM best practices](https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html)
+
  * mfa protection for everything (as much as possible)
 
     * root mfa protection with a hardware token stored in a secure locked
