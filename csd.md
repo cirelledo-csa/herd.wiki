@@ -28,6 +28,8 @@
 
 ## Things we could/should do
 
-* Application Discovery and Dependency Mapping
-A reliable list of current applications, and ideally all of their interdependencies, is critical for maximizing chances of success in an overall cloud migration strategy. The old IT adage “garbage in, garbage out” applies to planning cloud migrations. Moving forward on a major transformation project without a plan to get high-quality data will significantly increase the chances for failure or disruption.
-* MRP
+* Application Discovery and Dependency Mapping. A reliable list of current applications, and ideally all of their interdependencies, is critical for maximizing chances of success in an overall cloud migration strategy. The old IT adage “garbage in, garbage out” applies to planning cloud migrations. Moving forward on a major transformation project without a plan to get high-quality data will significantly increase the chances for failure or disruption.
+
+* [AWS Migration Acceleration Plan](https://aws.amazon.com/migration-acceleration-program/)
+
+* Create a cloud center of excellence. Identify and build a cloudteam. Begin by appointing a cloud architect and creating a cloud center of excellence that will oversee the adoption of cloudservices.
