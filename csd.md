@@ -18,6 +18,7 @@
 
 * Adopted a cloud first policy
 * AWS is our preferred cloud service provider
+* First cloudtrail record 2016-12-07T20:23:01Z
 * Provided AWS accounts within a central organization
 * Encouraged and supported technical resources to gain AWS technical skills
 * Engaged AWS in MAP and started MRP but have balked several times
