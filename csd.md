@@ -19,7 +19,7 @@
 * Adopted git as our revision control system
 * Adopted a cloud first policy
 * AWS is our preferred cloud service provider
-* Fun fact First cloudtrail record 2016-12-07T20:23:01Z
+* Fun fact: first cloudtrail record 2016-12-07T20:23:01Z
 * Adopted a cloud formation as preferred deployment method for aws resources
 * Aggregated our AWS billing in cloudability
 * Provided AWS accounts within a central organization
