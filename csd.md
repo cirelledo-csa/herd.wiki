@@ -14,11 +14,12 @@
 * This document is intended to seek agreement, not to impose decisions. Stakeholder objections and identified risks with solid arguments and mitigation strategies will be used to craft this document.
 * We will modify the cloud strategy document if we fail to progress or are struggling to hit our success criteria. EG our  initial strategic plan might be too ambitious or require additional perspectives.
 
-## What have we done so far  - fun fact First cloudtrail record 2016-12-07T20:23:01Z
+## What have we done so far
 
 * Adopted git as our revision control system
 * Adopted a cloud first policy
 * AWS is our preferred cloud service provider
+* Fun fact First cloudtrail record 2016-12-07T20:23:01Z
 * Adopted a cloud formation as preferred deployment method for aws resources
 * Aggregated our AWS billing in cloudability
 * Provided AWS accounts within a central organization
@@ -29,7 +30,7 @@
 * Engaged contractors to build turn key solutions to existing applications
 * Created an AWS infrastructure team
 
-## Things we could/should do
+## Things we could/should do...
 
 * Application Discovery and Dependency Mapping. A reliable list of current applications, and ideally all of their interdependencies, is critical for maximizing chances of success in an overall cloud migration strategy. The old IT adage “garbage in, garbage out” applies to planning cloud migrations. Moving forward on a major transformation project without a plan to get high-quality data will significantly increase the chances for failure or disruption.
 
