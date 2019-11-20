@@ -14,11 +14,13 @@
 * This document is intended to seek agreement, not to impose decisions. Stakeholder objections and identified risks with solid arguments and mitigation strategies will be used to craft this document.
 * We will modify the cloud strategy document if we fail to progress or are struggling to hit our success criteria. EG our  initial strategic plan might be too ambitious or require additional perspectives.
 
-## What have we done so far
+## What have we done so far  - fun fact First cloudtrail record 2016-12-07T20:23:01Z
 
+* Adopted git as our revision control system
 * Adopted a cloud first policy
 * AWS is our preferred cloud service provider
-* First cloudtrail record 2016-12-07T20:23:01Z
+* Adopted a cloud formation as preferred deployment method for aws resources
+* Aggregated our AWS billing in cloudability
 * Provided AWS accounts within a central organization
 * Encouraged and supported technical resources to gain AWS technical skills
 * Engaged AWS in MAP and started MRP but have balked several times
