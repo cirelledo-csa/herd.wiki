@@ -38,3 +38,41 @@ These specialized roles have the power of NO, like "You will NOT run that app th
 
 Some of these roles may have overlap, eg Data and Security might have shared
 responsibility.
+
+#### Sample Q and A for new product
+
+#####  What's this all about
+
+* Who are you?
+* What does your product do?
+* Who uses your product?
+
+##### Cost
+
+* How much does it cost and how do you know how much it costs?
+* How do you know if the cost is changing?
+* Could it cost less?
+
+#### Excellence
+
+* How do you mitigate risk?
+* How do you know how/what your app is doing?
+* How do you operate your product?
+
+##### Performance
+
+* Tell us about how you designed your app?
+* Tell us about how you chose to run compute?
+* Tell us about how you chose to run database?
+
+##### Reliability
+
+* How do you control change?
+* How does your app deal with failure?
+* How would you deal with a disaster?
+
+##### Security
+
+* How do you secure your application resources? eg network, compute and data.
+* How do you control access?
+* How do you detect security events?
