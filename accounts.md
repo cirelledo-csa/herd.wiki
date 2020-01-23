@@ -24,6 +24,9 @@ our on prem cidr.
 
 ### We create and manage all accounts using [AWS Control Tower Service](https://aws.amazon.com/controltower/)
 
+to create automated set-up of secure, well-architected environments (landing
+zone with shared services and well defined development and product accounts)
+
 
 ### Root
 
