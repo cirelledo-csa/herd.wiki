@@ -1,49 +1,87 @@
 # Amazon Web Services Accounts and Roles - 
 
-## We create accounts using the  [AWS Organizations Service](https://aws.amazon.com/organizations/)
+## We use [AWS Organizations Service](https://aws.amazon.com/organizations/)
 
-## We manage all accounts using [AWS Control Tower Service](https://aws.amazon.com/controltower/)
+to aggregate accounts for economies of scale
 
-## We have a coherent approach to services using [ServiceControlPolicies](https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_about-scps.html)
+### We run all major work loads in a single organization with EDP
 
-## Root
+to save $$$
 
-  * Root account shall be owned by the security team
+### We may run a secondary "test" organization
+
+to test out organization features, scp, etc, 
+
+### We use Organizational Units (OU)
+
+to separate tiers of accounts, eg dev vs test vs prod
+
+### We have a coherent approach to services using [ServiceControlPolicies](https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_about-scps.html)
+
+as guard rails to focus our efforts on what we need to do. Eg dev sandbox
+accounts should be in an OU that prevents security group ingress from outside
+our on prem cidr.
+
+### We create and manage all accounts using [AWS Control Tower Service](https://aws.amazon.com/controltower/)
+
+
+### Root
+
+  * Root account shall be owned by the _fill_in_the_blank team
   * email contact for root shall use $accountname@$roothostedzone
 
     * email will be forwarded to security team
 
 
   * Two factor authentication must be enabled for root using a hardware token
-    owned by the security team
+    owned by the _other_fill_in_the_blank team
   * Root useage shall be monitored and reported to security
+  * Changes that require root should not be a burden
+  * Routine changes that require root should be automated, eg increase max
+  number of vpcs should happen quickly and with little effort
 
-#### Account requests
+### Account requests
 
   New  accounts shall be requested through our central ticketing system.
-  Requests must include Team Name, Account contacts, optional billing limit and
+  Requests must include Product Name, Product Owner, Account contacts, billing limit and
   environment (dev/test/prod/etc) 
 
 #### Account names
 
-  accounts are generally named after the team and environment, eg myteam-dev
-  would be the dev account for myteam. Environments are dev, build, test and
-  prod. Team names should be chosen by the team with a preference for brevity.
+  accounts are generally named after the team or product and environment,
+  eg incredibles-dev would be the dev account for the incredibles team and killerapp-test
+  would be the test account for the killerapp product. Environments are build, dev, test and
+  prod. Product and Team names should be chosen by the development team with a preference for brevity.
 
 #### Account contacts
 
-  * Account owner - name and email
-  * Technical owner - name and email
+  * Product owner - name and email, alias is best
+  * Technical owner - name and email, alias is best
 
-## Account types
+### Account types
 
-We allocate accounts to fit into a [secure cross account application delivery scheme](https://aws.amazon.com/blogs/devops/aws-building-a-secure-cross-account-continuous-delivery-pipeline/)
+Accounts should fit into the landing zone paradigm:
+
+![landing zone](images/accounts.png)
+
+
+Why?
+
+* limit blast radius
+* limit complexity within each account
+* provide separation of duties
+* provide separation of products
+* provide easy cost per product/function
+* provide function and product inventory
+* portability of products
+* product independence
+* ease of product retirement
 
 ### Dev
 
-
 #### DO NOT ASSUME THAT BECAUSE IT WORKS IN DEV THAT IT IS READY TO BE PUT IN PRODUCTION
 
+Dev accounts are shared by a team to support their product development work.
 
 Devs and Ops have admin rights in dev account.
 
@@ -64,15 +102,28 @@ Devs and Ops have admin rights in dev account.
 
     * Creating security group ingress 0.0.0.0/0? Don't do it!
 
+      * unless you have to.
+
       * don't know what that means? ask!
 
-#### Tools
+#### Build
 
-  Devs have limited/read-only role in tools account. Ops has admin role.
+build account is a shared services account per team to support deployment of
+their products to test/prod
+
+Devs have limited/read-only role in build accounts. Ops has admin role.
 
 #### Test/Prod
 
-  Dev and Ops team have limited/read-only role
+Dev and Ops team have limited/read-only role
+
+### Application delivery
+
+Allocate accounts to fit into a [secure cross account application delivery scheme](https://aws.amazon.com/blogs/devops/aws-building-a-secure-cross-account-continuous-delivery-pipeline/)
+
+* ![cross account deployment scheme](https://d2908q01vomqb2.cloudfront.net/7719a1c782a1ba91c031a682a0a2f8658209adbf/2017/05/08/CrossAccount-CI-CD.jpg)
+
+* [cross account deployment details](https://aws-quickstart.s3.amazonaws.com/quickstart-trek10-serverless-enterprise-cicd/doc/serverless-cicd-for-the-enterprise-on-the-aws-cloud.pdf)
 
 ### Account Roles
 
@@ -92,7 +143,7 @@ to roles assumed by people according to their responsibilites:
 
 ### Account conventions and services
 
-  Accounts come with certain default configurations
+Accounts come with certain default configurations
 
 #### Certficates
 
@@ -110,7 +161,7 @@ to roles assumed by people according to their responsibilites:
 #### DNS
 
   We have a root level hosted zone in AWS. Accounts generally inherit a hosted
-  zone of the from $accountname.$roothostedzone. The central hosted zone is
+  zone of the form $accountname.$roothostedzone. The central hosted zone is
   responsible for managing the propagation of NS records for 
   $accountname.$roothostedzone
 
@@ -121,22 +172,16 @@ to roles assumed by people according to their responsibilites:
   Consider the use of a namespace if you have a tag standard you want, eg
   mytags: so that you can isolate mytags from yourtags.
   
-  Minimum tagging requirement:
-  
-  Tattoo all taggable infrastructure with:
+  Minimum account level tagging requirement:
 
-  * team
-
-  * app
-
-  * env
+  * owner
 
 #### [Billing](https://console.aws.amazon.com/billing/home?#/)
 
   Set a budget and know what you're spending! Look at the Billing and think
   about how to reduce cost. create a billing alert that notifies account owners
-  when they're likelyto overspend. Tags should be in place to estimate cost
-  per service, application, team, env, etc.
+  when they're likely to overspend. Tags should be in place to estimate cost
+  per product, team, env, etc.
 
 #### [Cloudtrail](https://aws.amazon.com/cloudtrail/)
 
@@ -150,3 +195,12 @@ to roles assumed by people according to their responsibilites:
 #### [Trusted Advisor](https://console.aws.amazon.com/trustedadvisor/home?#/dashboard)
 
   Consult it. This is where you can see service limits.
+
+#### [Support](https://aws.amazon.com/premiumsupport/faqs/)
+
+Use it! Often. There is a significant cost to useful support (business level)
+so consider the value it brings to an account. Generally dev accounts are the
+best place to have business level support. Support can be turned on a la carte
+in an emergency provided we have an efficient root access mechanism.
+Alternatively we should consider enterprise support to have a uniform support
+model.
