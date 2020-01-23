@@ -44,8 +44,8 @@ compelling technical reason. Some examples are:
 AWS has [regions](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Concepts.RegionsAndAvailabilityZones.html)
 distributed across the globe. Our default region is us-west-2 (oregon) because
 it's cheap and fast. us-east-1 always has the services running in us-west-2.  
-us-east-2 is probably also ok for DR. We typically try to use all
-availability zones within a region for durability of applications.
+us-east-2 is probably also ok for DR. Use multiple availability zones within a
+region for durability but remember availability can come at the expense of cost.
 
 
 ### Herd Management
@@ -70,36 +70,57 @@ AWS is thoroughly [documented](https://docs.aws.amazon.com/index.html#lang/en_us
 
 #### Accounts
 
-* Control configuration state with [AWS control tower (preview)](https://aws.amazon.com/controltower/).
+We want a multi account strategy that makes it easy for us to create and manage
+will architected applications. Some issues to think about:
 
-* Record and enforce configuration state in each AWS region with the
+* blast radius
+* separation of function
+* product inventory
+* cost allocation
+
+##### Account creation and configuration
+
+Use [AWS control tower](https://aws.amazon.com/controltower/) as the only way
+to control account creation and configuration
+
+* Record and enforce configuration state in each AWS region with 
  [AWS config service](https://aws.amazon.com/config/).
-
- * Create accounts within [AWS Organizations Service](https://aws.amazon.com/organizations/) and use
- [ServiceControlPolicies](https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_about-scps.html)
+ * Create accounts within [AWS Organizations Service](https://aws.amazon.com/organizations/)
+ * Use [ServiceControlPolicies](https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_about-scps.html)
  to limit services as needed.
+ * We should probably have prod vs not prod organization
 
- * name accounts sensibly, $Team$Env
+ * name accounts sensibly, $Product$Environment
+ 
+ * tag accounts sensibly, $Product, $Environment, $Owner
 
- * Use the account name $Team$Env for email $Team$Env@$HostedZone
+ * Products map to Product owners, eg $Product@$HostedZone is an alias to a team
+   led by a product owner
+
+ * Use account name for root email contact $Product$Environment@$HostedZone
 
  * Create shared services account(s) for core functions like AD, logging,
    network, security, etc.
 
    * which account(s) hosts shared services?
 
- * run non production version of applications in non production accounts
+ * run non production products in non production accounts
 
- * only run production version of applications in production accounts
+ * no sharing of accounts for separate production products
+
+ * production products run in dedicated production accounts
 
    * restrict access to production accounts as much as possible
    * create a role that allows a build account to deploy production workloads
-   * do NOT allow humans to directly deploy to production workloads
+   * do NOT allow humans to directly change production workloads
 
      * grant developers access to change almost everything in a dev account
-     * developers are responsible for what they create in their accounts
-     * allow build account to compile code and
-       deploy to production endpoints
+     * consider using burner poc accounts for poc  - burner accounts should be
+       incinerated after some period of time
+     * product owners/developers are responsible for what they create in their accounts
+     * A central service build account should compile code and deploy versions
+       of a product to target accounts
+     * [cross account deployment details](https://aws-quickstart.s3.amazonaws.com/quickstart-trek10-serverless-enterprise-cicd/doc/serverless-cicd-for-the-enterprise-on-the-aws-cloud.pdf)
 
 #### Infrastructure as code
 
@@ -192,7 +213,7 @@ Use native AWS security, identity and compiance services:
 
  * Scan ec2 instances with [AWS inspector service](https://aws.amazon.com/inspector/)
 
- * Scan s3 contents with [macie](https://aws.amazon.com/macie/)
+ * Scan s3 contents as needed with [macie](https://aws.amazon.com/macie/)
 
  * Access to AWS should use [AWS SingleSignOn service](https://aws.amazon.com/single-sign-on/) based on our
 corporate Active Directory service using [IdentityFederation](https://aws.amazon.com/identity/federation/)
@@ -202,7 +223,8 @@ corporate Active Directory service using [IdentityFederation](https://aws.amazon
 
    * Non production application endpoints are allowed to use internal wildcard certificates
 
-   * Production applications will have dedicated certs created for $your_app.ucop.edu
+   * Production applications will have dedicated certs created for
+     $your_app.$domain
 
    
  * Encrypt everything using [AWS Key Management service](https://aws.amazon.com/kms/)
