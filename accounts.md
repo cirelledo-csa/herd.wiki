@@ -1,26 +1,57 @@
-# Amazon Web Services Accounts and Roles - 
+# Amazon Web Services Accounts
 
 ## We use [AWS Organizations Service](https://aws.amazon.com/organizations/)
 
 to aggregate accounts for economies of scale
 
-### We run all major work loads in a single organization with EDP
+### We run all major work loads in a single primary organization with Education Discount Program (EDP)
 
 to save $$$
 
-### We may run a secondary "test" organization
+### We will run a secondary low cost "test" organization
 
-to test out organization features, scp, etc, 
+to test out organization features, scp, etc, in isolation from our primary EDP org. 
 
 ### We use Organizational Units (OU)
 
 to separate tiers of accounts, eg dev vs test vs prod
 
+We probably want to roll out changes according to our long established
+dev/test/prod paradigm
+
+![dev/test/prod paradigm?](images/devtestprod-ou.png)
+
+
+However there are other OU strategies. Consider aligning OU to a billing
+[strategy](https://aws.amazon.com/answers/account-management/aws-multi-account-billing-strategy/)
+
+We may want to be able to host a secondary business team in our primary EDP organization so a business
+focused OU strategy might be appropriate...
+
+![business group](images/biz-ou.png)
+
+#### Have your cake and eat it. Our Hybrid OU strategy
+
+* Two top Tiers: org master account with EDP, low spend test org master account
+
+* Tier 1: business Ous (biz1, biz2)
+
+* Tier 2: biz1 environment OUs (dev/test/qa)
+
+NOTE: OU tree under test org may be undefined as we use it to experiment with OU
+structure.
+
+NOTE: We will start with a single tier 1 business OU under our master EDP but structure it so we can host
+future business under our primary EDP master that may have different OU needs from the initial business tier.
+
 ### We have a coherent approach to services using [ServiceControlPolicies](https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_about-scps.html)
 
-as guard rails to focus our efforts on what we need to do. Eg dev sandbox
-accounts should be in an OU that prevents security group ingress from outside
+as guard rails to focus our efforts on what we need to do. Eg dev 
+accounts should be in an OU that prevent security group ingress from outside
 our on prem cidr.
+
+Deployment of scp shall follow our OU structure, first in our test org, then in
+our edp org following the dev, then test, then prod paradigm.
 
 ### We create and manage all accounts using [AWS Control Tower Service](https://aws.amazon.com/controltower/)
 
@@ -33,7 +64,7 @@ zone with shared services and well defined development and product accounts)
   * Root account shall be owned by the _fill_in_the_blank team
   * email contact for root shall use $accountname@$roothostedzone
 
-    * email will be forwarded to security team
+    * email for root will be forwarded to security and operations team
 
 
   * Two factor authentication must be enabled for root using a hardware token
@@ -46,15 +77,15 @@ zone with shared services and well defined development and product accounts)
 ### Account requests
 
   New  accounts shall be requested through our central ticketing system.
-  Requests must include Product Name, Product Owner, Account contacts, billing limit and
+  Requests must include Product Name, Product Owner, Account contacts, Team Name, billing limit and
   environment (dev/test/prod/etc) 
 
-#### Account names
+#### Account aliases
 
   accounts are generally named after the team or product and environment,
-  eg incredibles-dev would be the dev account for the incredibles team and killerapp-test
+  eg catLog would be the alias for the account that hosts logging function for the central admin team, incrediblesDev would be the dev account for the incredibles team and killerappTest
   would be the test account for the killerapp product. Environments are build, dev, test and
-  prod. Product and Team names should be chosen by the development team with a preference for brevity.
+  prod. Product owners should choose Product and Team names with a preference for brevity.
 
 #### Account contacts
 
@@ -80,11 +111,64 @@ Why?
 * product independence
 * ease of product retirement
 
+#### list of accounts
+
+##### core accounts
+
+Service based accounts owned by the central administration team that serve the entire organization.
+Let's brand that team cat.
+
+NOTE Names are generic to protect the innocent - don't get hung up names, we will have name convention key:value food fight
+off line.
+
+HINT: create a central store of these names in some central place so we can enforce them.
+
+HINT: that central place should have programmatic api access, think s3,
+dynamodb, git, secretsmanager, etc...
+
+* org master - master payer, billing service, org control
+look at these
+[services](https://docs.aws.amazon.com/organizations/latest/userguide/orgs_integrated-services-list.html)
+that work with organizations and figure out if and where to best use
+* log - organization cloudtrail, config aggregator, cloudwatch aggregator
+* security - guard duty, detective, macie, security hub aggregation
+* services - IAM/AD/systems manager/SSO/tag policies/service quotas/service
+  catalog/resource access manager/
+* network - transit gw, direct connect, firewall manager, route 53 root level hosted
+  zones
+
+NOTE there are no "environments" for core accounts, eg logDev vs logProd, just catLog, catSec, catNet, catSrv for core accounts
+
+####  customer accounts
+
+See below for details of what each account does. As an example let's pretend we
+support a most awesome development team who owns 2 products, killer app
+one and killer app two. this team requests "mad" as their team name and ka1,
+ka2 for their product names. These would be the accounts supporting the mad team's
+two products:
+
+
+* madDev
+* madBuild
+* ka1Test
+* ka1Prod
+* ka2Test
+* ka2Prod
+
+NOTE: Do we really need test? Can we use dev to run non prod?
+NOTE: A team usually starts a dev account and then adds build/test/prod when
+they're ready. 
+
+Do we want per developer sandboxes? Maybe not initially but could be useful. EG
+work with a contractor on short lived project, make a developer sandbox and
+discard at completion of project.
+
 ### Dev
 
-#### DO NOT ASSUME THAT BECAUSE IT WORKS IN DEV THAT IT IS READY TO BE PUT IN PRODUCTION
+dev accounts are for a development team. This is typically a shared environment
+a team uses to work on their products.
 
-Dev accounts are shared by a team to support their product development work.
+#### DO NOT ASSUME THAT BECAUSE IT WORKS IN DEV THAT IT IS READY TO BE PUT IN PRODUCTION
 
 Devs and Ops have admin rights in dev account.
 
@@ -93,6 +177,10 @@ Devs and Ops have admin rights in dev account.
     * pay attention to cost
 
     * pay attention to security
+
+    * clean up after yourself
+
+    * having a hard time cleaning up? infrastructure as code is your friend
 
 
   * not sure about what you're doing? ask for guidance. Ask your peers, Ask
@@ -112,13 +200,18 @@ Devs and Ops have admin rights in dev account.
 #### Build
 
 build account is a shared services account per team to support deployment of
-their products to test/prod
+their products to test/prod. Services that should run here are:
 
-Devs have limited/read-only role in build accounts. Ops has admin role.
+*  codepipeline, codebuild, codedeploy
+*  aggregator services like cloudwatch, logging, etc
+
+Devs have limited/read-only role in build accounts. Ops have admin role.
 
 #### Test/Prod
 
-Dev and Ops team have limited/read-only role
+Dev and Ops team have limited/read-only role. Cross account role in these
+accounts allows the build account to deploy and configure resources. Who
+creates cross account roles and how?
 
 ### Application delivery
 
@@ -126,7 +219,7 @@ Allocate accounts to fit into a [secure cross account application delivery schem
 
 * ![cross account deployment scheme](https://d2908q01vomqb2.cloudfront.net/7719a1c782a1ba91c031a682a0a2f8658209adbf/2017/05/08/CrossAccount-CI-CD.jpg)
 
-* [cross account deployment details](https://aws-quickstart.s3.amazonaws.com/quickstart-trek10-serverless-enterprise-cicd/doc/serverless-cicd-for-the-enterprise-on-the-aws-cloud.pdf)
+* enterprise cicd details [here](https://aws-quickstart.s3.amazonaws.com/quickstart-trek10-serverless-enterprise-cicd/doc/serverless-cicd-for-the-enterprise-on-the-aws-cloud.pdf)
 
 ### Account Roles
 
@@ -178,6 +271,9 @@ Accounts come with certain default configurations
   Minimum account level tagging requirement:
 
   * owner
+
+  NOTE: ownership of accounts is non negotiable, we do not support orphaned
+  accounts with no ownership
 
 #### [Billing](https://console.aws.amazon.com/billing/home?#/)
 
