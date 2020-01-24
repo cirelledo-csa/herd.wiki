@@ -36,7 +36,9 @@ focused OU strategy might be appropriate...
 
 * Tier 1: business Ous (biz1, biz2)
 
-* Tier 2: biz1 environment OUs (dev/test/qa)
+* Tier 2: team Ous (team1, team2)
+
+* Tier 3: environment OUs (dev/test/qa)
 
 NOTE: OU tree under test org may be undefined as we use it to experiment with OU
 structure.
@@ -51,7 +53,7 @@ accounts should be in an OU that prevent security group ingress from outside
 our on prem cidr.
 
 Deployment of scp shall follow our OU structure, first in our test org, then in
-our edp org following the dev, then test, then prod paradigm.
+our edp org following the teams dev, then test, then prod paradigm.
 
 ### We create and manage all accounts using [AWS Control Tower Service](https://aws.amazon.com/controltower/)
 
@@ -83,8 +85,8 @@ zone with shared services and well defined development and product accounts)
 #### Account aliases
 
   accounts are generally named after the team or product and environment,
-  eg catLog would be the alias for the account that hosts logging function for the central admin team, incrediblesDev would be the dev account for the incredibles team and killerappTest
-  would be the test account for the killerapp product. Environments are build, dev, test and
+  eg catLog would be the alias for the account that hosts logging function for the central admin team, incrediblesDev would be the dev account for the incredibles team and killerapp
+  would be the account for the killerapp product. Environments are build, dev, test and
   prod. Product owners should choose Product and Team names with a preference for brevity.
 
 #### Account contacts
@@ -137,23 +139,22 @@ that work with organizations and figure out if and where to best use
 * network - transit gw, direct connect, firewall manager, route 53 root level hosted
   zones
 
-NOTE there are no "environments" for core accounts, eg logDev vs logProd, just catLog, catSec, catNet, catSrv for core accounts
+NOTE there are no "environments" for core accounts, eg logDev vs logProd, just Log, Sec, Net, Srv for core accounts
 
 ####  customer accounts
 
 See below for details of what each account does. As an example let's pretend we
 support a most awesome development team who owns 2 products, killer app
 one and killer app two. this team requests "mad" as their team name and ka1,
-ka2 for their product names. These would be the accounts supporting the mad team's
+ka2 for their product names. These would be the 5 accounts supporting the mad team's
 two products:
 
 
 * madDev
 * madBuild
-* ka1Test
-* ka1Prod
-* ka2Test
-* ka2Prod
+* madTest
+* ka1
+* ka1
 
 NOTE: Do we really need test? Can we use dev to run non prod?
 NOTE: A team usually starts a dev account and then adds build/test/prod when
@@ -207,11 +208,21 @@ their products to test/prod. Services that should run here are:
 
 Devs have limited/read-only role in build accounts. Ops have admin role.
 
-#### Test/Prod
+#### Test
 
-Dev and Ops team have limited/read-only role. Cross account role in these
-accounts allows the build account to deploy and configure resources. Who
-creates cross account roles and how?
+shared account that hosts all non production endpoints of a team's product.
+
+* Dev and Ops team have limited/read-only role.
+* Cross account role in these accounts allows the build account to deploy and configure resources.
+
+#### $Product
+
+Dedicated account for the production endpoints of a product
+
+* Dev and Ops team have limited/read-only role.
+* Cross account role in these accounts allows the build account to deploy and configure resources.
+
+NOTE: Who creates cross account roles and how?
 
 ### Application delivery
 
