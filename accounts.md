@@ -38,7 +38,7 @@ focused OU strategy might be appropriate...
 
 * Tier 2: team Ous (team1, team2)
 
-* Tier 3: environment OUs (dev/test/qa)
+* Tier 3: environment OUs (dev/test/prod)
 
 NOTE: OU tree under test org may be undefined as we use it to experiment with OU
 structure.
@@ -53,7 +53,7 @@ accounts should be in an OU that prevent security group ingress from outside
 our on prem cidr.
 
 Deployment of scp shall follow our OU structure, first in our test org, then in
-our edp org following the teams dev, then test, then prod paradigm.
+our edp org following team's dev, test, prod promotion.
 
 ### We create and manage all accounts using [AWS Control Tower Service](https://aws.amazon.com/controltower/)
 
@@ -85,9 +85,18 @@ zone with shared services and well defined development and product accounts)
 #### Account aliases
 
   accounts are generally named after the team or product and environment,
-  eg catLog would be the alias for the account that hosts logging function for the central admin team, incrediblesDev would be the dev account for the incredibles team and killerapp
-  would be the account for the killerapp product. Environments are build, dev, test and
-  prod. Product owners should choose Product and Team names with a preference for brevity.
+  eg
+
+  * Logs could be the alias for the account that hosts logging function
+  * incrediblesDev could be the dev account for the incredibles team
+  * killerapp would be the account for the killerapp product.
+
+  NOTE: we can create alias for accounts but we may want to abstract our account
+  names from AWS alias, eg you probably can't create an account with alias
+  "logs" and may have to give it a uniq name like acmeLogs.
+
+  Team shared environments are build, dev and test and should have these as postfix.
+  Product owners should choose Product and Team names with a preference for brevity.
 
 #### Account contacts
 
@@ -139,7 +148,10 @@ that work with organizations and figure out if and where to best use
 * network - transit gw, direct connect, firewall manager, route 53 root level hosted
   zones
 
-NOTE there are no "environments" for core accounts, eg logDev vs logProd, just Log, Sec, Net, Srv for core accounts
+NOTE there are no "environments" for core accounts, eg no logDev vs logProd, just Log, Sec, Net, Srv for core accounts
+NOTE think of these core services as products with owners, which means the
+core accounts could have supporting functions like any other development product
+
 
 ####  customer accounts
 
@@ -223,6 +235,25 @@ Dedicated account for the production endpoints of a product
 * Cross account role in these accounts allows the build account to deploy and configure resources.
 
 NOTE: Who creates cross account roles and how?
+
+#### account types to OU mapping
+
+##### Dev OU
+
+*Dev accounts
+
+##### Test OU
+
+*Test accounts
+
+##### Prod OU
+
+$Product, core and *Build Accounts
+
+NOTE: think of test OU as dry run before promoting to Prod. This implies *Test
+accounts are preproduction environments that simulate production
+
+
 
 ### Application delivery
 
