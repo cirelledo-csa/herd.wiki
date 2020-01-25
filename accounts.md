@@ -166,11 +166,11 @@ two products:
 * madBuild
 * madTest
 * ka1
-* ka1
+* ka2
 
 NOTE: Do we really need test? Can we use dev to run non prod?
-NOTE: A team usually starts a dev account and then adds build/test/prod when
-they're ready. 
+NOTE: A team usually starts with a dev account and then adds
+build/test/$product as needed.
 
 Do we want per developer sandboxes? Maybe not initially but could be useful. EG
 work with a contractor on short lived project, make a developer sandbox and
@@ -213,7 +213,7 @@ Devs and Ops have admin rights in dev account.
 #### Build
 
 build account is a shared services account per team to support deployment of
-their products to test/prod. Services that should run here are:
+their products. Services that should run in build are:
 
 *  codepipeline, codebuild, codedeploy
 *  aggregator services like cloudwatch, logging, etc
@@ -320,18 +320,19 @@ Accounts come with certain default configurations
 #### [Billing](https://console.aws.amazon.com/billing/home?#/)
 
   Set a budget and know what you're spending! Look at the Billing and think
-  about how to reduce cost. create a billing alert that notifies account owners
-  when they're likely to overspend. Tags should be in place to estimate cost
-  per product, team, env, etc.
+  about how to reduce cost. create a billing alert that notifies account
+  product owners when they're likely to overspend. Tags should be in place to
+  evaluate cost per product, team, env, etc.
 
 #### [Cloudtrail](https://aws.amazon.com/cloudtrail/)
 
   Cloudtrail must be enabled in all regions and shipped with checksums to a
   central S3 bucket.
 
-#### [Security Hub](https://aws.amazon.com/security-hub/)
-
-  shall be enabled, consult it and see what it has to say about your account.
+#### [Security Hub](https://aws.amazon.com/security-hub/), [Guard Duty](https://docs.aws.amazon.com/guardduty/latest/ug/what-is-guardduty.html) and [Detective (preview)](https://docs.aws.amazon.com/detective/latest/adminguide/what-is-detective.html)
+  shall be enabled, aggregated in the core security account.
+ Consult these services and see what they have to say about your accounts.
+ Security is a shared responsibility and therefore everyone's concern.
 
 #### [Trusted Advisor](https://console.aws.amazon.com/trustedadvisor/home?#/dashboard)
 
