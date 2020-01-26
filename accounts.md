@@ -71,7 +71,7 @@ zone with shared services and well defined development and product accounts)
 
   * Two factor authentication must be enabled for root using a hardware token
     owned by the _other_fill_in_the_blank team
-  * Root useage shall be monitored and reported to security
+  * Root usage shall be monitored and reported to security
   * Changes that require root should not be a burden
   * Routine changes that require root should be automated, eg increase max
   number of vpcs should happen quickly and with little effort
@@ -220,10 +220,16 @@ Devs have admin rights in dev accounts.
 **Do we manage and what are Build accounts?**
 
 build accounts host team shared services to support deployment of their products
-to pre-production and production environments. Services that should run in build are:
+to pre-production and production environments. Services that could run in build are:
 
-*  codepipeline, codebuild, codedeploy
-*  aggregator services like cloudwatch, logging, etc
+[**codepipeline**](https://docs.aws.amazon.com/codepipeline/latest/userguide/welcome.html)
+
+[**codebuild**](https://docs.aws.amazon.com/codebuild/latest/userguide/welcome.html)
+
+[**elastic container registry (ecr)**](https://aws.amazon.com/ecr/)
+
+[**cloudwatch logging**](https://www.amazonaws.cn/en/cloudwatch/)
+
 
 Devs have limited/read-only role in build accounts. Ops have admin role.
 
@@ -235,7 +241,7 @@ shared account that hosts all pre-production endpoints of a team's product.
 * Cross account role allows a build account to deploy and configure
   pre-production resources in test.
 
-**Do we manage individual product acccounts?**
+**Do we manage individual product accounts?**
 
 Dedicated account for production endpoints
 
@@ -277,12 +283,12 @@ Allocate accounts to fit into a [secure cross account application delivery schem
 
 Accounts come with certain default configurations
 
-#### Certficates
+#### Certificates
 
   [ACM](https://aws.amazon.com/certificate-manager/) should be used to create
   certificates for use with AWS infrastructure (eg load balancers)
 
-#### Wild Card Certficates
+#### Wild Card Certificates
 
   wild card ACM certificates for *.$hostedzone are allowed in non-production
   environments. This is provided for convenience to allow developers to create
