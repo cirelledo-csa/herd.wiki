@@ -170,11 +170,15 @@ These teams would each have 5 accounts supporting their teams and products.
 
 **Question: Do we really need dev per team? Can we have single dev account shared by all teams and products?**
 
+**Question: Do we really need build per team? Can we have single build account shared by all teams and products?**
+
+**Question: Do we really need build? Can we use something else to deploy product endpoints?**
+
 **Question: Do we really need test per team? Can we have a shared test for all teams and and products ?**
 
 **Question: Do we really need test? Can we use dev to run non prod?**
 
-**Question: Do we really need account per product? Can we run all products in a single account?**
+**Question: Do we really need product accounts? Can we run all products in a single account?**
 
 **Suggestion: A team usually starts with a dev account and adds build/test/$product as needed.**
 
@@ -233,7 +237,7 @@ shared account that hosts all pre-production endpoints of a team's product.
 
 **Do we manage individual product acccounts?**
 
-Dedicated account for production endpoints of a product
+Dedicated account for production endpoints
 
 * Dev and Ops team have limited/read-only role.
 * Cross account role allows a build account to deploy and configure resources in
