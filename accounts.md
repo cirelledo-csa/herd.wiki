@@ -159,9 +159,9 @@ core accounts could have supporting functions like any other development product
 See below for details of what each account does. As an example let's pretend we
 support two teams in our primary EDP org:
 
-* The most awesome development team who own products called eeny and meeny.
+* The most awesome development team who own products eeny and meeny.
 
-* The business application development team who own products called miny and moe.
+* The business application development team who own products miny and moe.
 
 The awesome and business teams request "mad" and "bad" as their respective team names.
 These teams would each have 5 accounts supporting their teams and products.
