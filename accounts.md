@@ -1,18 +1,18 @@
 # Amazon Web Services Accounts
 
-## We use [AWS Organizations Service](https://aws.amazon.com/organizations/)
+## Will we use [**AWS Organizations Service**](https://aws.amazon.com/organizations/)?
 
 to aggregate accounts for economies of scale
 
-### We run all major work loads in a single primary organization with Education Discount Program (EDP)
+### Will we run all major work loads in a single primary organization with Education Discount Program (EDP)?
 
 to save $$$
 
-### We will run a secondary low cost "test" organization
+### Will we run a secondary low cost "test" organization?
 
 to test out organization features, scp, etc, in isolation from our primary EDP org. 
 
-### We use Organizational Units (OU)
+### Will we use [**Organizational Units (OU)**](https://docs.aws.amazon.com/organizations/latest/userguide/orgs_getting-started_concepts.html)?
 
 to separate tiers of accounts, eg dev vs test vs prod
 
@@ -22,46 +22,46 @@ dev/test/prod paradigm
 ![dev/test/prod paradigm?](images/devtestprod-ou.png)
 
 
-However there are other OU strategies. Consider aligning OU to a billing
-[strategy](https://aws.amazon.com/answers/account-management/aws-multi-account-billing-strategy/)
+However there are other OU strategies. Consider aligning OU to a [**billing
+strategy**](https://aws.amazon.com/answers/account-management/aws-multi-account-billing-strategy/)
 
-We may want to be able to host a secondary business team in our primary EDP organization so a business
+We may want to be able to host a secondary business unit in our primary EDP organization so a business
 focused OU strategy might be appropriate...
 
 ![business group](images/biz-ou.png)
 
-#### Have your cake and eat it. Our Hybrid OU strategy
+#### Have your cake and eat it. A Hybrid OU strategy
 
-* Two top Tiers: org master account with EDP, low spend test org master account
+**Two Organizations:** org master account with EDP, low spend test org master account
 
-* Tier 1: business Ous (biz1, biz2)
+* **EDP org Level 1 business OU tier:** biz1, biz2, etc
 
-* Tier 2: team Ous (team1, team2)
+* **EDP org Level 2 team OU tier:** team1, team2, team3, etc
 
-* Tier 3: environment OUs (dev/test/prod)
+* **EDP org Level 3 environment OU tier** dev/test/prod
 
-NOTE: OU tree under test org may be undefined as we use it to experiment with OU
-structure.
+**Test org OU tree** may be undefined as we use it to experiment with OU
+structure and governance.
 
-NOTE: We will start with a single tier 1 business OU under our master EDP but structure it so we can host
+**NOTE:** We will start with a single tier 1 business OU under our master EDP  but structure it so we can host
 future business under our primary EDP master that may have different OU needs from the initial business tier.
 
-### We have a coherent approach to services using [ServiceControlPolicies](https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_about-scps.html)
+### Will we have a coherent approach to services using [**ServiceControlPolicies**](https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_about-scps.html)?
 
 as guard rails to focus our efforts on what we need to do. Eg dev 
-accounts should be in an OU that prevent security group ingress from outside
+accounts should be in an OU that prevents security group ingress from outside
 our on prem cidr.
 
 Deployment of scp shall follow our OU structure, first in our test org, then in
 our edp org following team's dev, test, prod promotion.
 
-### We create and manage all accounts using [AWS Control Tower Service](https://aws.amazon.com/controltower/)
+### Will we create and manage all accounts using [**AWS Control Tower Service**](https://aws.amazon.com/controltower/)?
 
 to create automated set-up of secure, well-architected environments (landing
 zone with shared services and well defined development and product accounts)
 
 
-### Root
+### How will we manage Account Root?
 
   * Root account shall be owned by the _fill_in_the_blank team
   * email contact for root shall use $accountname@$roothostedzone
@@ -76,13 +76,13 @@ zone with shared services and well defined development and product accounts)
   * Routine changes that require root should be automated, eg increase max
   number of vpcs should happen quickly and with little effort
 
-### Account requests
+### How and when will we create accounts?
 
   New  accounts shall be requested through our central ticketing system.
-  Requests must include Product Name, Product Owner, Account contacts, Team Name, billing limit and
-  environment (dev/test/prod/etc) 
+  Requests must include Product Name, Product Owner, Account contacts, Team Name, OU, billing limit and
+  environment (dev/test/prod/etc) as needed.
 
-#### Account aliases
+#### How will we name account aliases?
 
   accounts are generally named after the team or product and environment,
   eg
@@ -91,19 +91,20 @@ zone with shared services and well defined development and product accounts)
   * incrediblesDev could be the dev account for the incredibles team
   * killerapp would be the account for the killerapp product.
 
-  NOTE: we can create alias for accounts but we may want to abstract our account
+  **NOTE:** we can create alias for accounts but we may want to abstract our account
   names from AWS alias, eg you probably can't create an account with alias
   "logs" and may have to give it a uniq name like acmeLogs.
 
   Team shared environments are build, dev and test and should have these as postfix.
   Product owners should choose Product and Team names with a preference for brevity.
 
-#### Account contacts
+#### Who shall be required account contacts?
 
-  * Product owner - name and email, alias is best
-  * Technical owner - name and email, alias is best
+  * Root owner - name and email, alias is best
+  * Team owner - name and email, alias is best
+  * (For product accounts) Product owner - name and email, alias is best
 
-### Account types
+### What kind of account types shall we manage?
 
 Accounts should fit into the landing zone paradigm:
 
@@ -122,30 +123,30 @@ Why?
 * product independence
 * ease of product retirement
 
-#### list of accounts
+#### What are the accounts we'll manage?
 
-##### core accounts
+##### Will we have core accounts?
 
 Service based accounts owned by the central administration team that serve the entire organization.
-Let's brand that team cat.
 
-NOTE Names are generic to protect the innocent - don't get hung up names, we will have name convention key:value food fight
-off line.
+**NOTE Names are generic to protect the innocent!**  Don't get hung up on names, we can have a name convention key:value food fight offline
 
-HINT: create a central store of these names in some central place so we can enforce them.
+**HINT:** create a central store of these names in some central place so we can enforce them.
 
-HINT: that central place should have programmatic api access, think s3,
-dynamodb, git, secretsmanager, etc...
+**HINT:** that central place should be a service with programmatic api access, eg s3, dynamodb, git, secretsmanager or similar
 
-* org master - master payer, billing service, org control
-look at these
-[services](https://docs.aws.amazon.com/organizations/latest/userguide/orgs_integrated-services-list.html)
+**org master** - master payer, billing service, org control look at these
+[**services**](https://docs.aws.amazon.com/organizations/latest/userguide/orgs_integrated-services-list.html)
 that work with organizations and figure out if and where to best use
-* log - organization cloudtrail, config aggregator, cloudwatch aggregator
-* security - guard duty, detective, macie, security hub aggregation
-* services - IAM/AD/systems manager/SSO/tag policies/service quotas/service
+
+**log** - organization cloudtrail, config aggregator, cloudwatch aggregator
+
+**security** - guard duty, detective, macie, security hub aggregation
+
+**services** - IAM/AD/systems manager/SSO/tag policies/service quotas/service
   catalog/resource access manager/
-* network - transit gw, direct connect, firewall manager, route 53 root level hosted
+
+**network** - transit gw, direct connect, firewall manager, route 53 root level hosted
   zones
 
 NOTE there are no "environments" for core accounts, eg no logDev vs logProd, just Log, Sec, Net, Srv for core accounts
@@ -153,37 +154,39 @@ NOTE think of these core services as products with owners, which means the
 core accounts could have supporting functions like any other development product
 
 
-####  customer accounts
+####  How will we organize customer accounts and OU order?
 
 See below for details of what each account does. As an example let's pretend we
-support a most awesome development team who owns 2 products, killer app
-one and killer app two. this team requests "mad" as their team name and ka1,
-ka2 for their product names. These would be the 5 accounts supporting the mad team's
-two products:
+support two teams in our primary EDP org:
 
+* The most awesome development team who own products called eeny and meeny.
 
-* madDev
-* madBuild
-* madTest
-* ka1
-* ka2
+* The business application development team who own products called miny and moe.
 
-NOTE: Do we really need test? Can we use dev to run non prod?
-NOTE: A team usually starts with a dev account and then adds
-build/test/$product as needed.
+The awesome and business teams request "mad" and "bad" as their respective team names.
+These teams would each have 5 accounts supporting their teams and products.
 
-Do we want per developer sandboxes? Maybe not initially but could be useful. EG
-work with a contractor on short lived project, make a developer sandbox and
-discard at completion of project.
+![Lord of the OU](images/LordOfTheOU.png)
 
-### Dev
+**Question: Do we really need dev per team? Can we have single dev account shared by all teams and products?**
+
+**Question: Do we really need test per team? Can we have a shared test for all teams and and products ?**
+
+**Question: Do we really need test? Can we use dev to run non prod?**
+
+**Question: Do we really need account per product? Can we run all products in a single account?**
+
+**Suggestion: A team usually starts with a dev account and adds build/test/$product as needed.**
+
+**Question: Do we want per developer sandboxes?** 
+Maybe not initially but could be useful. EG work with a contractor on short lived project, make a developer sandbox in the test org and discard at completion of project.
+
+### What is a Dev account?
 
 dev accounts are for a development team. This is typically a shared environment
 a team uses to work on their products.
 
-#### DO NOT ASSUME THAT BECAUSE IT WORKS IN DEV THAT IT IS READY TO BE PUT IN PRODUCTION
-
-Devs and Ops have admin rights in dev account.
+Devs have admin rights in dev accounts.
 
   * with great power comes great responsibility
 
@@ -210,52 +213,54 @@ Devs and Ops have admin rights in dev account.
 
       * don't know what that means? ask!
 
-#### Build
+**Do we manage and what are Build accounts?**
 
-build account is a shared services account per team to support deployment of
-their products. Services that should run in build are:
+build accounts host team shared services to support deployment of their products
+to pre-production and production environments. Services that should run in build are:
 
 *  codepipeline, codebuild, codedeploy
 *  aggregator services like cloudwatch, logging, etc
 
 Devs have limited/read-only role in build accounts. Ops have admin role.
 
-#### Test
+**Do we manage and what are Test accounts?**
 
-shared account that hosts all non production endpoints of a team's product.
-
-* Dev and Ops team have limited/read-only role.
-* Cross account role in these accounts allows the build account to deploy and configure resources.
-
-#### $Product
-
-Dedicated account for the production endpoints of a product
+shared account that hosts all pre-production endpoints of a team's product.
 
 * Dev and Ops team have limited/read-only role.
-* Cross account role in these accounts allows the build account to deploy and configure resources.
+* Cross account role allows a build account to deploy and configure
+  pre-production resources in test.
 
-NOTE: Who creates cross account roles and how?
+**Do we manage individual product acccounts?**
 
-#### account types to OU mapping
+Dedicated account for production endpoints of a product
+
+* Dev and Ops team have limited/read-only role.
+* Cross account role allows a build account to deploy and configure resources in
+  Product accounts.
+
+**Question: Who creates cross account roles and how?**
+
+**How do accounts fit into our OU mapping?**
 
 ##### Dev OU
 
-*Dev accounts
+Dev accounts
 
 ##### Test OU
 
-*Test accounts
+Test accounts
 
 ##### Prod OU
 
-$Product, core and *Build Accounts
+Product, Core and Build Accounts
 
-NOTE: think of test OU as dry run before promoting to Prod. This implies *Test
+**HINT: think of test OU as dry run before promoting to Prod.** This implies *Test
 accounts are preproduction environments that simulate production
 
 
 
-### Application delivery
+### How do we deliver products?
 
 Allocate accounts to fit into a [secure cross account application delivery scheme](https://aws.amazon.com/blogs/devops/aws-building-a-secure-cross-account-continuous-delivery-pipeline/)
 
@@ -263,21 +268,6 @@ Allocate accounts to fit into a [secure cross account application delivery schem
 
 * enterprise cicd details [here](https://aws-quickstart.s3.amazonaws.com/quickstart-trek10-serverless-enterprise-cicd/doc/serverless-cicd-for-the-enterprise-on-the-aws-cloud.pdf)
 
-### Account Roles
-
-#### Attach [AWS managed policies](https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies_job-functions.html)
-to roles assumed by people according to their responsibilites:
-
-    * Administrator
-    * Billing
-    * Database Administrator
-    * Data Scientist
-    * Developer Power User
-    * Network Administrator
-    * Security Auditor
-    * Support User
-    * System Administrator
-    * View-Only User
 
 ### Account conventions and services
 
@@ -306,7 +296,7 @@ Accounts come with certain default configurations
 #### Tags
 
   Useful tags should be deployed, cf
-  [tagging strategy](https://aws.amazon.com/answers/account-management/aws-tagging-strategies/)
+  [**tagging strategy**](https://aws.amazon.com/answers/account-management/aws-tagging-strategies/)
   Consider the use of a namespace if you have a tag standard you want, eg
   mytags: so that you can isolate mytags from yourtags.
   
@@ -314,35 +304,40 @@ Accounts come with certain default configurations
 
   * owner
 
-  NOTE: ownership of accounts is non negotiable, we do not support orphaned
-  accounts with no ownership
+ **WARNING: ownership of accounts is non negotiable, we do not support orphaned
+  accounts with no ownership**
 
-#### [Billing](https://console.aws.amazon.com/billing/home?#/)
+####  Billing
 
-  Set a budget and know what you're spending! Look at the Billing and think
-  about how to reduce cost. create a billing alert that notifies account
-  product owners when they're likely to overspend. Tags should be in place to
-  evaluate cost per product, team, env, etc.
+  Look at the [**Billing**](https://console.aws.amazon.com/billing/home?#/)
+  and think about how to reduce cost. create a billing alert that notifies
+  account product owners when they're likely to overspend. Tags should be in
+  place to evaluate cost per product, team, env, etc.  Set a budget and know
+  what you're spending!
 
-#### [Cloudtrail](https://aws.amazon.com/cloudtrail/)
+#### CloudTrail
 
-  Cloudtrail must be enabled in all regions and shipped with checksums to a
-  central S3 bucket.
+[**Cloudtrail**](https://aws.amazon.com/cloudtrail/) must be enabled in all regions and shipped with checksums to a
+  central S3 audit bucket.
 
-#### [Security Hub](https://aws.amazon.com/security-hub/), [Guard Duty](https://docs.aws.amazon.com/guardduty/latest/ug/what-is-guardduty.html) and [Detective (preview)](https://docs.aws.amazon.com/detective/latest/adminguide/what-is-detective.html)
-  shall be enabled, aggregated in the core security account.
+#### Security
+
+[**Security Hub**](https://aws.amazon.com/security-hub/), [**Guard Duty**](https://docs.aws.amazon.com/guardduty/latest/ug/what-is-guardduty.html) and [**Detective (preview)**](https://docs.aws.amazon.com/detective/latest/adminguide/what-is-detective.html)
+  shall be enabled and aggregated in a core security account.
  Consult these services and see what they have to say about your accounts.
  Security is a shared responsibility and therefore everyone's concern.
 
-#### [Trusted Advisor](https://console.aws.amazon.com/trustedadvisor/home?#/dashboard)
+#### Trusted Advisor
 
-  Consult it. This is where you can see service limits.
+  Consult [**Trusted Advisor**](https://console.aws.amazon.com/trustedadvisor/home?#/dashboard).
+  This is where you can see service limits.
 
-#### [Support](https://aws.amazon.com/premiumsupport/faqs/)
+#### Support
 
-Use it! Often. There is a significant cost to useful support (business level)
+is like voting - use [**Support**](https://aws.amazon.com/premiumsupport/faqs/)
+early and often. There is a significant cost to useful support (business level)
 so consider the value it brings to an account. Generally dev accounts are the
-best place to have business level support. Support can be turned on a la carte
-in an emergency provided we have an efficient root access mechanism.
+place where support is most useful. Support can be turned on a la carte in an
+emergency provided we have an efficient root access mechanism.
 Alternatively we should consider enterprise support to have a uniform support
 model.
