@@ -1,5 +1,9 @@
 # Amazon Web Services Accounts
 
+## Will we use a single [**AWS Account**](https://aws.amazon.com/account/)?
+
+surely you must be joking.
+
 ## Will we use [**AWS Organizations Service**](https://aws.amazon.com/organizations/)?
 
 to aggregate accounts for economies of scale
@@ -53,7 +57,7 @@ accounts should be in an OU that prevents security group ingress from outside
 our on prem cidr.
 
 Deployment of scp shall follow our OU structure, first in our test org, then in
-our edp org following team's dev, test, prod promotion.
+our edp org following business, team, dev, test, prod promotion.
 
 ### Will we create and manage all accounts using [**AWS Control Tower Service**](https://aws.amazon.com/controltower/)?
 
