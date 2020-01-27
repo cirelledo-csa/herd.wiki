@@ -1,5 +1,7 @@
 # Amazon Web Services Accounts
 
+How we use Organization Service to govern use of AWS
+
 ## Will we use a single [**AWS Account**](https://aws.amazon.com/account/)?
 
 surely you must be joking.
@@ -7,6 +9,11 @@ surely you must be joking.
 ## Will we use [**AWS Organizations Service**](https://aws.amazon.com/organizations/)?
 
 to aggregate accounts for economies of scale
+
+## Who owns our EDP Orgnization?
+
+Ops? Dev? DevOps?, DevSecOps?, DevSecFinOps? Do we use AWS as a utility for the
+common good or do we see it as infrastructure?
 
 ### Will we run all major work loads in a single primary organization with Education Discount Program (EDP)?
 
@@ -24,7 +31,6 @@ We probably want to roll out changes according to our long established
 dev/test/prod paradigm
 
 ![dev/test/prod paradigm?](images/devtestprod-ou.png)
-
 
 However there are other OU strategies. Consider aligning OU to a [**billing
 strategy**](https://aws.amazon.com/answers/account-management/aws-multi-account-billing-strategy/)
@@ -76,9 +82,7 @@ zone with shared services and well defined development and product accounts)
   * Two factor authentication must be enabled for root using a hardware token
     owned by the _other_fill_in_the_blank team
   * Root usage shall be monitored and reported to security
-  * Changes that require root should not be a burden
-  * Routine changes that require root should be automated, eg increase max
-  number of vpcs should happen quickly and with little effort
+  * [**Changes**](https://docs.aws.amazon.com/general/latest/gr/aws_tasks-that-require-root.html) that require root should not be a burden
 
 ### How and when will we create accounts?
 
