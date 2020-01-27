@@ -1,19 +1,47 @@
+Thist is currently a **DRAFT!**
+
+Deadline to convert from DRAFT to ACCEPTED STANDARD is **20200228**
+
+Deadline to convert from ACCEPTED STANDARD to ENFORCED POLICY is **20201228**
+
+Some ways to analyse this document:
+
+Are we asking the right questions?
+
+Will this document provide a structure we're happy using?
+
+Is this document consistent with our [**Cloud Strategy Document**](https://github.com/ucopacme/herd/wiki/csd) 
+
+
 # Amazon Web Services Accounts
 
-How we use Organization Service to govern use of AWS
+
+## Will we have an account [**strategy**](https://docs.aws.amazon.com/whitepapers/latest/cost-optimization-laying-the-foundation/aws-account-structure.html)?
+
+Yes!
 
 ## Will we use a single [**AWS Account**](https://aws.amazon.com/account/)?
 
-surely you must be joking.
+Surely you must be joking.
+
+## Will we use a multi-account standard?
+
+Yes!
 
 ## Will we use [**AWS Organizations Service**](https://aws.amazon.com/organizations/)?
 
 to aggregate accounts for economies of scale
 
+to enforce our multi-account standard
+
+## How do we use Organization Service to govern use of AWS
+
+via organizational units, scp and centralized services
+
 ## Who owns our EDP Orgnization?
 
 Ops? Dev? DevOps?, DevSecOps?, DevSecFinOps? Do we use AWS as a utility for the
-common good or do we see it as infrastructure?
+common good? Do we see it as infrastructure owned by ops? etc.
 
 ### Will we run all major work loads in a single primary organization with Education Discount Program (EDP)?
 
@@ -137,7 +165,7 @@ Why?
 
 Service based accounts owned by the central administration team that serve the entire organization.
 
-**NOTE Names are generic to protect the innocent!**  Don't get hung up on names, we can have a name convention key:value food fight offline
+**Names are generic to protect the innocent!**  Don't get hung up on names, we can have a name convention key:value food fight offline
 
 **HINT:** create a central store of these names in some central place so we can enforce them.
 
@@ -282,11 +310,17 @@ accounts are preproduction environments that simulate production
 
 ### How do we deliver products?
 
-Allocate accounts to fit into a [secure cross account application delivery scheme](https://aws.amazon.com/blogs/devops/aws-building-a-secure-cross-account-continuous-delivery-pipeline/)
+tl;dr humans -> git <- pipeline -> resources
 
-* ![cross account deployment scheme](https://d2908q01vomqb2.cloudfront.net/7719a1c782a1ba91c031a682a0a2f8658209adbf/2017/05/08/CrossAccount-CI-CD.jpg)
+Allocate accounts to fit into a [**secure cross account application delivery scheme**](https://aws.amazon.com/blogs/devops/aws-building-a-secure-cross-account-continuous-delivery-pipeline/)
 
-* enterprise cicd details [here](https://aws-quickstart.s3.amazonaws.com/quickstart-trek10-serverless-enterprise-cicd/doc/serverless-cicd-for-the-enterprise-on-the-aws-cloud.pdf)
+The picture below delivers a product that runs as a lambda function, but it could be any AWS services, eg
+3 tiered product using application load balancer, container based middleware and
+rds backend data base.
+
+![cross account deployment scheme](https://d2908q01vomqb2.cloudfront.net/7719a1c782a1ba91c031a682a0a2f8658209adbf/2017/05/08/CrossAccount-CI-CD.jpg)
+
+enterprise cicd details [**here**](https://aws-quickstart.s3.amazonaws.com/quickstart-trek10-serverless-enterprise-cicd/doc/serverless-cicd-for-the-enterprise-on-the-aws-cloud.pdf)
 
 
 ### Account conventions and services
