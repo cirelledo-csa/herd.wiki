@@ -6,15 +6,15 @@ Deadline to convert from ACCEPTED STANDARD to ENFORCED POLICY is **20201228**
 
 Some ways to analyse this document:
 
-Are we asking the right questions?
-
-Will this document provide a structure we're happy using?
-
-Is this document consistent with our [**Cloud Strategy Document**](https://github.com/ucopacme/herd/wiki/csd) 
-
+* Are we asking the right questions?
+* Will this document provide a structure we're happy using?
+* Will our account strategy be consistent with [well architected framework](https://github.com/ucopacme/herd/wiki/architecture)?
+* Is this document consistent with our [**Cloud Strategy Document**](https://github.com/ucopacme/herd/wiki/csd) 
+* Will there be an exception process?
+* Will there be a process to ammend this document?
+* How will this document be enforced?
 
 # Amazon Web Services Accounts
-
 
 ## Will we have an account [**strategy**](https://docs.aws.amazon.com/whitepapers/latest/cost-optimization-laying-the-foundation/aws-account-structure.html)?
 
