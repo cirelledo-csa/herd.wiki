@@ -9,16 +9,22 @@ Some ways to analyse this document:
 * Are we asking the right questions?
 * Will this document provide a structure we're happy using?
 * Will our account strategy be consistent with [well architected framework](https://github.com/ucopacme/herd/wiki/architecture)?
-* Is this document consistent with our [**Cloud Strategy Document**](https://github.com/ucopacme/herd/wiki/csd) 
-* Will there be an exception process?
+* Is this document consistent with our [**Cloud Strategy Document**](https://github.com/ucopacme/herd/wiki/csd)?
+* Will there be an [**exception process**](https://sp.ucop.edu/sites/its/apptech/enterprisearchitecture/Exception/Wiki%20Pages/Home.aspx)?
 * Will there be a process to ammend this document?
 * How will this document be enforced?
+* This account strategy and the accounts we manage are limited to necessary waste.
+  Does our account standard create value for the business?
 
 # Amazon Web Services Accounts
 
+Why do we use AWS Accounts?
+
+to deliver useful products
+
 ## Will we have an account [**strategy**](https://docs.aws.amazon.com/whitepapers/latest/cost-optimization-laying-the-foundation/aws-account-structure.html)?
 
-Yes!
+Yes! as detailed in this document.
 
 ## Will we use a single [**AWS Account**](https://aws.amazon.com/account/)?
 
@@ -26,57 +32,63 @@ Surely you must be joking.
 
 ## Will we use a multi-account standard?
 
-Yes!
+Yes! See below for details.
 
-## Will we use [**AWS Organizations Service**](https://aws.amazon.com/organizations/)?
+## Will we use [**AWS Organizations Service**](https://aws.amazon.com/organizations/) to manage our multi-account strategy?
 
-to aggregate accounts for economies of scale
+Yes! for these benefits:
 
-to enforce our multi-account standard
+* Centralized management of all our AWS accounts
+* Consolidated billing for all member accounts
+* Grouping accounts into organizational units (OUs) with differentiated policies
+  according to our OU tree.
+* Standardized tags across resources in our organization's accounts
+* Hierarchical grouping of our accounts to meet your budgetary, security, or compliance needs
+* Control over AWS services and API actions that each account can access via
+  SCP
+* Integration and support for AWS Identity and Access Management (IAM) which provides granular control over users and roles in individual accounts.
+* Integration with other AWS services
+* Eventually consistent data replication
 
 ## How do we use Organization Service to govern use of AWS
 
-via organizational units, scp and centralized services
-
-## Who owns our EDP Orgnization?
-
-Ops? Dev? DevOps?, DevSecOps?, DevSecFinOps? Do we use AWS as a utility for the
-common good? Do we see it as infrastructure owned by ops? etc.
+via aggregated billing, organizational units, scp and centralized services
 
 ### Will we run all major work loads in a single primary organization with Education Discount Program (EDP)?
 
-to save $$$
+Yes! to save %11 on our bill!
+
+## Who owns our EDP Orgnization?
+
+TBD. Ops? Dev? DevOps?, DevSecOps?, DevSecFinOps? Do we use AWS as a utility for the
+common good? Do we see it as infrastructure owned by ops? etc.
 
 ### Will we run a secondary low cost "test" organization?
 
-to test out organization features, scp, etc, in isolation from our primary EDP org. 
+TBD to test out organization features, scp, etc, in isolation from our primary EDP org. 
 
 ### Will we use [**Organizational Units (OU)**](https://docs.aws.amazon.com/organizations/latest/userguide/orgs_getting-started_concepts.html)?
 
-to separate tiers of accounts, eg dev vs test vs prod
+Yes!  to separate tiers of account.
 
-We probably want to roll out changes according to our long established
+We probably want to differentiate and roll out changes according to a
 dev/test/prod paradigm
+
+**Question how do we promote changes to an OU?**
 
 ![dev/test/prod paradigm?](images/devtestprod-ou.png)
 
 However there are other OU strategies. Consider aligning OU to a [**billing
 strategy**](https://aws.amazon.com/answers/account-management/aws-multi-account-billing-strategy/)
 
-We may want to be able to host a secondary business unit in our primary EDP organization so a business
-focused OU strategy might be appropriate...
 
-![business group](images/biz-ou.png)
-
-#### Have your cake and eat it. A Hybrid OU strategy
+#### Have your OU and eat it. A Hybrid OU strategy
 
 **Two Organizations:** org master account with EDP, low spend test org master account
 
 * **EDP org Level 1 business OU tier:** biz1, biz2, etc
 
-* **EDP org Level 2 team OU tier:** team1, team2, team3, etc
-
-* **EDP org Level 3 environment OU tier** dev/test/prod
+* **EDP org Level 2 environment OU tier** dev/test/prod
 
 **Test org OU tree** may be undefined as we use it to experiment with OU
 structure and governance.
@@ -91,13 +103,46 @@ accounts should be in an OU that prevents security group ingress from outside
 our on prem cidr.
 
 Deployment of scp shall follow our OU structure, first in our test org, then in
-our edp org following business, team, dev, test, prod promotion.
+our edp org following  dev, test, prod promotion.
 
-### Will we create and manage all accounts using [**AWS Control Tower Service**](https://aws.amazon.com/controltower/)?
+## What are the scp?
 
-to create automated set-up of secure, well-architected environments (landing
+These are the bare minimum [**required**](https://docs.aws.amazon.com/controltower/latest/userguide/mandatory-guardrails.html)
+
+This list will grow as we define and refine our control policy standards
+
+## How do we decide if/how/what to modify scp?
+
+TBD
+
+### Will we use [**AWS Control Tower Service**](https://aws.amazon.com/controltower/)?
+
+TBD, to create automated set-up and governance of secure, well-architected environments (landing
 zone with shared services and well defined development and product accounts)
 
+### Why use Control Tower?
+
+#### Account Blueprints for
+
+* identity management
+* federated access to accounts
+* centralized logging
+* cross-account security audits
+* workflows for provisioning accounts
+* account baselines with network configurations
+
+#### Automated ongoing policy management
+
+* guardrails -  strongly recommended service control policies (SCPs)
+* policy violation detection using AWS Config rules -  rules remain in effect as new accounts are created and applied to existing accounts
+* summary report of how accounts conforms to our enabled policies.
+* policy-level summaries of our AWS environment
+
+#### Integrated dashboard
+
+* provisioned accounts details
+* guardrails enabled across our accounts
+* account compliance status
 
 ### How will we manage Account Root?
 
@@ -163,7 +208,9 @@ Why?
 
 ##### Will we have core accounts?
 
-Service based accounts owned by the central administration team that serve the entire organization.
+Service based accounts owned by the central administration team that serve the
+entire organization. Core accounts will be Org (master), Log, Net, Srv and Sec, see below for
+details of what each account does.
 
 **Names are generic to protect the innocent!**  Don't get hung up on names, we can have a name convention key:value food fight offline
 
@@ -171,26 +218,61 @@ Service based accounts owned by the central administration team that serve the e
 
 **HINT:** that central place should be a service with programmatic api access, eg s3, dynamodb, git, secretsmanager or similar
 
-**org master** - master payer, billing service, org control look at these
-[**services**](https://docs.aws.amazon.com/organizations/latest/userguide/orgs_integrated-services-list.html)
-that work with organizations and figure out if and where to best use
-
-**log** - organization cloudtrail, config aggregator, cloudwatch aggregator
-
-**security** - guard duty, detective, macie, security hub aggregation
-
-**services** - IAM/AD/systems manager/SSO/tag policies/service quotas/service
-  catalog/resource access manager/
-
-**network** - transit gw, direct connect, firewall manager, route 53 root level hosted
-  zones
-
-NOTE there are no "environments" for core accounts, eg no logDev vs logProd, just Log, Sec, Net, Srv for core accounts
-NOTE think of these core services as products with owners, which means the
+**NOTE** There are no "environments" for core accounts, eg no logDev vs logProd, just Log, Sec, Net, Srv for core accounts.
+Think of these core services as products with owners, which means the
 core accounts could have supporting functions like any other development product
 
+**Log account** 
+
+* [**organization cloudtrail**](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/creating-trail-organization.html)
+* [**config aggregator**](https://docs.aws.amazon.com/config/latest/developerguide/aggregate-data.html)
+
+TBD logs from cloudwatch, app, s3, load balancer, waf, etc logs
+
+**Question** Do we use our logs? How? We should consider a service like
+[**splunk**]( https://www.splunk.com) or [**datadog**](https://www.datadoghq.com/) to gain operational and security insight.
+Do we want to build our own log analytics?...
+
+**Net account** 
+
+* [**transit gateway**](https://aws.amazon.com/transit-gateway/)
+* [**direct connect**](https://aws.amazon.com/directconnect/)
+* [**firewall manager**](https://aws.amazon.com/firewall-manager/)
+* route 53 root level [**hosted zones**](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/hosted-zones-working-with.html)
+
+**Org**
+
+* [**master payer**](https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/consolidated-billing.html)
+* [**billing service**]()
+* TBD org control of [**services**](https://docs.aws.amazon.com/organizations/latest/userguide/orgs_integrated-services-list.html)
+
+**Sec**
+
+* [**guard duty**](https://aws.amazon.com/guardduty/)
+* [**detective**](https://aws.amazon.com/detective/)
+* TBD [**macie**](https://aws.amazon.com/macie/)
+* [**security hub aggregation**](https://docs.aws.amazon.com/securityhub/latest/userguide/what-is-securityhub.html)
+
+**Srv**
+
+* [**IAM**](https://docs.aws.amazon.com/IAM/latest/UserGuide/introduction.html)
+* TBD [**AD**](https://docs.aws.amazon.com/directory-service/)
+* TBD [**Systems Manager**](https://docs.aws.amazon.com/systems-manager/latest/userguide/what-is-systems-manager.html)
+* TBD [**SSO**](https://aws.amazon.com/single-sign-on/)
+* TBD [**tag policies**](https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_tag-policies.html)
+* TBD [**resource groups**](https://docs.aws.amazon.com/ARG/latest/userguide/welcome.html)
+* TBD [**service quotas**](https://docs.aws.amazon.com/servicequotas/latest/userguide/intro.html)
+* TBD [**service catalog**](https://aws.amazon.com/servicecatalog/?aws-service-catalog.sort-by=item.additionalFields.createdDate&aws-service-catalog.sort-order=desc)
+* TBD [**resource access manager**](https://aws.amazon.com/ram/)
 
 ####  How will we organize customer accounts and OU order?
+
+TL;DR accounts fit into three OUs:
+
+* [**dev**] where development teams develop their products
+* [**test**] where development teams test their products
+* [**prod**] where development teams deploy their products
+
 
 See below for details of what each account does. As an example let's pretend we
 support two teams in our primary EDP org:
@@ -312,6 +394,8 @@ accounts are preproduction environments that simulate production
 
 tl;dr humans -> git <- pipeline -> resources
 
+**Note** we use codecommit as an example of an easy to use and secure git service. It could be some other git service like github.
+
 Allocate accounts to fit into a [**secure cross account application delivery scheme**](https://aws.amazon.com/blogs/devops/aws-building-a-secure-cross-account-continuous-delivery-pipeline/)
 
 The picture below delivers a product that runs as a lambda function, but it could be any AWS services, eg
@@ -384,7 +468,12 @@ Accounts come with certain default configurations
 #### Trusted Advisor
 
   Consult [**Trusted Advisor**](https://console.aws.amazon.com/trustedadvisor/home?#/dashboard).
-  This is where you can see service limits.
+  This is where you can see service limits. Ops should have a global view of
+  service limits and capacity. Devs should know their service limits.
+
+#### How do we control service level increaces
+
+TBD, would like to see self service of service limit with some approval process.
 
 #### Support
 
@@ -395,3 +484,15 @@ place where support is most useful. Support can be turned on a la carte in an
 emergency provided we have an efficient root access mechanism.
 Alternatively we should consider enterprise support to have a uniform support
 model.
+
+## Lessons Learned
+We have used AWS for 3 years as of 12/2019.
+
+### Production endpoints in Shared accounts sucks. 
+### Production endpoints in non production accounts super sucks. 
+### Imposing our org chart on AWS services is no good. 
+### It's easy to spend stupid money in aws.
+### It's effective but chaotic to grant developers admin rights in "dev" accounts.
+### Products built with pure AWS are awesome
+### We fail to maximize value when we build custom human deployed resources in AWS
+### IAM is a pain
