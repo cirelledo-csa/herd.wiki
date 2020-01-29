@@ -113,7 +113,8 @@ This list will grow as we define and refine our control policy standards
 
 ## How do we decide if/how/what to modify scp?
 
-TBD
+TBD but there should probably be change management and a deployment method that
+follows our dev/test/prod OU structure.
 
 ### Will we use [**AWS Control Tower Service**](https://aws.amazon.com/controltower/)?
 
@@ -122,8 +123,8 @@ zone with shared services and well defined development and product accounts)
 
 ### [**Why use Control Tower**](https://aws.amazon.com/controltower/faqs/)?
 
-Because it's a supported service that allows us to control underlying services
-in an organization. Specifically it provides:
+It's a supported service and the easiest way to set up and govern AWS at scale.
+Specifically it provides:
 
 #### Account Blueprints for
 
