@@ -4,14 +4,14 @@ Deadline to convert from DRAFT to ACCEPTED STANDARD is **20200228**
 
 Deadline to convert from ACCEPTED STANDARD to ENFORCED POLICY is **20201228**
 
-Some ways to analyse this document:
+Some ways to analyze this document:
 
 * Are we asking the right questions?
 * Will this document provide a structure we're happy using?
 * Will our account strategy be consistent with [well architected framework](https://github.com/ucopacme/herd/wiki/architecture)?
 * Is this document consistent with our [**Cloud Strategy Document**](https://github.com/ucopacme/herd/wiki/csd)?
 * Will there be an [**exception process**](https://sp.ucop.edu/sites/its/apptech/enterprisearchitecture/Exception/Wiki%20Pages/Home.aspx)?
-* Will there be a process to ammend this document?
+* Will there be a process to amend this document?
 * How will this document be enforced?
 * This account strategy and the accounts we manage are limited to necessary waste.
   Does our account standard create value for the business?
@@ -58,7 +58,7 @@ via aggregated billing, organizational units, scp and centralized services
 
 Yes! to save %11 on our bill!
 
-## Who owns our EDP Orgnization?
+## Who owns our EDP Organization?
 
 TBD. Ops? Dev? DevOps?, DevSecOps?, DevSecFinOps? Do we use AWS as a utility for the
 common good? Do we see it as infrastructure owned by ops? etc.
@@ -100,10 +100,10 @@ future business under our primary EDP master that may have different OU needs fr
 
 as guard rails to focus our efforts on what we need to do. Eg dev 
 accounts should be in an OU that prevents security group ingress from outside
-our on prem cidr.
+our on prem CIDR.
 
 Deployment of scp shall follow our OU structure, first in our test org, then in
-our edp org following  dev, test, prod promotion.
+our EDP Org following  dev, test, prod promotion.
 
 ## What are the scp?
 
@@ -120,7 +120,10 @@ TBD
 TBD, to create automated set-up and governance of secure, well-architected environments (landing
 zone with shared services and well defined development and product accounts)
 
-### Why use Control Tower?
+### [**Why use Control Tower**](https://aws.amazon.com/controltower/faqs/)?
+
+Because it's a supported service that allows us to control underlying services
+in an organization. Specifically it provides:
 
 #### Account Blueprints for
 
@@ -288,7 +291,7 @@ These teams would each have 5 accounts supporting their teams and products.
 
 **Question: Do we really need dev per team? Can we have single dev account shared by all teams and products?**
 
-**Question: Do we really need dev accounts? Can teams diy dev?**
+**Question: Do we really need dev accounts? Can teams BYO/DIY dev?**
 
 **Question: Do we really need build per team? Can we have single build account shared by all teams and products?**
 
@@ -327,7 +330,7 @@ Devs have admin rights in dev accounts.
     AWS.
 
 
-  * generally you should restrict access to your poc efforts to our on prem
+  * generally you should restrict access to your proof of concept efforts to our on prem
     network
 
 
@@ -471,7 +474,7 @@ Accounts come with certain default configurations
   This is where you can see service limits. Ops should have a global view of
   service limits and capacity. Devs should know their service limits.
 
-#### How do we control service level increaces
+#### How do we control service level limits
 
 TBD, would like to see self service of service limit with some approval process.
 
@@ -488,11 +491,12 @@ model.
 ## Lessons Learned
 We have used AWS for 3 years as of 12/2019.
 
-### Production endpoints in Shared accounts sucks. 
-### Production endpoints in non production accounts super sucks. 
+### Production endpoints in Shared accounts are no good. 
 ### Imposing our org chart on AWS services is no good. 
-### It's easy to spend stupid money in aws.
+### We mostly run 3 tier products.
+### It's easy to spend stupid money in AWS.
 ### It's effective but chaotic to grant developers admin rights in "dev" accounts.
-### Products built with pure AWS are awesome
-### We fail to maximize value when we build custom human deployed resources in AWS
+### Products built with pure AWS are awesome.
+### Unmanaged and ungoverned AWS resources are technical debt.
+### Governance, automation and reusable architecture are critical to our ability to scale.
 ### IAM is a pain
