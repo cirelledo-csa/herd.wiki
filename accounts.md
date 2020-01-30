@@ -59,7 +59,7 @@ Yes!
 
 ## What is our multi-account strategy for development groups/teams?
 
-Each team or development group may have three separate accounts:
+Three types of accounts will be used to support teams or development groups:
 
 * [**dev**](https://github.com/ucopacme/herd/wiki/deployment#what-is-a-dev-account) aka sandbox, poc
 * [**build**](https://github.com/ucopacme/herd/wiki/deployment#what-is-a-build-account) aka team shared
@@ -72,12 +72,13 @@ Each product has a dedicated account to host a team's production resources
 
 * [**product**](https://github.com/ucopacme/herd/wiki/deployment#what-is-a-product-account) aka prod, prodution
 
-**NOTE** production only runs in a dedicated production account
+**NOTE** production resources of a product can only run in a dedicated production account
+
 **NOTE** there can be flexibility in where development teams run their non
-production endpoints, eg one team might want run UAT/QA/STAGE versions of their
-product in their product account to most closely simulate production, others
+production endpoints, eg one team might want run versions UAT/QA/STAGE of their
+product in their product account to most closely simulate "production", others
 might prefer to run these psuedo production versions in their dev or test
-account.  
+account.
 
 ## What is our multi-account strategy for core services?
 
@@ -90,16 +91,12 @@ Log, Net, Srv and Sec, see below for details of what each account does.
 **Names are generic to protect the innocent!**  Don't get hung up on names, we
 can have a name convention key:value food fight offline
 
-**HINT:** create a central store with programmatic api access (eg s3, dynamodb,
-git, secretsmanager) of these names in some central place so we can query and
-enforce them.
-
 **Log account AKA log archive** 
 
 * global audit trail [**organization cloudtrail**](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/creating-trail-organization.html)
 * global configuration state [**config aggregator**](https://docs.aws.amazon.com/config/latest/developerguide/aggregate-data.html)
 
-TBD logs from cloudwatch, app, s3, load balancer, waf, etc logs
+TBD other logs from cloudwatch, app, s3, load balancer, waf, etc 
 
 **Question** Do we use our logs? How? We should consider a service like
 [**splunk**]( https://www.splunk.com) or [**datadog**](https://www.datadoghq.com/) to gain operational and security insight.
@@ -191,7 +188,7 @@ Accounts come with certain default configurations
 
 #### Wild Card Certificates
 
-wild card ACM certificates for *$accountname.$roothostedzone are for
+wild card ACM certificates for anything.$accountname.$roothostedzone are for
 convenience to allow developers to create development endpoints without having
 to allocate certificates for each application in development. Production certs
 must have a valid cert for $product.fqdn
