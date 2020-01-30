@@ -115,7 +115,6 @@ Do we want to build our own log analytics?...
 
 * [**master payer**](https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/consolidated-billing.html)
 * [**billing service**]()
-* TBD org control of [**services**](https://docs.aws.amazon.com/organizations/latest/userguide/orgs_integrated-services-list.html)
 
 **Sec account AKA security**
 

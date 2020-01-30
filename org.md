@@ -52,7 +52,7 @@ Test accounts
 
 Product, Core and Build Accounts
 
-**HINT: think of test OU as dry run before promoting to Prod.** This implies *Test
+**HINT:** think of test OU as dry run before promoting to Prod. This implies *Test
 accounts are preproduction environments that simulate production
 
 
@@ -76,7 +76,7 @@ Yes!  to separate tiers of account.
 We probably want to differentiate and roll out changes according to a
 dev/test/prod paradigm
 
-**Question how do we promote changes to an OU?**
+**Question** how do we promote changes to an OU?
 
 ![dev/test/prod paradigm?](images/devtestprod-ou.png)
 
@@ -118,6 +118,28 @@ This list will grow as we define and refine our control policy standards
 TBD but there should probably be change management and a deployment method that
 follows our dev/test/prod OU structure.
 
-### Will we use [**AWS Control Tower Service**](https://github.com/ucopacme/herd/wiki/control-tower)?
+## what services that integrate with Organizations will we use?
 
-TBD
+These are the [**services**](https://docs.aws.amazon.com/organizations/latest/userguide/orgs_integrated-services-list.html)
+that  integrate with organizations
+
+These are the services we should implement at the organization level
+
+* Enable governance, compliance, and operational and risk auditing of our AWS accounts with [**AWS Cloud Trail and Organizations Service**](https://docs.aws.amazon.com/organizations/latest/userguide/services-that-can-integrate-ct.html)?
+
+* TBD [**sharing**](https://docs.aws.amazon.com/AmazonCloudWatch/latest/events/CloudWatchEvents-CrossAccountEventDelivery.html) CloudWatch Events across all accounts in our organization
+
+* Organization-wide view of our compliance status with [**AWS config Service**](https://docs.aws.amazon.com/organizations/latest/userguide/services-that-can-integrate-config.html)
+
+* Enforce compliance regulations on all of our AWS accounts with [**AWS Control Tower Service**](https://github.com/ucopacme/herd/wiki/control-tower)?
+
+* TBD Integrate AWS Directory Service with AWS Organizations for seamless directory sharing across multiple accounts and any VPC in a Region with [**AWS Directory Service**](https://docs.aws.amazon.com/organizations/latest/userguide/services-that-can-integrate-ads.html)
+
+* TBD centrally configure and manage AWS WAF rules across accounts in our organization with [**AWS Firewall Manager**](https://docs.aws.amazon.com/organizations/latest/userguide/services-that-can-integrate-fms.html)
+
+* Single sign-on services for all of our accounts and cloud applications with [**AWS SSO**](https://docs.aws.amazon.com/organizations/latest/userguide/services-that-can-integrate-peregrine.html)
+
+* TBD Visibility and control of our virtual machine resources with [**AWS Systems Manager**](https://docs.aws.amazon.com/organizations/latest/userguide/services-that-can-integrate-systems-manager.html)
+
+* Standardize tags across resources in your organization's accounts with [**Tag Policies**](https://docs.aws.amazon.com/organizations/latest/userguide/orgs_integrate_services-tag-policies.html)
+
