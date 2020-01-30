@@ -20,7 +20,7 @@ Some ways to analyze this document:
 
 ## Why do we use AWS Accounts?
 
-to deliver secure, cost effective useful products
+to deliver secure, cost effective and useful products
 
 ## How do we secure our AWS accounts?
 
@@ -64,11 +64,24 @@ Each team or development group may have three separate accounts:
 * [**dev**](https://github.com/ucopacme/herd/wiki/deployment#what-is-a-dev-account) aka sandbox, poc
 * [**build**](https://github.com/ucopacme/herd/wiki/deployment#what-is-a-build-account) aka team shared
   services 
-* [**test**](https://github.com/ucopacme/herd/wiki/deployment#what-is-a-test-account)  aka pre-prod
+* [**test**](https://github.com/ucopacme/herd/wiki/deployment#what-is-a-test-account)  aka pre-prod, qa, uat, staging
+
+## What is our multi-account strategy for hosting products in AWS?
+
+Each product has a dedicated account to host a team's production resources
+
+* [**product**](https://github.com/ucopacme/herd/wiki/deployment#what-is-a-product-account) aka prod, prodution
+
+**NOTE** production only runs in a dedicated production account
+**NOTE** there can be flexibility in where development teams run their non
+production endpoints, eg one team might want run UAT/QA/STAGE versions of their
+product in their product account to most closely simulate production, others
+might prefer to run these psuedo production versions in a dev or testing
+account.  
 
 ## What is our multi-account strategy for core services?
 
-Core shared services accounts owned by central ops teams will suppport
+Core shared services accounts owned by central ops teams will support
 development teams/groups. These service based accounts will be Org (master), Log, Net, Srv and Sec, see below for
 details of what each account does.
 
@@ -82,8 +95,8 @@ enforce them.
 
 **Log account AKA log archive** 
 
-* [**organization cloudtrail**](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/creating-trail-organization.html)
-* [**config aggregator**](https://docs.aws.amazon.com/config/latest/developerguide/aggregate-data.html)
+* global audit trail [**organization cloudtrail**](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/creating-trail-organization.html)
+* global configuration state [**config aggregator**](https://docs.aws.amazon.com/config/latest/developerguide/aggregate-data.html)
 
 TBD logs from cloudwatch, app, s3, load balancer, waf, etc logs
 
@@ -93,10 +106,10 @@ Do we want to build our own log analytics?...
 
 **Net account AKA Network** 
 
-* [**transit gateway**](https://aws.amazon.com/transit-gateway/)
-* [**direct connect**](https://aws.amazon.com/directconnect/)
-* [**firewall manager**](https://aws.amazon.com/firewall-manager/)
-* route 53 root level [**hosted zones**](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/hosted-zones-working-with.html)
+* Connect Virtual Private Clouds (VPCs) and on-premises networks to a single [**transit gateway**](https://aws.amazon.com/transit-gateway/)
+* Dedicated network connection from our data centers to AWS with [**direct connect**](https://aws.amazon.com/directconnect/)
+* Configure and manage firewall rules across our accounts and applications with [**firewall manager**](https://aws.amazon.com/firewall-manager/)
+* Central delegated route 53 root level [**hosted zones**](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/hosted-zones-working-with.html)
 
 **Org account AKA Organization Master**
 
@@ -106,22 +119,29 @@ Do we want to build our own log analytics?...
 
 **Sec account AKA security**
 
-* [**guard duty**](https://aws.amazon.com/guardduty/)
-* [**detective**](https://aws.amazon.com/detective/)
-* TBD [**macie**](https://aws.amazon.com/macie/)
-* [**security hub aggregation**](https://docs.aws.amazon.com/securityhub/latest/userguide/what-is-securityhub.html)
+* Continuously monitor for malicious activity and unauthorized behavior to protect our AWS accounts and workloads with [**guard duty**](https://aws.amazon.com/guardduty/)
+* Analyze, investigate, and quickly identify root causes of potential
+  security issues or suspicious activities with [**detective**](https://aws.amazon.com/detective/)
+* TBD machine learning to automatically discover, classify, and protect sensitive data in AWS [**macie**](https://aws.amazon.com/macie/)
+* Comprehensive view of our security state in AWS with [**security hub aggregation**](https://docs.aws.amazon.com/securityhub/latest/userguide/what-is-securityhub.html)
 
 **Srv account AKA Shared Services**
 
-* [**IAM**](https://docs.aws.amazon.com/IAM/latest/UserGuide/introduction.html)
-* TBD [**AD**](https://docs.aws.amazon.com/directory-service/)
-* TBD [**Systems Manager**](https://docs.aws.amazon.com/systems-manager/latest/userguide/what-is-systems-manager.html)
-* TBD [**SSO**](https://aws.amazon.com/single-sign-on/)
-* TBD [**tag policies**](https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_tag-policies.html)
-* TBD [**resource groups**](https://docs.aws.amazon.com/ARG/latest/userguide/welcome.html)
-* TBD [**service quotas**](https://docs.aws.amazon.com/servicequotas/latest/userguide/intro.html)
-* TBD [**service catalog**](https://aws.amazon.com/servicecatalog/?aws-service-catalog.sort-by=item.additionalFields.createdDate&aws-service-catalog.sort-order=desc)
-* TBD [**resource access manager**](https://aws.amazon.com/ram/)
+* securely control access to AWS resources with [**IAM**](https://docs.aws.amazon.com/IAM/latest/UserGuide/introduction.html)
+* TBD [**AD**](https://docs.aws.amazon.com/directoryservice/latest/admin-guide/what_is.html#choosing_an_option)
+* TBD  view and control virtual machines with [**Systems Manager**](https://docs.aws.amazon.com/systems-manager/latest/userguide/what-is-systems-manager.html)
+* TBD centrally manage access to multiple AWS accounts and business applications and provide users with single sign-on access to all their assigned accounts and applications from one place with [**SSO**](https://aws.amazon.com/single-sign-on/)
+* TBD maintain consistent tags with [**tag policies**](https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_tag-policies.html)
+* TBD manage and automate tasks on large numbers of resources at one time with [**resource groups**](https://docs.aws.amazon.com/ARG/latest/userguide/welcome.html)
+* TBD view and manage our quotas from a central location with [**service quotas**](https://docs.aws.amazon.com/servicequotas/latest/userguide/intro.html)
+* TBD manage catalogs of IT services approved for use on AWS with [**service catalog**](https://aws.amazon.com/servicecatalog/?aws-service-catalog.sort-by=item.additionalFields.createdDate&aws-service-catalog.sort-order=desc)
+* TBD share AWS resources with within our AWS Organization with [**resource access manager**](https://aws.amazon.com/ram/)
+
+**NOTE the distribution and allocation of these supporting services could be
+split into more refined accounts, eg maybe IAM/SSO/AD are grouped in one
+account dedicated to iam type services while systems manager and resource
+groups grouped in another as they relate to ec2. The main thing is that the
+service accounts are logically grouped for function.
 
 ## Will we use AWS Organizations Service to manage our multi-account strategy?
 
