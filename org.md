@@ -1,0 +1,123 @@
+# [**AWS Organizations Service**](https://aws.amazon.com/organizations/)
+
+How we use Organizations service manage our AWS multi-account strategy
+
+ These are some of the benefits of aggregating AWS under a single organization:
+
+* Centralized management of all our AWS accounts
+* Consolidated billing for all member accounts
+* Grouping accounts into organizational units (OUs) with differentiated policies
+  according to our OU tree.
+* Standardized tags across resources in our organization's accounts
+* Hierarchical grouping of our accounts to meet your budgetary, security, or compliance needs
+* Control over AWS services and API actions that each account can access via
+  SCP
+* Integration and support for AWS Identity and Access Management (IAM) which provides granular control over users and roles in individual accounts.
+* Integration with other AWS services
+* Eventually consistent data replication
+to evaluate and track our security baselines.
+
+####  How will we organize customer accounts and OU order?
+
+TL;DR accounts fit into three OUs:
+
+* [**dev**] where development teams develop their products
+* [**test**] where development teams test their products
+* [**prod**] where development teams deploy their products
+
+
+See below for details of what each account does. As an example let's pretend we
+support two teams in our primary EDP org:
+
+* The most awesome development team who own products eeny and meeny.
+
+* The business application development team who own products miny and moe.
+
+The awesome and business teams request "mad" and "bad" as their respective team names.
+These teams would each have 5 accounts supporting their teams and products.
+
+![Lord of the OU](images/LordOfTheOU.png)
+
+**How do accounts fit into our OU mapping?**
+
+##### Dev OU
+
+Dev accounts
+
+##### Test OU
+
+Test accounts
+
+##### Prod OU
+
+Product, Core and Build Accounts
+
+**HINT: think of test OU as dry run before promoting to Prod.** This implies *Test
+accounts are preproduction environments that simulate production
+
+
+### Will we run all major work loads in a single primary organization with Education Discount Program (EDP)?
+
+Yes! to save %11 on our bill!
+
+## Who owns our EDP Organization?
+
+TBD. Ops? Dev? DevOps?, DevSecOps?, DevSecFinOps? Do we use AWS as a utility for the
+common good? Do we see it as infrastructure owned by ops? etc.
+
+### Will we run a secondary low cost "test" organization?
+
+TBD to test out organization features, scp, etc, in isolation from our primary EDP org. 
+
+### Will we use [**Organizational Units (OU)**](https://docs.aws.amazon.com/organizations/latest/userguide/orgs_getting-started_concepts.html)?
+
+Yes!  to separate tiers of account.
+
+We probably want to differentiate and roll out changes according to a
+dev/test/prod paradigm
+
+**Question how do we promote changes to an OU?**
+
+![dev/test/prod paradigm?](images/devtestprod-ou.png)
+
+However there are other OU strategies. Consider aligning OU to a [**billing
+strategy**](https://aws.amazon.com/answers/account-management/aws-multi-account-billing-strategy/)
+
+
+#### Have your OU and eat it. A Hybrid OU strategy
+
+**Two Organizations:** org master account with EDP, low spend test org master account
+
+* **EDP org Level 1 business OU tier:** biz1, biz2, etc
+
+* **EDP org Level 2 environment OU tier** dev/test/prod
+
+**Test org OU tree** may be undefined as we use it to experiment with OU
+structure and governance.
+
+**NOTE:** We will start with a single tier 1 business OU under our master EDP  but structure it so we can host
+future business under our primary EDP master that may have different OU needs from the initial business tier.
+
+### Will we have a coherent approach to services using [**ServiceControlPolicies**](https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_about-scps.html)?
+
+as guard rails to focus our efforts on what we need to do. Eg dev 
+accounts should be in an OU that prevents security group ingress from outside
+our on prem CIDR.
+
+Deployment of scp shall follow our OU structure, first in our test org, then in
+our EDP Org following  dev, test, prod promotion.
+
+## What are the scp?
+
+These are the bare minimum [**required**](https://docs.aws.amazon.com/controltower/latest/userguide/mandatory-guardrails.html)
+
+This list will grow as we define and refine our control policy standards
+
+## How do we decide if/how/what to modify scp?
+
+TBD but there should probably be change management and a deployment method that
+follows our dev/test/prod OU structure.
+
+### Will we use [**AWS Control Tower Service**](https://github.com/ucopacme/herd/wiki/control-tower)?
+
+TBD
