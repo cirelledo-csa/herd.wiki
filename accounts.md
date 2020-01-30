@@ -76,18 +76,19 @@ Each product has a dedicated account to host a team's production resources
 **NOTE** there can be flexibility in where development teams run their non
 production endpoints, eg one team might want run UAT/QA/STAGE versions of their
 product in their product account to most closely simulate production, others
-might prefer to run these psuedo production versions in a dev or testing
+might prefer to run these psuedo production versions in their dev or test
 account.  
 
 ## What is our multi-account strategy for core services?
 
 Core shared services accounts owned by central ops teams will support
-development teams/groups. These service based accounts will be Org (master), Log, Net, Srv and Sec, see below for
-details of what each account does.
+development teams/groups. These service based accounts will be Org (master),
+Log, Net, Srv and Sec, see below for details of what each account does.
 
 ![picturethousandwords](images/accounts.png)
 
-**Names are generic to protect the innocent!**  Don't get hung up on names, we can have a name convention key:value food fight offline
+**Names are generic to protect the innocent!**  Don't get hung up on names, we
+can have a name convention key:value food fight offline
 
 **HINT:** create a central store with programmatic api access (eg s3, dynamodb,
 git, secretsmanager) of these names in some central place so we can query and
@@ -232,10 +233,12 @@ therefore everyone's concern.
 
 #### Security
 
-[**Security Hub**](https://aws.amazon.com/security-hub/), [**Guard Duty**](https://docs.aws.amazon.com/guardduty/latest/ug/what-is-guardduty.html) and [**Detective (preview)**](https://docs.aws.amazon.com/detective/latest/adminguide/what-is-detective.html)
-  shall be enabled and aggregated in a core security account.
- Consult these services and see what they have to say about your accounts.
- Security is a shared responsibility and therefore everyone's concern.
+[**Security Hub**](https://aws.amazon.com/security-hub/),
+[**Guard Duty**](https://docs.aws.amazon.com/guardduty/latest/ug/what-is-guardduty.html)
+and [**Detective (preview)**](https://docs.aws.amazon.com/detective/latest/adminguide/what-is-detective.html)
+ shall be enabled and aggregated in a core security account.
+Consult these services and see what they have to say about your accounts.
+Security is a shared responsibility and therefore everyone's concern.
 
 #### Trusted Advisor
 
