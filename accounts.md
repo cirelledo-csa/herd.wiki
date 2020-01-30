@@ -199,16 +199,17 @@ records for $accountname.$roothostedzone
 
 ####  Billing
 
-  Look at the [**Billing**](https://console.aws.amazon.com/billing/home?#/)
-  and think about how to reduce cost. create a billing alert that notifies
-  account product owners when they're likely to overspend. Tags should be in
-  place to evaluate cost per product, team, env, etc.  Set a budget and know
-  what you're spending!
+Look at the [**Billing**](https://console.aws.amazon.com/billing/home?#/)
+and think about how to reduce cost. create a billing alert that notifies
+account product owners when they're likely to overspend. Tags should be in
+place to evaluate cost per product, team, env, etc.  Set a budget and know
+what you're spending!  Cost containment is a shared responsibility and
+therefore everyone's concern.
 
 #### CloudTrail
 
 [**Cloudtrail**](https://aws.amazon.com/cloudtrail/) must be enabled in all regions and shipped with checksums to a
-  central S3 audit bucket.
+ central S3 audit bucket.
 
 #### Security
 
