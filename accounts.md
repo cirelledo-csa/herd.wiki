@@ -150,18 +150,38 @@ We've got a plan for that [**here**](https://ucop.app.box.com/file/607517971015)
 
 ### How and when will we create accounts?
 
-  New  accounts shall be requested through our central ticketing system.
-  Requests must include Product Name, Product Owner, Account contacts, Team Name, OU, billing limit and
-  environment (dev/build/test) as needed.
+  New  accounts shall be requested through this [**form**](https://ucop.service-now.com/nav_to.do?uri=%2Fcom.glideapp.servicecatalog_cat_item_view.do%3Fv%3D1%26sysparm_id%3D3c42453713a480503878dbf18144b072%26sysparm_link_parent%3D2ffeb239f0c67400dfe1ca4477ff8a68%26sysparm_catalog%3De0d08b13c3330100c8b837659bba8fb4%26sysparm_catalog_view%3Dcatalog_default). 
+
+  Requests for accounts must include
+
+  * Billing limit exception (default $500/month)
+  * Account contacts
+  * Team Name
+
+  Requests for Development Team accounts must also include
+
+  * Environment (dev/build/test) as needed
+
+  Requests for product accounts must also include
+
+  * Product Name
+  * Product Owner
+
+  Typical events that lead to account requests:
+
+  * Team needs a dev account for development work
+  * Team needs a product account for a product
+  * Team needs shared build/test services accounts to support a development
+    team.
 
 #### How will we name account aliases?
 
   accounts are generally named after the team or product and environment,
-  eg
+  eg:
 
   * acmeLogs could be the alias for the account that the acme team uses to host logging function
   * incrediblesDev could be the dev account for the incredibles team
-  * killerApp would be the account for the killer app product.
+  * killerApp could be the account for the killer app product.
 
   **NOTE:** we can create alias for accounts but we may want to abstract our account
   names from AWS alias, eg you probably can't create an account with alias
@@ -173,9 +193,11 @@ We've got a plan for that [**here**](https://ucop.app.box.com/file/607517971015)
 #### Who shall be required account contacts?
 
   * Root owner - name and email, alias is best
+  * Billing- name and email, alias is best
+  * Operattions - name and email, alias is best
+  * Security - name and email, alias is best
   * Team owner - name and email, alias is best
   * (For product accounts) Product owner - name and email, alias is best
-
 
 ### Account conventions and services
 
