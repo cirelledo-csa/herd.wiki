@@ -70,7 +70,7 @@ Three types of accounts will be used to support teams or development groups:
 
 Each product has a dedicated account to host a team's production resources
 
-* [**product**](https://github.com/ucopacme/herd/wiki/deployment#what-is-a-product-account) aka prod, prodution
+* [**product**](https://github.com/ucopacme/herd/wiki/deployment#what-is-a-product-account) aka prod, production
 
 **NOTE** production resources of a product can only run in a dedicated production account
 
@@ -88,7 +88,7 @@ Log, Net, Srv and Sec, see below for details of what each account does.
 
 ![picturethousandwords](images/accounts.png)
 
-**Names are generic to protect the innocent!**  Don't get hung up on names, we
+### **Names are generic to protect the innocent!**  Don't get hung up on names, we
 can have a name convention key:value food fight offline
 
 **Log account AKA log archive** 
@@ -102,19 +102,19 @@ TBD other logs from cloudwatch, app, s3, load balancer, waf, etc
 [**splunk**]( https://www.splunk.com) or [**datadog**](https://www.datadoghq.com/) to gain operational and security insight.
 Do we want to build our own log analytics?...
 
-**Net account AKA Network** 
+### **Net account AKA Network** 
 
 * Connect Virtual Private Clouds (VPCs) and on-premises networks to a single [**transit gateway**](https://aws.amazon.com/transit-gateway/)
 * Dedicated network connection from our data centers to AWS with [**direct connect**](https://aws.amazon.com/directconnect/)
 * Configure and manage firewall rules across our accounts and applications with [**firewall manager**](https://aws.amazon.com/firewall-manager/)
 * Central delegated route 53 root level [**hosted zones**](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/hosted-zones-working-with.html)
 
-**Org account AKA Organization Master**
+### **Org account AKA Organization Master**
 
 * [**master payer**](https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/consolidated-billing.html)
 * [**billing service**]()
 
-**Sec account AKA security**
+### **Sec account AKA security**
 
 * Continuously monitor for malicious activity and unauthorized behavior to protect our AWS accounts and workloads with [**guard duty**](https://aws.amazon.com/guardduty/)
 * Analyze, investigate, and quickly identify root causes of potential
@@ -122,7 +122,7 @@ Do we want to build our own log analytics?...
 * TBD machine learning to automatically discover, classify, and protect sensitive data in AWS [**macie**](https://aws.amazon.com/macie/)
 * Comprehensive view of our security state in AWS with [**security hub aggregation**](https://docs.aws.amazon.com/securityhub/latest/userguide/what-is-securityhub.html)
 
-**Srv account AKA Shared Services**
+### **Srv account AKA Shared Services**
 
 * securely control access to AWS resources with [**IAM**](https://docs.aws.amazon.com/IAM/latest/UserGuide/introduction.html)
 * TBD [**AD**](https://docs.aws.amazon.com/directoryservice/latest/admin-guide/what_is.html#choosing_an_option)
