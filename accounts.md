@@ -4,23 +4,24 @@ Deadline to convert from DRAFT to ACCEPTED STANDARD is **20200228**
 
 Deadline to convert from ACCEPTED STANDARD to ENFORCED POLICY is **20201228**
 
-Some ways to analyze this document:
+Some ways to analyze the content in this document:
 
+* Does our account standard create value for the business?
 * Are we asking the right questions?
+* Do we use data to answer our questions?
+* What do we measure to see if we're moving in the right direction?
 * Will this document provide a structure we're happy using?
 * Will our account strategy be consistent with [**Well architected framework**](https://github.com/ucopacme/herd/wiki/architecture)?
 * Is this document consistent with our [**Cloud Strategy Document**](https://github.com/ucopacme/herd/wiki/csd)?
 * Will there be an [**exception process**](https://sp.ucop.edu/sites/its/apptech/enterprisearchitecture/Exception/Wiki%20Pages/Home.aspx)?
 * Will there be a process to amend this document?
 * How will this document be enforced?
-* This account strategy and the accounts we manage are limited to necessary waste.
-  Does our account standard create value for the business?
 
 # Amazon Web Services Accounts
 
 ## Why do we use AWS Accounts?
 
-to deliver secure, cost effective and useful products
+to deliver secure, cost effective, efficient, useful products
 
 ## How do we secure our AWS accounts?
 
@@ -28,11 +29,14 @@ We've got a plan for that [**here**](https://ucop.app.box.com/file/607526126938)
 
 ## How do we control cost in our  AWS accounts?
 
-We've got a plan for that [**here**]()
+We've got a plan for that [**here**](https://ucop.box.com/s/khb8enm4m3rl17pe6st81j4ha3nbaolb)
 
-## How do we deliver useful products in AWS?
+## Is our product delivery standard efficient, secure and cost effective?
 
-using our [**deployment strategy**](https://github.com/ucopacme/herd/wiki/deployment)
+TBD [**This**](https://github.com/ucopacme/herd/wiki/deployment) is a possible
+secure deployment strategy.
+Well architected products require a move away from manual operation to
+automation which will require a change in the way we operate.
 
 ## Will we have an account [**strategy**](https://docs.aws.amazon.com/whitepapers/latest/cost-optimization-laying-the-foundation/aws-account-structure.html)?
 
@@ -74,15 +78,15 @@ Each product has a dedicated account to host a team's production resources
 
 **NOTE** production resources of a product can only run in a dedicated production account
 
-**NOTE** there can be flexibility in where development teams run their non
-production endpoints, eg one team might want run versions UAT/QA/STAGE of their
-product in their product account to most closely simulate "production", others
+**Question** Is there flexibility in where development teams run their non
+production endpoints, eg one team might want to deploy UAT/QA/STAGE versions of a
+product in a product account to most closely simulate "production", others
 might prefer to run these psuedo production versions in their dev or test
 account.
 
 ## What is our multi-account strategy for core services?
 
-Core shared services accounts owned by central ops teams will support
+Core shared services accounts owned by central devops teams will support
 development teams/groups. These service based accounts will be Org (master),
 Log, Net, Srv and Sec, see below for details of what each account does.
 
@@ -151,12 +155,18 @@ We've got a plan for that [**here**](https://ucop.app.box.com/file/607517971015)
 ### How and when will we create accounts?
 
   New  accounts shall be requested through this [**form**](https://ucop.service-now.com/nav_to.do?uri=%2Fcom.glideapp.servicecatalog_cat_item_view.do%3Fv%3D1%26sysparm_id%3D3c42453713a480503878dbf18144b072%26sysparm_link_parent%3D2ffeb239f0c67400dfe1ca4477ff8a68%26sysparm_catalog%3De0d08b13c3330100c8b837659bba8fb4%26sysparm_catalog_view%3Dcatalog_default). 
-
+0
   Requests for accounts must include
 
-  * Billing limit exception (default $500/month)
+  * Billing limit exception (defaults:  dev $150/month, build $100/month, test
+    $150/month, product $1000/month but less is better!)
+  * Support level exception (defaults:  dev $100/month biz level, build none, test none,
+    product none
   * Account contacts
   * Team Name
+
+**NOTE:** Defualt billing and support levels imply minimum efficiency of 2/3, eg
+~67% minimum ratio of product to total cost per product
 
   Requests for Development Team accounts must also include
 
