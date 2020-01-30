@@ -18,11 +18,19 @@ Some ways to analyze this document:
 
 # Amazon Web Services Accounts
 
-Why do we use AWS Accounts?
+## Why do we use AWS Accounts?
 
-to deliver useful products
+to deliver secure, cost effective useful products
 
-How do we deliver useful products in AWS?
+## How do we secure our AWS accounts?
+
+We've got a plan for that [**here**](https://ucop.app.box.com/file/607526126938)
+
+## How do we control cost in our  AWS accounts?
+
+We've got a plan for that [**here**]()
+
+## How do we deliver useful products in AWS?
 
 using our [**deployment strategy**](https://github.com/ucopacme/herd/wiki/deployment)
 
@@ -61,7 +69,7 @@ Each team or development group may have three separate accounts:
 ## What is our multi-account strategy for core services?
 
 Core shared services accounts owned by central ops teams will suppport
-development team/group accounts. These service based accounts will be Org (master), Log, Net, Srv and Sec, see below for
+development teams/groups. These service based accounts will be Org (master), Log, Net, Srv and Sec, see below for
 details of what each account does.
 
 ![picturethousandwords](images/accounts.png)
@@ -237,7 +245,7 @@ We have used AWS for 3 years as of 12/2019.
 ### We mostly run 3 tier products.
 ### It's easy to spend stupid money in AWS.
 ### It's effective but chaotic to grant developers admin rights in "dev" accounts.
-### Products built with pure AWS are awesome.
+### Products built with pure AWS services are awesome.
 ### Unmanaged and ungoverned AWS resources are technical debt.
 ### Governance, automation and reusable architecture are critical to our ability to scale.
 ### IAM is a pain
