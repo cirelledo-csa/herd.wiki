@@ -53,11 +53,10 @@ Yes!
 
 Each team or development group may have three separate accounts:
 
-* [**dev**](https://github.com/ucopacme/herd/wiki/deploy) aka sandbox, poc
-  
-* [**build**](https://github.com/ucopacme/herd/wiki/deploy) aka team shared
+* [**dev**](https://github.com/ucopacme/herd/wiki/deployment#what-is-a-dev-account) aka sandbox, poc
+* [**build**](https://github.com/ucopacme/herd/wiki/deployment#what-is-a-build-account) aka team shared
   services 
-* [**test**](https://github.com/ucopacme/herd/wiki/deploy)  aka pre-prod
+* [**test**](https://github.com/ucopacme/herd/wiki/deployment#what-is-a-test-account)  aka pre-prod
 
 ## What is our multi-account strategy for core services?
 

@@ -64,7 +64,7 @@ to pre-production and production environments. Services that could run in build 
 
 Devs have limited/read-only role in build accounts. Ops have admin role.
 
-### What is a Build account?
+### What is a Test account?
 
 shared account that hosts all pre-production endpoints of a team's product.
 
