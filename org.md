@@ -1,6 +1,6 @@
 # [**AWS Organizations Service**](https://aws.amazon.com/organizations/)
 
-How we use Organizations service manage our AWS multi-account strategy
+How we use the AWS Organizations service to manage our AWS multi-account strategy
 
  These are some of the benefits of aggregating AWS under a single organization:
 
@@ -11,50 +11,10 @@ How we use Organizations service manage our AWS multi-account strategy
 * Standardized tags across resources in our organization's accounts
 * Hierarchical grouping of our accounts to meet your budgetary, security, or compliance needs
 * Control over AWS services and API actions that each account can access via
-  SCP
+  Service Control Policies (SCP)
 * Integration and support for AWS Identity and Access Management (IAM) which provides granular control over users and roles in individual accounts.
 * Integration with other AWS services
-* Eventually consistent data replication
-to evaluate and track our security baselines.
-
-####  How will we organize customer accounts and OU order?
-
-TL;DR accounts fit into three OUs:
-
-* [**dev**] where development teams develop their products
-* [**test**] where development teams test their products
-* [**prod**] where development teams deploy their products
-
-
-See below for details of what each account does. As an example let's pretend we
-support two teams in our primary EDP org:
-
-* The most awesome development team who own products eeny and meeny.
-
-* The business application development team who own products miny and moe.
-
-The awesome and business teams request "mad" and "bad" as their respective team names.
-These teams would each have 5 accounts supporting their teams and products.
-
-![Lord of the OU](images/LordOfTheOU.png)
-
-**How do accounts fit into our OU mapping?**
-
-##### Dev OU
-
-Dev accounts
-
-##### Test OU
-
-Test accounts
-
-##### Prod OU
-
-Product, Core and Build Accounts
-
-**HINT:** think of test OU as dry run before promoting to Prod. This implies *Test
-accounts are preproduction environments that simulate production
-
+* Eventually consistent data replication to evaluate and track our security baselines.
 
 ### Will we run all major work loads in a single primary organization with Education Discount Program (EDP)?
 
@@ -98,6 +58,44 @@ structure and governance.
 **NOTE:** We will start with a single tier 1 business OU under our master EDP  but structure it so we can host
 future business under our primary EDP master that may have different OU needs from the initial business tier.
 
+####  How will we organize customer accounts and OU order?
+
+TL;DR accounts fit into three OUs:
+
+* [**dev**] where development teams develop their products
+* [**test**] where development teams test their products
+* [**prod**] where development teams deploy their products
+
+
+See below for details of what each account does. As an example let's pretend we
+support two teams in our primary EDP org:
+
+* The most awesome development team who own products eeny and meeny.
+
+* The business application development team who own products miny and moe.
+
+The awesome and business teams request "mad" and "bad" as their respective team names.
+These teams would each have 5 accounts supporting their teams and products.
+
+![Lord of the OU](images/LordOfTheOU.png)
+
+**How do accounts fit into our OU mapping?**
+
+##### Dev OU
+
+Dev accounts
+
+##### Test OU
+
+Test accounts
+
+##### Prod OU
+
+Product, Core and Build Accounts
+
+**HINT:** think of test OU as dry run before promoting to Prod. Test accounts
+are preproduction environments that simulate production.
+
 ### Will we have a coherent approach to services using [**ServiceControlPolicies**](https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_about-scps.html)?
 
 as guard rails to focus our efforts on what we need to do. Eg dev 
@@ -118,7 +116,7 @@ This list will grow as we define and refine our control policy standards
 TBD but there should probably be change management and a deployment method that
 follows our dev/test/prod OU structure.
 
-## what services that integrate with Organizations will we use?
+## Which Organizations integrated services will we use?
 
 These are the [**services**](https://docs.aws.amazon.com/organizations/latest/userguide/orgs_integrated-services-list.html)
 that  integrate with organizations
@@ -142,4 +140,3 @@ These are the services we should implement at the organization level
 * TBD Visibility and control of our virtual machine resources with [**AWS Systems Manager**](https://docs.aws.amazon.com/organizations/latest/userguide/services-that-can-integrate-systems-manager.html)
 
 * Standardize tags across resources in your organization's accounts with [**Tag Policies**](https://docs.aws.amazon.com/organizations/latest/userguide/orgs_integrate_services-tag-policies.html)
-
