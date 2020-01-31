@@ -87,8 +87,9 @@ account.
 ## What is our multi-account strategy for core services?
 
 Core shared services accounts owned by central devops teams will support
-development teams/groups. These service based accounts will be Org (master),
-Log, Net, Srv and Sec, see below for details of what each account does.
+development teams/groups and their products. These service based accounts will
+host Org (master), Loggin, Network, Shared Services and Security, see below for
+details of what each core account type does.
 
 ![picturethousandwords](images/accounts.png)
 
@@ -96,30 +97,30 @@ Log, Net, Srv and Sec, see below for details of what each account does.
 
 Don't get hung up on names, we can have a name convention key:value food fight offline
 
-**Log account AKA log archive** 
+**Log archive** 
 
 * global audit trail [**organization cloudtrail**](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/creating-trail-organization.html)
 * global configuration state [**config aggregator**](https://docs.aws.amazon.com/config/latest/developerguide/aggregate-data.html)
 
 TBD other logs from cloudwatch, app, s3, load balancer, waf, etc 
 
-**Question** Do we use our logs? How? We should consider a service like
-[**splunk**]( https://www.splunk.com) or [**datadog**](https://www.datadoghq.com/) to gain operational and security insight.
-Do we want to build our own log analytics?...
+**Question** Do we ever look at our logs? How? We should consider a service like
+[**splunk**]( https://www.splunk.com) or [**datadog**](https://www.datadoghq.com/)
+to gain operational and security insight. Do we want to build our own log analytics?...
 
-### **Net account AKA Network** 
+### **Network** 
 
 * Connect Virtual Private Clouds (VPCs) and on-premises networks to a single [**transit gateway**](https://aws.amazon.com/transit-gateway/)
 * Dedicated network connection from our data centers to AWS with [**direct connect**](https://aws.amazon.com/directconnect/)
 * Configure and manage firewall rules across our accounts and applications with [**firewall manager**](https://aws.amazon.com/firewall-manager/)
 * Central delegated route 53 root level [**hosted zones**](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/hosted-zones-working-with.html)
 
-### **Org account AKA Organization Master**
+### **Organization Master**
 
 * [**master payer**](https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/consolidated-billing.html)
 * [**billing service**]()
 
-### **Sec account AKA security**
+### **Security**
 
 * Continuously monitor for malicious activity and unauthorized behavior to protect our AWS accounts and workloads with [**guard duty**](https://aws.amazon.com/guardduty/)
 * Analyze, investigate, and quickly identify root causes of potential
@@ -127,7 +128,7 @@ Do we want to build our own log analytics?...
 * TBD machine learning to automatically discover, classify, and protect sensitive data in AWS [**macie**](https://aws.amazon.com/macie/)
 * Comprehensive view of our security state in AWS with [**security hub aggregation**](https://docs.aws.amazon.com/securityhub/latest/userguide/what-is-securityhub.html)
 
-### **Srv account AKA Shared Services**
+### **Shared Services**
 
 * securely control access to AWS resources with [**IAM**](https://docs.aws.amazon.com/IAM/latest/UserGuide/introduction.html)
 * TBD [**AD**](https://docs.aws.amazon.com/directoryservice/latest/admin-guide/what_is.html#choosing_an_option)
@@ -202,7 +203,7 @@ interesting to see what the ratio of product/support is.
   Team shared environments are build, dev and test and should have these as postfix.
   Product owners should choose Product and Team names with a preference for brevity.
 
-#### Who are required account contacts?
+#### What are the required account contacts?
 
   * Root owner - name and email, alias is best
   * Billing- name and email, alias is best
@@ -210,6 +211,8 @@ interesting to see what the ratio of product/support is.
   * Security - name and email, alias is best
   * Team owner - name and email, alias is best
   * (For product accounts) Product owner - name and email, alias is best
+
+#### What are the required account contacts for?
 
 ### Account conventions and services
 
