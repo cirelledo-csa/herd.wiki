@@ -92,8 +92,9 @@ Log, Net, Srv and Sec, see below for details of what each account does.
 
 ![picturethousandwords](images/accounts.png)
 
-### **Names are generic to protect the innocent!**  Don't get hung up on names, we
-can have a name convention key:value food fight offline
+### **Names are generic to protect the innocent!** 
+
+Don't get hung up on names, we can have a name convention key:value food fight offline
 
 **Log account AKA log archive** 
 
@@ -155,7 +156,7 @@ We've got a plan for that [**here**](https://ucop.app.box.com/file/607517971015)
 ### How and when will we create accounts?
 
   New  accounts shall be requested through this [**form**](https://ucop.service-now.com/nav_to.do?uri=%2Fcom.glideapp.servicecatalog_cat_item_view.do%3Fv%3D1%26sysparm_id%3D3c42453713a480503878dbf18144b072%26sysparm_link_parent%3D2ffeb239f0c67400dfe1ca4477ff8a68%26sysparm_catalog%3De0d08b13c3330100c8b837659bba8fb4%26sysparm_catalog_view%3Dcatalog_default). 
-0
+
   Requests for accounts must include
 
   * Billing limit exception (defaults:  dev $150/month, build $100/month, test
@@ -165,8 +166,9 @@ We've got a plan for that [**here**](https://ucop.app.box.com/file/607517971015)
   * Account contacts
   * Team Name
 
-**NOTE:** Defualt billing and support levels imply minimum efficiency of 2/3, eg
-~67% minimum ratio of product to total cost per product
+**NOTE:** Default billing and support levels imply minimum efficiency of 2/3,
+ie ~67% minimum ratio of product to total cost per product. It could be
+interesting to see what the ratio of product/support is.
 
   Requests for Development Team accounts must also include
 
@@ -177,12 +179,12 @@ We've got a plan for that [**here**](https://ucop.app.box.com/file/607517971015)
   * Product Name
   * Product Owner
 
-  Typical events that lead to account requests:
+  Typical sequence of events that lead to account requests:
 
   * Team needs a dev account for development work
-  * Team needs a product account for a product
   * Team needs shared build/test services accounts to support a development
     team.
+  * Team needs a product account for a product
 
 #### How will we name account aliases?
 
@@ -200,11 +202,11 @@ We've got a plan for that [**here**](https://ucop.app.box.com/file/607517971015)
   Team shared environments are build, dev and test and should have these as postfix.
   Product owners should choose Product and Team names with a preference for brevity.
 
-#### Who shall be required account contacts?
+#### Who are required account contacts?
 
   * Root owner - name and email, alias is best
   * Billing- name and email, alias is best
-  * Operattions - name and email, alias is best
+  * Operations - name and email, alias is best
   * Security - name and email, alias is best
   * Team owner - name and email, alias is best
   * (For product accounts) Product owner - name and email, alias is best
