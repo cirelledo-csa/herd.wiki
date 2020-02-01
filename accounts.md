@@ -8,9 +8,13 @@ this document so that we can move it from draft to a proposal. Find the items th
 > * [ ] let's do this 
 
 
-and modify to
+and modify to one of the these:
 
-> * [x] it's perfect, we love it! or let's do it better this way or let's not do this ever
+> * [x] let's do this
+
+> * [x] let's do it better this way 
+
+> * [x] ~~let's do this~~
 
 If an item points to a link follow it and do the same for the link contents
 then come back and find more check boxes to fix. Here are some questions you
@@ -150,7 +154,7 @@ Three types of accounts will be used to support product teams:
 
 ## What is our multi-account strategy for hosting products in AWS?
 
-> * [ ] Each product has a dedicated [**product**](https://github.com/ucopacme/herd/wiki/deployment#what-is-a-product-account) aka prod, production account
+> * [ ] Each product has a dedicated [**product**](https://github.com/ucopacme/herd/wiki/deployment#what-is-a-product-account) (aka prod, production) account
 
 
 **NOTE** a product can only run in a dedicated product account
