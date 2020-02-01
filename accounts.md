@@ -31,7 +31,7 @@ Then:
 > * [ ] Present your improved account strategy document with attribution (hint it's
 already in git) to the cloud strategy owners (SO).
 
-> * [ ] List top 10 most valuable things to do in the near future to establish our AWS
+> * [ ] List ordered top 10 most valuable things to do in the near future to establish our AWS
   account strategy. Explain their value. Think about opportunity cost, risk, etc. 
 
 > * [ ] valuable thing 1 to do
@@ -53,7 +53,6 @@ already in git) to the cloud strategy owners (SO).
 > * [ ] valuable thing 9 to do
 
 > * [ ] valuable thing 10 to do
-
 
 General insecurities:
 
@@ -145,7 +144,7 @@ deployment of resources that create useful products. The alternative leads to po
 
 ## Will we use a multi-account strategy?
 
-Yes!
+> [ ] Yes!
 
 ## Why use a multi-account strategy?
 
@@ -170,9 +169,7 @@ Three types of accounts will be used to support product teams:
 ## What is our multi-account strategy for hosting products in AWS?
 
 > * [ ] Each product has a dedicated [**product**](https://github.com/ucopacme/herd/wiki/deployment#what-is-a-product-account) (aka prod, production) account
-
-
-**NOTE** a product can only run in a dedicated product account
+> * [ ] A product can only run in a dedicated product account
 
 **NOTE:** There can be flexibility in where product teams run their pre-production
 endpoints, eg one team might want to deploy UAT/QA/STAGE versions of a
@@ -193,39 +190,50 @@ details of what each core account type does.
 
 Don't get hung up on names, we can have a name convention key:value food fight offline
 
-### **Log archive** 
+### What is a Log archive account?
 
+> * [ ] An account owned by the cloud services team and dedicated to the
+aggregation of logs and meta data from every account in the org. It may be used
+as the data source to provide insight to security, operational or product teams. 
 > * [ ] global audit trail [**organization cloudtrail**](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/creating-trail-organization.html)
 > * [ ] global configuration state [**config aggregator**](https://docs.aws.amazon.com/config/latest/developerguide/aggregate-data.html)
+> * [ ] We must provide visibility into our logs. How? Dunno. We should test drive a service like [**splunk**]( https://www.splunk.com) or [**datadog**](https://www.datadoghq.com/)
+to gain operational and security insight.
+> * [ ] We should provide an easy audit feature using our stored archive logs
 
 TBD other logs from cloudwatch, app, s3, load balancer, waf, etc 
 
-**Question** Do we ever look at our logs? How? We should consider a service like
-[**splunk**]( https://www.splunk.com) or [**datadog**](https://www.datadoghq.com/)
-to gain operational and security insight. Do we want to build our own log analytics?...
 
-### **Network** 
+### What is a Network Account?
 
+> * [ ] An account owned by the cloud services team and dedicated to network
+support services for accounts in the Org
 > * [ ] Connect Virtual Private Clouds (VPCs) and on-premises networks to a single [**transit gateway**](https://aws.amazon.com/transit-gateway/)
 > * [ ] Dedicated network connection from our data centers to AWS with [**direct connect**](https://aws.amazon.com/directconnect/)
 > * [ ] Configure and manage firewall rules across our accounts and applications with [**firewall manager**](https://aws.amazon.com/firewall-manager/)
 > * [ ] Central delegated route 53 root level [**hosted zones**](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/hosted-zones-working-with.html)
 
-### **Organization Master**
+### What is an Organization Master Account?
 
+> * [ ] An account owned by the cloud services team and dedicated to the
+>   control and governance of all accounts in the org.
 > * [ ] [**master payer**](https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/consolidated-billing.html)
 > * [ ] [**billing service**]()
 
-### **Security**
+### What is a Security Account?
 
+> * [ ] An account owned by the cloud services team and dedicated to
+>   maintaining the security of all accounts in the org.
 > * [ ] Continuously monitor for malicious activity and unauthorized behavior to protect our AWS accounts and workloads with [**guard duty**](https://aws.amazon.com/guardduty/)
 > * [ ] Analyze, investigate, and quickly identify root causes of potential
   security issues or suspicious activities with [**detective**](https://aws.amazon.com/detective/)
 > * [ ] TBD machine learning to automatically discover, classify, and protect sensitive data in AWS [**macie**](https://aws.amazon.com/macie/)
 > * [ ] Comprehensive view of our security state in AWS with [**security hub aggregation**](https://docs.aws.amazon.com/securityhub/latest/userguide/what-is-securityhub.html)
 
-### **Shared Services**
+### What is a Shared Services Account?
 
+> * [ ] An account owned by the cloud services team and dedicated to providing
+>   supporting services to other accounts in the org
 > * [ ] securely control access to AWS resources with [**IAM**](https://docs.aws.amazon.com/IAM/latest/UserGuide/introduction.html)
 > * [ ] TBD [**AD**](https://docs.aws.amazon.com/directoryservice/latest/admin-guide/what_is.html#choosing_an_option)
 > * [ ] TBD  view and control virtual machines with [**Systems Manager**](https://docs.aws.amazon.com/systems-manager/latest/userguide/what-is-systems-manager.html)
@@ -236,25 +244,24 @@ to gain operational and security insight. Do we want to build our own log analyt
 > * [ ] TBD manage catalogs of IT services approved for use on AWS with [**service catalog**](https://aws.amazon.com/servicecatalog/?aws-service-catalog.sort-by=item.additionalFields.createdDate&aws-service-catalog.sort-order=desc)
 > * [ ] TBD share AWS resources with within our AWS Organization with [**resource access manager**](https://aws.amazon.com/ram/)
 
-**NOTE the distribution and allocation of all these supporting services could be
-split into more refined accounts, eg maybe IAM/SSO/AD are grouped in one
-account dedicated to iam type services while systems manager and resource
-groups are in another account as they relate to ec2. The main thing is that the
-shared service accounts are logically grouped for function. The cloud services
-team and CCOE will determine the optimal distribution of shared services to
-provide value to products, product owners and product teams.
+> [ ] The cloud services team and CCOE will determine the optimal distribution
+of core services to provide value to products, product owners and product teams.
+**NOTE the distribution and allocation of core services could be split into
+more refined accounts, eg maybe IAM/SSO/AD are grouped in one account dedicated
+to iam type services while systems manager and resource groups are in another
+account as they relate to ec2.
 
 ## Will we use AWS Organizations Service to manage our multi-account strategy?
 
-> * [ ] Yes! We have a plan for that [**here**](https://github.com/ucopacme/herd/wiki/org)
+> [ ] Yes! We have a plan for that [**here**](https://github.com/ucopacme/herd/wiki/org)
 
 ### How will we manage IAM in our AWS accounts?
 
-> * [ ] We've got a plan for that [**here**](https://ucop.app.box.com/file/607517971015)
+> [ ] We've got a plan for that [**here**](https://ucop.app.box.com/file/607517971015)
 
 ### How and when will we create accounts?
 
-> * [ ]  New  accounts shall be requested through this [**form**](https://ucop.service-now.com/nav_to.do?uri=%2Fcom.glideapp.servicecatalog_cat_item_view.do%3Fv%3D1%26sysparm_id%3D3c42453713a480503878dbf18144b072%26sysparm_link_parent%3D2ffeb239f0c67400dfe1ca4477ff8a68%26sysparm_catalog%3De0d08b13c3330100c8b837659bba8fb4%26sysparm_catalog_view%3Dcatalog_default). 
+> [ ]  New  accounts shall be requested through this [**form**](https://ucop.service-now.com/nav_to.do?uri=%2Fcom.glideapp.servicecatalog_cat_item_view.do%3Fv%3D1%26sysparm_id%3D3c42453713a480503878dbf18144b072%26sysparm_link_parent%3D2ffeb239f0c67400dfe1ca4477ff8a68%26sysparm_catalog%3De0d08b13c3330100c8b837659bba8fb4%26sysparm_catalog_view%3Dcatalog_default). 
 
   Requests for accounts must include
 
@@ -269,7 +276,7 @@ provide value to products, product owners and product teams.
 
   Requests for Development Team accounts must also include
 
-> * [ ] Environment (dev/build/test) as needed
+> [ ] Environment (dev/build/test) as needed
 
   Requests for product accounts must also include
 
@@ -382,13 +389,14 @@ TBD, would like to see self service of service limit with some approval process.
 
 #### Support
 
-> * [ ] is like voting - use [**Support**](https://aws.amazon.com/premiumsupport/faqs/)
+> * [ ] Our default support allocation for accounts is TBD. Please determine.
+**NOTE:** Support is like voting - use [**Support**](https://aws.amazon.com/premiumsupport/faqs/)
 early and often. There is a significant cost to useful support (business level)
 so consider the value it brings to an account. Generally dev accounts are the
 place where support is most useful. Support can be turned on a la carte in an
-emergency provided we have an efficient root access mechanism.
-Alternatively we should consider enterprise support to have a uniform support
-model.
+emergency provided we have an efficient root access mechanism.  Alternatively
+we should consider enterprise support to have a uniform support model. This
+should be a data driven decision instead of fud driven decision.
 
 ## Lessons Learned
 We have used AWS for 3 years as of 12/2019.

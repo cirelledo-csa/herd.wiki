@@ -1,9 +1,8 @@
 # Product delivery in AWS
 
-tl;dr humans -> git <- pipeline -> resources
+> * [ ] tl;dr humans -> git <- pipeline -> resources
 
 **Note** we use codecommit as an example of an easy to use and secure git service. It could be some other git service like github.
-
 
 The picture below delivers a product that runs as a lambda function, but it
 could be any collection of AWS services, eg 3 tiered product using application
@@ -16,89 +15,61 @@ Another variation is this [**enterprise cicd**](https://aws-quickstart.s3.amazon
 
 ## What are the accounts we'll manage for product delivery?
 
-TL;DR shared dev, build, test in support of dedicated Product accounts
+> * [ ] TL;DR shared dev, build, test in support of dedicated Product accounts
 
 ### What is a Dev account?
 
-dev accounts are for a development team. This is typically a shared environment
-a team uses to work on their products.
-
-Devs have admin rights in dev accounts.
-
-  * with great power comes great responsibility
-
-    * pay attention to cost
-
-    * pay attention to security
-
-    * clean up after yourself
-
-    * having a hard time cleaning up? infrastructure as code is your friend
-
-  * not sure about what you're doing? ask for guidance. Ask your peers, Ask
+> * [ ] A single account shared by a product team used to develop their product(s).
+> * [ ] Product team has admin rights in dev accounts.
+> * [ ] With great power comes great responsibility!
+> * [ ] Pay attention to cost!
+> * [ ] Pay attention to security!
+> * [ ] Clean up after yourself!
+> * [ ] Pay attention to exclamation points!
+> * [ ] Having a hard time cleaning up? infrastructure as code is your friend.
+> * [ ] Not sure about what you're doing? ask for guidance. Ask your peers, Ask
     AWS.
-
-  * generally you should restrict access to your proof of concept efforts to our on prem
+> * [ ] generally you should restrict access to your proof of concept efforts to our on prem
     network
-
-
-    * Creating security group ingress 0.0.0.0/0? Don't do it!
-
-      * unless you have to.
-
-      * don't know what that means? ask!
+> * [ ] Creating security group ingress 0.0.0.0/0? Don't do it!
+> * [ ] Don't know what something means? ask!
+> * [ ] Do we really need dev per team? Can we have single dev account shared by all teams and products?
+> * [ ] Do we really need dev accounts? Can teams BYO/DIY dev?
+> * [ ] A team usually starts with a dev account and adds build/test/$product as needed.
 
 ### What is a Build account?
 
-build accounts host team shared services to support deployment of their products
+> * [ ] build accounts host a product team's shared services to support deployment of their products
 to pre-production and production environments. Services that could run in build are:
-
-[**codepipeline**](https://docs.aws.amazon.com/codepipeline/latest/userguide/welcome.html)
-
-[**codebuild**](https://docs.aws.amazon.com/codebuild/latest/userguide/welcome.html)
-
-[**elastic container registry (ecr)**](https://aws.amazon.com/ecr/)
-
-[**cloudwatch logging**](https://www.amazonaws.cn/en/cloudwatch/)
-
-
-Devs have limited/read-only role in build accounts. Ops have admin role.
+> * [ ] [**codepipeline**](https://docs.aws.amazon.com/codepipeline/latest/userguide/welcome.html)
+> * [ ] [**codebuild**](https://docs.aws.amazon.com/codebuild/latest/userguide/welcome.html)
+> * [ ] [**elastic container registry (ecr)**](https://aws.amazon.com/ecr/)
+> * [ ] [**cloudwatch logging**](https://www.amazonaws.cn/en/cloudwatch/)
+> * [ ] Devs have limited/read-only role in build accounts. Ops have admin role.
+> * [ ] Do we really need build per team? Can we have single build account shared by all teams and products?
+> * [ ] Do we really need build? Can we use something else to deploy product endpoints?
 
 ### What is a Test account?
 
-shared account that hosts all pre-production endpoints of a team's product.
-
-* Dev and Ops team have limited/read-only role.
-* Cross account role allows a build account to deploy and configure
+> * [ ] A shared account that hosts all pre-production endpoints of a product team's product.
+> * [ ] Product and Operations team have limited/read-only role.
+> * [ ] Cross account role allows a build account to deploy and configure
   pre-production resources in test.
+> * [ ] Do we really need test per product team? Can we have a shared test for all teams and and products ?
+> * [ ] Do we really need test? Can we use dev to run non prod?
 
 ### What is a Product account?
 
-Dedicated account for production endpoints
-
-* Dev and Ops team have limited/read-only role.
-* Cross account role allows a build account to deploy and configure resources in
+> * [ ] Dedicated account for production endpoints of a product.
+> * [ ]  Product and Ops team have limited/read-only role.
+> * [ ]  Cross account role allows a build account to deploy and configure resources in
   Product accounts.
+> * [ ] Who creates cross account roles and how?
+> * [ ] Do we really need product accounts? Can we run all products in a shared account?
 
-**Question: Who creates cross account roles and how?**
+### What is a Developer Sandbox Account?
 
-**Question: Do we really need dev per team? Can we have single dev account shared by all teams and products?**
-
-**Question: Do we really need dev accounts? Can teams BYO/DIY dev?**
-
-**Question: Do we really need build per team? Can we have single build account shared by all teams and products?**
-
-**Question: Do we really need build? Can we use something else to deploy product endpoints?**
-
-**Question: Do we really need test per team? Can we have a shared test for all teams and and products ?**
-
-**Question: Do we really need test? Can we use dev to run non prod?**
-
-**Question: Do we really need product accounts? Can we run all products in a shared account?**
-
-**Suggestion: A team usually starts with a dev account and adds build/test/$product as needed.**
-
-**Question: Do we want per developer sandboxes?** 
-Maybe not initially but could be useful. EG work with a contractor on short lived project, make a developer sandbox in the test org and discard at completion of project.
-
-
+> * [x] ~~An account dedicated to a single human granted admin with a default $200
+>   budget and 3 month life span. Account will be automatically terminated when
+>   it reaches it's budget or life span.~~
+> **NOTE:** Maybe not initially but could be useful. EG work with a contractor on short lived project, make a developer sandbox in the test org and discard at completion of project.
