@@ -12,10 +12,10 @@ Then:
 
 * List top 5 most valuable things to do in the near future to establish our AWS
   account strategy. Explain their value. Think opportunity cost, risk, etc. 
-* Present your findings using this modified account strategy document with attribution
-(hint it's already in git) to the cloud strategy owners.
+* Present your improved account strategy document with attribution (hint it's
+already in git) to the cloud strategy owners.
 
-general insecurities:
+General insecurities:
 
 * Are we asking the right questions?
 * Do we use data to answer our questions?
