@@ -9,7 +9,8 @@ Some questions to ask of this document:
 * Does our account standard create value for the business?
 * Are we asking the right questions?
 * Do we use data to answer our questions?
-* What do we measure to see if we're moving in the right direction?
+* What do we measure to see if we're adhering to what we agree to in this
+  document?
 * Will this document provide a structure we're happy using?
 * Will our account strategy be consistent with [**Well architected framework**](https://github.com/ucopacme/herd/wiki/architecture)?
 * Is this document consistent with our [**Cloud Strategy Document**](https://github.com/ucopacme/herd/wiki/csd)?
@@ -32,7 +33,8 @@ A useful service or application
 
 ## What is a product team?
 
-A product team is a group of people that support a product owned by a
+A product team is a group of people that support a product owned by a product
+owner.
 
 ## How do we secure our AWS accounts?
 
@@ -41,7 +43,6 @@ We've got a plan for that [**here**](https://ucop.app.box.com/file/607526126938)
 ## How do we control cost in our  AWS accounts?
 
 We've got a plan for that [**here**](https://ucop.box.com/s/khb8enm4m3rl17pe6st81j4ha3nbaolb)
-product owner.
 
 ## How do we decide who does what and in which account?
 
@@ -60,7 +61,7 @@ Yes! as detailed in this document.
 ## Why do we need an account strategy document
 
 To create ordered, reusable, governed, secure, cost effective and efficient
-deployment of resources. The alternative leads to poor hygiene.
+deployment of resources that create useful products. The alternative leads to poor hygiene.
 
 ## Will we use a single [**AWS Account**](https://aws.amazon.com/account/)?
 
@@ -117,7 +118,7 @@ details of what each core account type does.
 
 Don't get hung up on names, we can have a name convention key:value food fight offline
 
-**Log archive** 
+### **Log archive** 
 
 * global audit trail [**organization cloudtrail**](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/creating-trail-organization.html)
 * global configuration state [**config aggregator**](https://docs.aws.amazon.com/config/latest/developerguide/aggregate-data.html)
@@ -160,11 +161,13 @@ to gain operational and security insight. Do we want to build our own log analyt
 * TBD manage catalogs of IT services approved for use on AWS with [**service catalog**](https://aws.amazon.com/servicecatalog/?aws-service-catalog.sort-by=item.additionalFields.createdDate&aws-service-catalog.sort-order=desc)
 * TBD share AWS resources with within our AWS Organization with [**resource access manager**](https://aws.amazon.com/ram/)
 
-**NOTE the distribution and allocation of these supporting services could be
+**NOTE the distribution and allocation of all these supporting services could be
 split into more refined accounts, eg maybe IAM/SSO/AD are grouped in one
 account dedicated to iam type services while systems manager and resource
-groups grouped in another as they relate to ec2. The main thing is that the
-service accounts are logically grouped for function.
+groups are in another account as they relate to ec2. The main thing is that the
+shared service accounts are logically grouped for function. The cloud services
+team and CCOE will determine the optimal distribution of shared services to
+provide value to products, product owners and product teams.
 
 ## Will we use AWS Organizations Service to manage our multi-account strategy?
 
@@ -187,9 +190,7 @@ We've got a plan for that [**here**](https://ucop.app.box.com/file/607517971015)
   * Account contacts
   * Team Name
 
-**NOTE:** Default billing and support levels imply minimum efficiency of 2/3,
-ie ~67% minimum ratio of product to total cost per product. It could be
-interesting to see what the ratio of product/support is.
+**NOTE:** It could be interesting to see what the ratio of product/total cost is.
 
   Requests for Development Team accounts must also include
 
@@ -202,7 +203,7 @@ interesting to see what the ratio of product/support is.
 
   Typical sequence of events that lead to account requests:
 
-  * Product team needs a dev account for product work
+  * Product team needs a dev account for development work on a product
   * Product team needs shared build/test services accounts to support
     promotion of their product to pre-production
     team.
@@ -269,8 +270,8 @@ records for $accountname.$roothostedzone
 
   * team
 
- **WARNING: ownership of accounts is non negotiable, we do not support orphaned
-  accounts with no ownership**
+ **WARNING: team ownership of accounts is mandatory and non negotiable, we do not support orphaned
+  accounts with no team ownership**
 
 ####  Billing
 
