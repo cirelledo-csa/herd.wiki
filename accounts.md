@@ -4,10 +4,10 @@ This is currently a **DRAFT!**
 
 Our ask of the cloud committee members is that you work together as a team to 
 validate and improve this document so that we can move it from draft to a
-proposal. Find the checked items that look like:
+proposal. First read this document start to finish for context. Then go back
+and find the checked items that look like:
 
 > * [ ] let's do this 
-
 
 and modify to one of the these:
 
@@ -59,7 +59,9 @@ General insecurities:
 * Are we asking the right questions?
 * Do we use data to answer our questions?
 * Does this document provide an account standard we will be happy to use for
-years to come?
+years to come?  
+
+No pressure! Happy hunting.
 
 # Amazon Web Services Accounts
 

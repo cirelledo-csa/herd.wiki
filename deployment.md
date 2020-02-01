@@ -1,3 +1,19 @@
+Our ask of the cloud committee members is that you work together as a team to 
+validate and improve this document so that we can move it from draft to a
+proposal. First read this document start to finish for context. Then go back
+and find the checked items that look like:
+
+> * [ ] let's do this 
+
+and modify to one of the these:
+
+> * [x] let's do this
+
+> * [x] let's do it better this way 
+
+> * [x] ~~let's do this~~
+
+
 # Product delivery in AWS
 
 > * [ ] tl;dr humans -> git <- pipeline -> resources
