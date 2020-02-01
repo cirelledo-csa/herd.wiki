@@ -66,7 +66,7 @@ years to come?
 
 ## Why do we use AWS Accounts?
 
-to deliver secure, cost effective, efficient, useful products
+> * [ ] to deliver secure, cost effective, efficient, useful products
 
 ## How do we use AWS Accounts to deliver secure, cost effective, efficient, useful products?
 
@@ -254,7 +254,7 @@ provide value to products, product owners and product teams.
 
 ### How and when will we create accounts?
 
-  New  accounts shall be requested through this [**form**](https://ucop.service-now.com/nav_to.do?uri=%2Fcom.glideapp.servicecatalog_cat_item_view.do%3Fv%3D1%26sysparm_id%3D3c42453713a480503878dbf18144b072%26sysparm_link_parent%3D2ffeb239f0c67400dfe1ca4477ff8a68%26sysparm_catalog%3De0d08b13c3330100c8b837659bba8fb4%26sysparm_catalog_view%3Dcatalog_default). 
+> * [ ]  New  accounts shall be requested through this [**form**](https://ucop.service-now.com/nav_to.do?uri=%2Fcom.glideapp.servicecatalog_cat_item_view.do%3Fv%3D1%26sysparm_id%3D3c42453713a480503878dbf18144b072%26sysparm_link_parent%3D2ffeb239f0c67400dfe1ca4477ff8a68%26sysparm_catalog%3De0d08b13c3330100c8b837659bba8fb4%26sysparm_catalog_view%3Dcatalog_default). 
 
   Requests for accounts must include
 
