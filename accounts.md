@@ -1,6 +1,6 @@
 This is currently a **DRAFT!**
 
-Our ask of the cloud committee is to work together as a team to answer: 
+Our ask of the cloud committee is that you work together as a team to answer: 
 
 * Are the "Who", "How" and "What" questions well defined? Improve them as needed. 
 * Are there any issues we've missed as it relates to AWS account strategy? Add
@@ -62,7 +62,7 @@ TBD
 
 ## How will this document be enforced?
 
-With no sense of humor using [**this**] (https://github.com/ucopacme/herd/wiki/control-tower)
+With no sense of humor using [**this**](https://github.com/ucopacme/herd/wiki/control-tower)
 
 ## How will this document be managed?
 
@@ -233,11 +233,10 @@ We've got a plan for that [**here**](https://ucop.app.box.com/file/607517971015)
 
   Typical sequence of events that lead to account requests:
 
-  * Product team needs a dev account for development work on a product
-  * Product team needs shared build/test services accounts to support
-    promotion of their product to pre-production
-    team.
-  * Product team needs a product account to host a product
+  * Product team needs an account for development work on their products
+  * Product team needs shared build/test services accounts to create
+    pre-production versions of their products
+  * Product team needs an account to host a product
 
 #### How will we name account aliases?
 
