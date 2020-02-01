@@ -13,7 +13,7 @@ and modify to one of the these:
 
 > * [x] let's do it better this way 
 
-> * [x] ~~let's do this~~
+> * [x] Nope ~~let's do this~~
 
 If a checked item points to a link follow it and do the same for the link contents
 then come back and find more check boxes to validate or improve. Here are some questions you
