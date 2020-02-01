@@ -19,10 +19,10 @@ If a checked item points to a link follow it and do the same for the link conten
 then come back and find more check boxes to validate or improve. Here are some questions you
 should be asking:
 
-> *  Are the questions well defined? Improve them as needed. 
-> *  Are there any issues we've missed as it relates to AWS account strategy? Add
+*  Are the questions well defined? Improve them as needed. 
+*  Are there any issues we've missed as it relates to AWS account strategy? Add
   them and suggest a good solution.
-> *  Are the answers correct? Suggest improvements.
+*  Are the answers correct? Suggest improvements.
 
 Then:
 
@@ -61,7 +61,7 @@ years to come?
 
 No pressure! Happy hunting.
 
-*  ![**this**](images/aws.png)
+![**this**](images/aws.png)
 
 # Amazon Web Services Accounts
 
@@ -84,15 +84,15 @@ owner.
 
 ## How do we secure our AWS accounts?
 
-> [ ] We've got a plan for that [**here**](https://ucop.app.box.com/file/607526126938)
+> * [ ] We've got a plan for that [**here**](https://ucop.app.box.com/file/607526126938)
 
 ## How do we control cost in our  AWS accounts?  
 
-> [ ] We've got a plan for that [**here**](https://ucop.box.com/s/khb8enm4m3rl17pe6st81j4ha3nbaolb)
+> * [ ] We've got a plan for that [**here**](https://ucop.box.com/s/khb8enm4m3rl17pe6st81j4ha3nbaolb)
 
 ## How do we decide who does what and in which account?
 
-> [ ] Well architected products require a move away from manual operation to
+> * [ ] Well architected products require a move away from manual operation to
 automation which will require a change in the way we operate. This is the
 [**way**](https://github.com/ucopacme/herd/wiki/deployment)
 
@@ -109,7 +109,7 @@ TBD
 
 ## How will this document be enforced?
 
-> [ ] With no sense of humor using [**this**](https://github.com/ucopacme/herd/wiki/control-tower)
+> * [ ] With no sense of humor using [**this**](https://github.com/ucopacme/herd/wiki/control-tower)
 
 ## How will this document be managed?
 
@@ -146,7 +146,7 @@ deployment of resources that create useful products. The alternative leads to po
 
 ## Will we use a multi-account strategy?
 
-> [ ] Yes!
+> * [ ] Yes!
 
 ## Why use a multi-account strategy?
 
@@ -246,7 +246,7 @@ support services for accounts in the Org
 > * [ ] TBD manage catalogs of IT services approved for use on AWS with [**service catalog**](https://aws.amazon.com/servicecatalog/?aws-service-catalog.sort-by=item.additionalFields.createdDate&aws-service-catalog.sort-order=desc)
 > * [ ] TBD share AWS resources with within our AWS Organization with [**resource access manager**](https://aws.amazon.com/ram/)
 
-> [ ] The cloud services team and CCOE will determine the optimal distribution
+> * [ ] The cloud services team and CCOE will determine the optimal distribution
 of core services to provide value to products, product owners and product teams.
 **NOTE the distribution and allocation of core services could be split into
 more refined accounts, eg maybe IAM/SSO/AD are grouped in one account dedicated
@@ -255,15 +255,15 @@ account as they relate to ec2.
 
 ## Will we use AWS Organizations Service to manage our multi-account strategy?
 
-> [ ] Yes! We have a plan for that [**here**](https://github.com/ucopacme/herd/wiki/org)
+> * [ ] Yes! We have a plan for that [**here**](https://github.com/ucopacme/herd/wiki/org)
 
 ### How will we manage IAM in our AWS accounts?
 
-> [ ] We've got a plan for that [**here**](https://ucop.app.box.com/file/607517971015)
+> * [ ] We've got a plan for that [**here**](https://ucop.app.box.com/file/607517971015)
 
 ### How and when will we create accounts?
 
-> [ ]  New  accounts shall be requested through this [**form**](https://ucop.service-now.com/nav_to.do?uri=%2Fcom.glideapp.servicecatalog_cat_item_view.do%3Fv%3D1%26sysparm_id%3D3c42453713a480503878dbf18144b072%26sysparm_link_parent%3D2ffeb239f0c67400dfe1ca4477ff8a68%26sysparm_catalog%3De0d08b13c3330100c8b837659bba8fb4%26sysparm_catalog_view%3Dcatalog_default). 
+> * [ ] New accounts shall be requested through this [**form**](https://ucop.service-now.com/nav_to.do?uri=%2Fcom.glideapp.servicecatalog_cat_item_view.do%3Fv%3D1%26sysparm_id%3D3c42453713a480503878dbf18144b072%26sysparm_link_parent%3D2ffeb239f0c67400dfe1ca4477ff8a68%26sysparm_catalog%3De0d08b13c3330100c8b837659bba8fb4%26sysparm_catalog_view%3Dcatalog_default). 
 
   Requests for accounts must include
 
@@ -278,7 +278,7 @@ account as they relate to ec2.
 
   Requests for Development Team accounts must also include
 
-> [ ] Environment (dev/build/test) as needed
+> * [ ] Environment (dev/build/test) as needed
 
   Requests for product accounts must also include
 
