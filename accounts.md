@@ -1,27 +1,29 @@
-Thist is currently a **DRAFT!**
+This is currently a **DRAFT!**
 
-Some questions to ask of this document:
+Our ask of the cloud committee is to work together as a team to answer: 
 
-* Does our account standard create value for the business?
+* Are the "Who", "How" and "What" questions well defined? Improve them as needed. 
+* Are there any issues we've missed as it relates to AWS account strategy? Add
+  them and suggest a good solution.
+* Are the answers to "Who", "How" and "What" correct? Suggest improvements?
+* How does our account standard as detailed in this document create value for the business?
+
+general insecurities:
+
 * Are we asking the right questions?
 * Do we use data to answer our questions?
-* What do we measure to see if we're adhering to what we agree to in this
-  document?
-* Will this document provide a structure we're happy using?
-* Will our account strategy be consistent with [**Well architected framework**](https://github.com/ucopacme/herd/wiki/architecture)?
-* Is this document consistent with our [**Cloud Strategy Document**](https://github.com/ucopacme/herd/wiki/csd)?
-* Will there be an [**exception process**](https://sp.ucop.edu/sites/its/apptech/enterprisearchitecture/Exception/Wiki%20Pages/Home.aspx)?
-* Will there be a process to amend this document?
-* How will this document be enforced?
-* How will this document be managed?
-* Where will this document be hosted?
-* Who owns this document?
+* Does this document provide an account standard we will be happy to use for
+years to come?
 
 # Amazon Web Services Accounts
 
 ## Why do we use AWS Accounts?
 
 to deliver secure, cost effective, efficient, useful products
+
+## How do we use AWS Accounts to deliver secure, cost effective, efficient, useful products?
+
+We will use a devops shared responsibility model
 
 ## What is a product?
 
@@ -47,14 +49,46 @@ automation which will require a change in the way we operate.
 
 This is the [**way**](https://github.com/ucopacme/herd/wiki/deployment)
 
-**NOTE** this won't happen overnight but it's a goal we should steadily move
-to.
+**NOTE** this won't happen overnight but it's a set of habits we should adopt
+over time.
 
 ## Will we have an account [**strategy**](https://docs.aws.amazon.com/whitepapers/latest/cost-optimization-laying-the-foundation/aws-account-structure.html)?
 
 Yes! as detailed in this document.
 
-## Why do we need an account strategy document
+## Will there be a process to amend this document?
+
+TBD
+
+## How will this document be enforced?
+
+With no sense of humor using [**this**] (https://github.com/ucopacme/herd/wiki/control-tower)
+
+## How will this document be managed?
+
+TBD
+
+## Where will this document be hosted?
+
+TBD
+
+## Who owns this document?
+
+Cloud Committe or CCOE
+
+## Will our account strategy be consistent with [**Well architected framework**](https://github.com/ucopacme/herd/wiki/architecture)?
+
+Yes
+
+## Will this document be consistent with our [**Cloud Strategy Document**](https://github.com/ucopacme/herd/wiki/csd)?
+
+Yes
+
+## What is the exception process?
+
+[**This. Good Luck!**](https://sp.ucop.edu/sites/its/apptech/enterprisearchitecture/Exception/Wiki%20Pages/Home.aspx)?
+
+## Why do we need an account strategy document?
 
 To create ordered, reusable, governed, secure, cost effective and efficient
 deployment of resources that create useful products. The alternative leads to poor hygiene.
