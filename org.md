@@ -50,7 +50,7 @@ Core Services in support of Development and Product accounts:
 > * [ ] [**Logging**](https://github.com/ucopacme/herd/wiki/accounts#log-archive)
 > * [ ] [**Network**](https://github.com/ucopacme/herd/wiki/accounts#network)
 > * [ ] [**Organization**](https://github.com/ucopacme/herd/wiki/accounts#organization-master)
-> * [ ] [**Product Delivery (Build)**](https://github.com/ucopacme/herd/wiki/deployment#what-is-a-build-account)
+> * [ ] [**Product Delivery (Build)**](https://github.com/ucopacme/herd/wiki/production#what-is-a-build-account)
 > * [ ] [**Security**](https://github.com/ucopacme/herd/wiki/accounts#security)
 > * [ ] [**Shared Services**](https://github.com/ucopacme/herd/wiki/accounts#shared-services)
 
