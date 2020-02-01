@@ -53,17 +53,32 @@ Another variation is this [**enterprise cicd**](https://aws-quickstart.s3.amazon
 > * [ ] Do we really need dev accounts? Can teams BYO/DIY dev?
 > * [ ] A team usually starts with a dev account and adds build/test/$product as needed.
 
+### What services run in a Dev account?
+
+> * [ ] Whatever is needed for Product teams to develop their Products.
+
+### How do we determine the services required to develop a Product?
+
+> * [ ] Cloud services and product team work together to determine spec
+
 ### What is a Build account?
 
 > * [ ] build accounts host a product team's shared services to support deployment of their products
 to pre-production and production environments. Services that could run in build are:
+> * [ ] Devs have limited/read-only role in build accounts. Ops have admin role.
+> * [ ] Do we really need build per team? Can we have single build account shared by all teams and products?
+> * [ ] Do we really need build? Can we use something else to deploy product endpoints?
+
+### How do we determine the services required to build a Product?
+
+> * [ ] Cloud services and product team work together to determine spec
+
+### What services run in a Build account?
+
 > * [ ] [**codepipeline**](https://docs.aws.amazon.com/codepipeline/latest/userguide/welcome.html)
 > * [ ] [**codebuild**](https://docs.aws.amazon.com/codebuild/latest/userguide/welcome.html)
 > * [ ] [**elastic container registry (ecr)**](https://aws.amazon.com/ecr/)
 > * [ ] [**cloudwatch logging**](https://www.amazonaws.cn/en/cloudwatch/)
-> * [ ] Devs have limited/read-only role in build accounts. Ops have admin role.
-> * [ ] Do we really need build per team? Can we have single build account shared by all teams and products?
-> * [ ] Do we really need build? Can we use something else to deploy product endpoints?
 
 ### What is a Test account?
 
@@ -74,6 +89,14 @@ to pre-production and production environments. Services that could run in build 
 > * [ ] Do we really need test per product team? Can we have a shared test for all teams and and products ?
 > * [ ] Do we really need test? Can we use dev to run non prod?
 
+### What services run in a Test account?
+
+> * [ ] Whatever is required to test a product
+
+### How do we determine the services required to test a Product?
+
+> * [ ] Cloud services and product team work together to determine spec
+
 ### What is a Product account?
 
 > * [ ] Dedicated account for production endpoints of a product.
@@ -82,6 +105,14 @@ to pre-production and production environments. Services that could run in build 
   Product accounts.
 > * [ ] Who creates cross account roles and how?
 > * [ ] Do we really need product accounts? Can we run all products in a shared account?
+
+### What services run in a Product account?
+
+> * [ ] Whatever is required of the product
+
+### How do we determine the services required to run a Product?
+
+> * [ ] Cloud services and product team work together to determine spec
 
 ### What is a Developer Sandbox Account?
 
