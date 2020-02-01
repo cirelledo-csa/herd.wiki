@@ -113,30 +113,3 @@ to pre-production and production environments. Services that could run in build 
 ### How do we determine the services required to run a Product?
 
 > * [ ] Cloud services and product team work together to determine spec
-
-### Fictional sample ccm work:
-
-home work assignment:
-
-#### What is a Developer Sandbox Account?
-
-> * [ ] An account dedicated to a single human granted admin with a default $200
->   budget and 3 month life span. Account will be automatically terminated when
->   budget or life span is exceeded.
-
-sample responses:
-
-#### What is a Developer Sandbox Account?
-
-> * [x] **Not doing this!** ~~An account dedicated to a single human granted admin with a default $200
->   budget and 3 month life span. Account will be automatically terminated when
->   budget or life span is exceeded.~~
-> * **NOTE:** Maybe not initially but could be useful. EG work with a contractor
-on short lived project, make a developer sandbox in the test org and discard at
-completion of project. Let's hibernate this idea and revisit in 2021.
-
-#### What is a Developer Sandbox Account?
-
-> * [x] Awesome idea! An account dedicated to a single human granted admin with
-an **unlimited budget** and **infinite life span**.
-> * **NOTE:** just seeing if you're paying attention

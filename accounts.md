@@ -1,6 +1,6 @@
 This is currently a **DRAFT!**
 
-Our ask of the cloud committee members is that you work together as a team to 
+Our ask of the cloud committee members (ccm) is that you work together as a team to 
 validate and improve this document so that we can move it from draft to a
 proposal. First read this document start to finish for context. Then go back
 and find the checked items that look like:
@@ -14,6 +14,33 @@ and modify to one of the these:
 > * [x] let's do it better this way 
 
 > * [x] Dumbest idea ever ~~let's do this~~
+
+### Fictional sample ccm work:
+
+home work assignment:
+
+#### What is a Developer Sandbox Account?
+
+> * [ ] An account dedicated to a single human granted admin with a default $200
+>   budget and 3 month life span. Account will be automatically terminated when
+>   budget or life span is exceeded.
+
+sample responses:
+
+#### What is a Developer Sandbox Account?
+
+> * [x] **Not doing this!** ~~An account dedicated to a single human granted admin with a default $200
+>   budget and 3 month life span. Account will be automatically terminated when
+>   budget or life span is exceeded.~~
+> * **NOTE:** Maybe not initially but could be useful. EG work with a contractor
+on short lived project, make a developer sandbox in the test org and discard at
+completion of project. Let's hibernate this idea and revisit in 2021.
+
+#### What is a Developer Sandbox Account?
+
+> * [x] Awesome idea! An account dedicated to a single human granted admin with
+an **unlimited budget** and **infinite life span**.
+> * **NOTE:** just seeing if you're paying attention
 
 Here are some questions you should be asking:
 
