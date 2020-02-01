@@ -40,16 +40,17 @@ completion of project. Let's hibernate this idea and revisit in 2021.
 
 > * [x] Awesome idea! An account dedicated to a single human granted admin with
 an **unlimited budget** and **infinite life span**.
-> * **NOTE:** just seeing if you're paying attention
+> * **NOTE:** just seeing if you're paying attention!
 
-Here are some questions you should be asking:
+
+Here are some questions you should be asking as you crawl this document:
 
 *  Are the questions well defined? Improve them as needed. 
 *  Are there any issues we've missed as it relates to AWS account strategy? Add
   them and suggest a good solution.
 *  Are the answers correct? Suggest improvements.
 
-Then:
+ccm teams deliverables:
 
 > * [ ] List ordered top 10 most valuable things to do in the near future to establish our AWS
   account strategy. Explain their value. Think about opportunity cost, risk, etc. 
