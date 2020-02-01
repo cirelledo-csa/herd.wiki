@@ -95,7 +95,7 @@ owner.
 
 > * [ ] Well architected products require a move away from manual operation to
 automation which will require a change in the way we operate. This is the
-[**way**](https://github.com/ucopacme/herd/wiki/deployment)
+[**way**](https://github.com/ucopacme/herd/wiki/production)
 
 **NOTE** this won't happen overnight but it's a set of habits we should adopt
 over time. Sooner rather than later.
@@ -164,14 +164,14 @@ deployment of resources that create useful products. The alternative leads to po
 
 Three types of accounts will be used to support product teams:
 
-> * [ ]  [**dev**](https://github.com/ucopacme/herd/wiki/deployment#what-is-a-dev-account) aka sandbox, poc
-> * [ ]  [**build**](https://github.com/ucopacme/herd/wiki/deployment#what-is-a-build-account) aka team shared
+> * [ ]  [**dev**](https://github.com/ucopacme/herd/wiki/production#what-is-a-dev-account) aka sandbox, poc
+> * [ ]  [**build**](https://github.com/ucopacme/herd/wiki/production#what-is-a-build-account) aka team shared
   services, product deployment
-> * [ ]  [**test**](https://github.com/ucopacme/herd/wiki/deployment#what-is-a-test-account)  aka pre-prod, qa, uat, staging
+> * [ ]  [**test**](https://github.com/ucopacme/herd/wiki/production#what-is-a-test-account)  aka pre-prod, qa, uat, staging
 
 ## What is our multi-account strategy for hosting products in AWS?
 
-> * [ ] Each product has a dedicated [**product**](https://github.com/ucopacme/herd/wiki/deployment#what-is-a-product-account) (aka prod, production) account
+> * [ ] Each product has a dedicated [**product**](https://github.com/ucopacme/herd/wiki/production#what-is-a-product-account) (aka prod, production) account
 > * [ ] A product can only run in a dedicated product account
 
 **NOTE:** There can be flexibility in where product teams run their pre-production
