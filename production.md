@@ -116,7 +116,7 @@ to pre-production and production environments. Services that could run in build 
 
 ### What is a Developer Sandbox Account?
 
-> * [x] ~~An account dedicated to a single human granted admin with a default $200
+> * [x] Not doing this! ~~An account dedicated to a single human granted admin with a default $200
 >   budget and 3 month life span. Account will be automatically terminated when
 >   it reaches it's budget or life span.~~
 > **NOTE:** Maybe not initially but could be useful. EG work with a contractor on short lived project, make a developer sandbox in the test org and discard at completion of project.
