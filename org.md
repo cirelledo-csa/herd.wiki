@@ -20,10 +20,24 @@ How we use the AWS Organizations service to manage our AWS multi-account strateg
 
 Yes! to save %11 on our bill!
 
-## Who owns our EDP Organization?
+## Who owns our ECP Organization?
 
-TBD. Ops? Dev? DevOps?, DevSecOps?, DevSecFinOps? Do we use AWS as a utility for the
-common good? Do we see it as infrastructure owned by ops? etc.
+Money talks - whoever is paying the bill.
+
+## What does the Cloud Services Team do?
+
+Manage our EDP Organization
+
+## What services does the Cloud Services Team Provide to manage our EDP organization?
+
+Core Services in support of Development and Product accounts:
+
+* [**Logging**](https://github.com/ucopacme/herd/wiki/accounts#log-archive)
+* [**Network**](https://github.com/ucopacme/herd/wiki/accounts#network)
+* [**Organization**](https://github.com/ucopacme/herd/wiki/accounts#organization-master)
+* [**Product Delivery (Build)**](https://github.com/ucopacme/herd/wiki/deployment#what-is-a-build-account)
+* [**Security**](https://github.com/ucopacme/herd/wiki/accounts#security)
+* [**Shared Services**](https://github.com/ucopacme/herd/wiki/accounts#shared-services)
 
 ### Will we run a secondary low cost "test" organization?
 
@@ -31,7 +45,7 @@ TBD to test out organization features, scp, etc, in isolation from our primary E
 
 ### Will we use [**Organizational Units (OU)**](https://docs.aws.amazon.com/organizations/latest/userguide/orgs_getting-started_concepts.html)?
 
-Yes!  to separate tiers of account.
+Yes! to separate tiers of account.
 
 We probably want to differentiate and roll out changes according to a
 dev/test/prod paradigm
@@ -42,7 +56,6 @@ dev/test/prod paradigm
 
 However there are other OU strategies. Consider aligning OU to a [**billing
 strategy**](https://aws.amazon.com/answers/account-management/aws-multi-account-billing-strategy/)
-
 
 #### Have your OU and eat it. A Hybrid OU strategy
 
@@ -103,18 +116,16 @@ accounts should be in an OU that prevents security group ingress from outside
 our on prem CIDR.
 
 Deployment of scp shall follow our OU structure, first in our test org, then in
-our EDP Org following  dev, test, prod promotion.
+our EDP Org following a dev, test, prod sequence.
 
 ## What are the scp?
 
-These are the bare minimum [**required**](https://docs.aws.amazon.com/controltower/latest/userguide/mandatory-guardrails.html)
-
-This list will grow as we define and refine our control policy standards
+We have a plan for that [**here**](https://github.com/ucopacme/herd/wiki/scp)?
 
 ## How do we decide if/how/what to modify scp?
 
-TBD but there should probably be change management and a deployment method that
-follows our dev/test/prod OU structure.
+Will be defined and approved by the Cloud Committee or future CCOE and implemented with Change Management
+Deployment of scps follows a dev/test/prod pattern.
 
 ## Which Organizations integrated services will we use?
 
@@ -133,7 +144,7 @@ These are the services we should implement at the organization level
 
 * TBD Integrate AWS Directory Service with AWS Organizations for seamless directory sharing across multiple accounts and any VPC in a Region with [**AWS Directory Service**](https://docs.aws.amazon.com/organizations/latest/userguide/services-that-can-integrate-ads.html)
 
-* TBD centrally configure and manage AWS WAF rules across accounts in our organization with [**AWS Firewall Manager**](https://docs.aws.amazon.com/organizations/latest/userguide/services-that-can-integrate-fms.html)
+* TBD Centrally configure and manage AWS WAF rules across accounts in our organization with [**AWS Firewall Manager**](https://docs.aws.amazon.com/organizations/latest/userguide/services-that-can-integrate-fms.html)
 
 * Single sign-on services for all of our accounts and cloud applications with [**AWS SSO**](https://docs.aws.amazon.com/organizations/latest/userguide/services-that-can-integrate-peregrine.html)
 

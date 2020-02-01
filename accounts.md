@@ -4,7 +4,7 @@ Deadline to convert from DRAFT to ACCEPTED STANDARD is **20200228**
 
 Deadline to convert from ACCEPTED STANDARD to ENFORCED POLICY is **20201228**
 
-Some ways to analyze the content in this document:
+Some questions to ask of this document:
 
 * Does our account standard create value for the business?
 * Are we asking the right questions?
@@ -16,12 +16,23 @@ Some ways to analyze the content in this document:
 * Will there be an [**exception process**](https://sp.ucop.edu/sites/its/apptech/enterprisearchitecture/Exception/Wiki%20Pages/Home.aspx)?
 * Will there be a process to amend this document?
 * How will this document be enforced?
+* How will this document be managed?
+* Where will this document be hosted?
+* Who owns this document?
 
 # Amazon Web Services Accounts
 
 ## Why do we use AWS Accounts?
 
 to deliver secure, cost effective, efficient, useful products
+
+## What is a product?
+
+A useful service or application
+
+## What is a product team?
+
+A product team is a group of people that support a product owned by a
 
 ## How do we secure our AWS accounts?
 
@@ -30,17 +41,26 @@ We've got a plan for that [**here**](https://ucop.app.box.com/file/607526126938)
 ## How do we control cost in our  AWS accounts?
 
 We've got a plan for that [**here**](https://ucop.box.com/s/khb8enm4m3rl17pe6st81j4ha3nbaolb)
+product owner.
 
-## Is our product delivery standard efficient, secure and cost effective?
+## How do we decide who does what and in which account?
 
-TBD [**This**](https://github.com/ucopacme/herd/wiki/deployment) is a possible
-secure deployment strategy.
 Well architected products require a move away from manual operation to
 automation which will require a change in the way we operate.
+
+This is the [**way**](https://github.com/ucopacme/herd/wiki/deployment)
+
+**NOTE** this won't happen overnight but it's a goal we should steadily move
+to.
 
 ## Will we have an account [**strategy**](https://docs.aws.amazon.com/whitepapers/latest/cost-optimization-laying-the-foundation/aws-account-structure.html)?
 
 Yes! as detailed in this document.
+
+## Why do we need an account strategy document
+
+To create ordered, reusable, governed, secure, cost effective and efficient
+deployment of resources. The alternative leads to poor hygiene.
 
 ## Will we use a single [**AWS Account**](https://aws.amazon.com/account/)?
 
@@ -61,34 +81,34 @@ Yes!
 * application/product/function independence
 * ease of application/product/function retirement
 
-## What is our multi-account strategy for development groups/teams?
+## What is our multi-account strategy for product teams?
 
-Three types of accounts will be used to support teams or development groups:
+Three types of accounts will be used to support product teams:
 
 * [**dev**](https://github.com/ucopacme/herd/wiki/deployment#what-is-a-dev-account) aka sandbox, poc
 * [**build**](https://github.com/ucopacme/herd/wiki/deployment#what-is-a-build-account) aka team shared
-  services 
+  services, product deployment
 * [**test**](https://github.com/ucopacme/herd/wiki/deployment#what-is-a-test-account)  aka pre-prod, qa, uat, staging
 
 ## What is our multi-account strategy for hosting products in AWS?
 
-Each product has a dedicated account to host a team's production resources
+Each product has a dedicated account
 
 * [**product**](https://github.com/ucopacme/herd/wiki/deployment#what-is-a-product-account) aka prod, production
 
-**NOTE** production resources of a product can only run in a dedicated production account
+**NOTE** a product can only run in a dedicated product account
 
-**Question** Is there flexibility in where development teams run their non
-production endpoints, eg one team might want to deploy UAT/QA/STAGE versions of a
+**NOTE:** There can be flexibility in where product teams run their pre-production
+endpoints, eg one team might want to deploy UAT/QA/STAGE versions of a
 product in a product account to most closely simulate "production", others
 might prefer to run these psuedo production versions in their dev or test
 account.
 
 ## What is our multi-account strategy for core services?
 
-Core shared services accounts owned by central devops teams will support
-development teams/groups and their products. These service based accounts will
-host Org (master), Loggin, Network, Shared Services and Security, see below for
+Core shared services accounts (owned by cloud services teams) will support
+product teams/groups and their products. These service based accounts will
+host Org (master), Logging, Network, Shared Services and Security, see below for
 details of what each core account type does.
 
 ![picturethousandwords](images/accounts.png)
@@ -182,10 +202,11 @@ interesting to see what the ratio of product/support is.
 
   Typical sequence of events that lead to account requests:
 
-  * Team needs a dev account for development work
-  * Team needs shared build/test services accounts to support a development
+  * Product team needs a dev account for product work
+  * Product team needs shared build/test services accounts to support
+    promotion of their product to pre-production
     team.
-  * Team needs a product account for a product
+  * Product team needs a product account to host a product
 
 #### How will we name account aliases?
 
@@ -220,14 +241,14 @@ Accounts come with certain default configurations
 
 #### Certificates
 
-  [ACM](https://aws.amazon.com/certificate-manager/) should be used to create
-  certificates for use with AWS infrastructure (eg load balancers)
+[ACM](https://aws.amazon.com/certificate-manager/) should be used to create
+ certificates for use with AWS infrastructure (eg load balancers)
 
 #### Wild Card Certificates
 
 wild card ACM certificates for anything.$accountname.$roothostedzone are for
-convenience to allow developers to create development endpoints without having
-to allocate certificates for each application in development. Production certs
+convenience to allow product teams to create non production endpoints without having
+to allocate certificates for each application environment prior to production. Product certs
 must have a valid cert for $product.fqdn
 
 #### DNS
@@ -301,7 +322,7 @@ We have used AWS for 3 years as of 12/2019.
 ### Imposing our org chart on AWS services is no good. 
 ### We mostly run 3 tier products.
 ### It's easy to spend stupid money in AWS.
-### It's effective but chaotic to grant developers admin rights in "dev" accounts.
+### It's effective but chaotic to grant product teams admin rights in "dev" accounts.
 ### Products built with pure AWS services are awesome.
 ### Unmanaged and ungoverned AWS resources are technical debt.
 ### Governance, automation and reusable architecture are critical to our ability to scale.
