@@ -1,12 +1,19 @@
 This is currently a **DRAFT!**
 
-Our ask of the cloud committee is that you work together as a team to answer: 
+Our ask of the cloud committee members is that you work together as a team to improve
+this document by answering: 
 
 * Are the "Who", "How" and "What" questions well defined? Improve them as needed. 
 * Are there any issues we've missed as it relates to AWS account strategy? Add
   them and suggest a good solution.
-* Are the answers to "Who", "How" and "What" correct? Suggest improvements?
-* How does our account standard as detailed in this document create value for the business?
+* Are the answers to "Who", "How" and "What" correct? Suggest improvements.
+
+Then:
+
+* Top 5 most valuable things to do in the near future to establish our AWS
+  account strategy. Explain their value. Think opportunity cost, risk, etc. 
+* Present your findings modified account strategy document with attribution
+(hint it's already in git) to the cloud strategy owners.
 
 general insecurities:
 
