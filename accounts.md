@@ -13,7 +13,7 @@ and modify to one of the these:
 
 > * [x] let's do it better this way 
 
-> * [x] Nope ~~let's do this~~
+> * [x] Dumbest idea ever ~~let's do this~~
 
 Here are some questions you should be asking:
 
@@ -173,8 +173,7 @@ Three types of accounts will be used to support product teams:
 
 > * [ ] Each product has a dedicated [**product**](https://github.com/ucopacme/herd/wiki/production#what-is-a-product-account) (aka prod, production) account
 > * [ ] A product can only run in a dedicated product account
-
-**NOTE:** There can be flexibility in where product teams run their pre-production
+> * [ ] There can be flexibility in where product teams run their pre-production
 endpoints, eg one team might want to deploy UAT/QA/STAGE versions of a
 product in a product account to most closely simulate "production", others
 might prefer to run these psuedo production versions in their dev or test
