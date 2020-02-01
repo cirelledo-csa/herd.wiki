@@ -2,8 +2,9 @@ This is currently a **DRAFT!**
 
 *  ![**this**](images/aws.png)
 
-Our ask of the cloud committee members is that you work together as a team to improve
-this document so that we can move it from draft to a proposal. Find the items that look like:
+Our ask of the cloud committee members is that you work together as a team to 
+validate and improve this document so that we can move it from draft to a
+proposal. Find the checked items that look like:
 
 > * [ ] let's do this 
 
@@ -16,19 +17,22 @@ and modify to one of the these:
 
 > * [x] ~~let's do this~~
 
-If an item points to a link follow it and do the same for the link contents
-then come back and find more check boxes to fix. Here are some questions you
+If a checked item points to a link follow it and do the same for the link contents
+then come back and find more check boxes to validate or improve. Here are some questions you
 should be asking:
 
 > *  Are the questions well defined? Improve them as needed. 
 > *  Are there any issues we've missed as it relates to AWS account strategy? Add
   them and suggest a good solution.
-> *  Are the answers to correct? Suggest improvements.
+> *  Are the answers correct? Suggest improvements.
 
 Then:
 
-> * [ ] List top 3 most valuable things to do in the near future to establish our AWS
-  account strategy. Explain their value. Think opportunity cost, risk, etc. 
+> * [ ] Present your improved account strategy document with attribution (hint it's
+already in git) to the cloud strategy owners (SO).
+
+> * [ ] List top 10 most valuable things to do in the near future to establish our AWS
+  account strategy. Explain their value. Think about opportunity cost, risk, etc. 
 
 > * [ ] valuable thing 1 to do
 
@@ -36,9 +40,20 @@ Then:
 
 > * [ ] valuable thing 3 to do
 
+> * [ ] valuable thing 4 to do
 
-> * [ ] Present your improved account strategy document with attribution (hint it's
-already in git) to the cloud strategy owners (SO).
+> * [ ] valuable thing 5 to do
+
+> * [ ] valuable thing 6 to do
+
+> * [ ] valuable thing 7 to do
+
+> * [ ] valuable thing 8 to do
+
+> * [ ] valuable thing 9 to do
+
+> * [ ] valuable thing 10 to do
+
 
 General insecurities:
 
