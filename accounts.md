@@ -1,9 +1,5 @@
 Thist is currently a **DRAFT!**
 
-Deadline to convert from DRAFT to ACCEPTED STANDARD is **20200228**
-
-Deadline to convert from ACCEPTED STANDARD to ENFORCED POLICY is **20201228**
-
 Some questions to ask of this document:
 
 * Does our account standard create value for the business?

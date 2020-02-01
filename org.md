@@ -124,8 +124,10 @@ We have a plan for that [**here**](https://github.com/ucopacme/herd/wiki/scp)?
 
 ## How do we decide if/how/what to modify scp?
 
-Will be defined and approved by the Cloud Committee or future CCOE and implemented with Change Management
-Deployment of scps follows a dev/test/prod pattern.
+SCP will be defined by cloud services team and approved by the Cloud Committee
+or future CCOE. 
+Deployment of scps follows a dev/test/prod pattern with Change Management
+required for Prod.
 
 ## Which Organizations integrated services will we use?
 
