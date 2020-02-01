@@ -15,9 +15,7 @@ and modify to one of the these:
 
 > * [x] Nope ~~let's do this~~
 
-If a checked item points to a link follow it and do the same for the link contents
-then come back and find more check boxes to validate or improve. Here are some questions you
-should be asking:
+Here are some questions you should be asking:
 
 *  Are the questions well defined? Improve them as needed. 
 *  Are there any issues we've missed as it relates to AWS account strategy? Add
@@ -25,9 +23,6 @@ should be asking:
 *  Are the answers correct? Suggest improvements.
 
 Then:
-
-> * [ ] Present your improved account strategy document with attribution (hint it's
-already in git) to the cloud strategy owners (SO).
 
 > * [ ] List ordered top 10 most valuable things to do in the near future to establish our AWS
   account strategy. Explain their value. Think about opportunity cost, risk, etc. 
@@ -52,12 +47,18 @@ already in git) to the cloud strategy owners (SO).
 
 > * [ ] valuable thing 10 to do
 
+> * [ ] Present your improved account strategy document with attribution (hint it's
+already in git) to the cloud strategy owners (SO).
+
 General insecurities:
 
 * Are we asking the right questions?
-* Do we use data to answer our questions?
-* Does this document provide an account standard we will be happy to use for
-years to come?  
+* Do we use data to answer questions?
+* What is our definition of done?
+* How do we measure the quality of our proposed account standard? Some starter
+fuzzy metrics could be: Does our account standard create an environment we
+enjoy using? Does it provide value to our organization? Suggest your own better
+measurable metrics.
 
 No pressure! Happy hunting.
 
@@ -71,7 +72,7 @@ No pressure! Happy hunting.
 
 ## How do we use AWS Accounts to deliver secure, cost effective, efficient, useful products?
 
-We will use a devops shared responsibility model
+> * [ ] We will use a devsecops shared responsibility model
 
 ## What is a product?
 
