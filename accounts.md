@@ -1,7 +1,5 @@
 This is currently a **DRAFT!**
 
-*  ![**this**](images/aws.png)
-
 Our ask of the cloud committee members is that you work together as a team to 
 validate and improve this document so that we can move it from draft to a
 proposal. First read this document start to finish for context. Then go back
@@ -62,6 +60,8 @@ General insecurities:
 years to come?  
 
 No pressure! Happy hunting.
+
+*  ![**this**](images/aws.png)
 
 # Amazon Web Services Accounts
 
