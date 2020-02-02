@@ -43,12 +43,12 @@ How we use the AWS Organizations service to manage our AWS multi-account strateg
 
 Core Services in support of Development and Product accounts:
 
-> * [ ] [**Logging**](https://github.com/ucopacme/herd/wiki/accounts#log-archive)
-> * [ ] [**Network**](https://github.com/ucopacme/herd/wiki/accounts#network)
-> * [ ] [**Organization**](https://github.com/ucopacme/herd/wiki/accounts#organization-master)
+> * [ ] [**Logging**](https://github.com/ucopacme/herd/wiki/accounts#what-is-a-log-archive-account)
+> * [ ] [**Network**](https://github.com/ucopacme/herd/wiki/accounts#what-is-a-network-account)
+> * [ ] [**Organization**](https://github.com/ucopacme/herd/wiki/accounts#what-is-an-organization-master-account)
 > * [ ] [**Product Delivery (Build)**](https://github.com/ucopacme/herd/wiki/production#what-is-a-build-account)
-> * [ ] [**Security**](https://github.com/ucopacme/herd/wiki/accounts#security)
-> * [ ] [**Shared Services**](https://github.com/ucopacme/herd/wiki/accounts#shared-services)
+> * [ ] [**Security**](https://github.com/ucopacme/herd/wiki/accounts#what-is-a-security-account)
+> * [ ] [**Shared Services**](https://github.com/ucopacme/herd/wiki/accounts#what-is-a-shared-services-account)
 
 ### Will we run a secondary low cost "test" organization to test out organization features, scp, etc, in isolation from our primary EDP org? 
 
