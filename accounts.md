@@ -7,7 +7,7 @@ and find the checked items that look like:
 
 > * [ ] let's do this
 
-and modify to one of the these:
+and resolve the open checkbox to something like one of the these:
 
  * [x] let's do this
 
@@ -25,9 +25,8 @@ and modify to one of the these:
 
 Here are two possible made up ccm responses:
 
-A:
 
-#### What is a Developer Sandbox Account?
+#### A: What is a Developer Sandbox Account?
 
  * [x] **Not doing this!** ~~An account dedicated to a single human granted admin with a default $200
    budget and 3 month life span. Account will be automatically terminated when
@@ -36,9 +35,8 @@ A:
 on short lived project, make a developer sandbox in the test org and discard at
 completion of project. Let's hibernate this idea and revisit in 2021.
 
-B:
 
-#### What is a Developer Sandbox Account?
+#### B: What is a Developer Sandbox Account?
 
  * [x] Awesome idea! An account dedicated to a single human granted admin with
   an **unlimited budget** and **infinite life span**. Just seeing if
@@ -77,16 +75,17 @@ minimal viable account strategy proposal
 Now that you've accepted your mission, here are some questions you should be
 asking as you crawl this document:
 
-*  Are the questions well defined? Improve them as needed.
-*  Are there any issues we've missed as it relates to AWS account strategy? Add
-  them and suggest a good solution.
-*  Are the answers correct? Suggest improvements.
+*  Are the questions well defined? Talk to an SO and get clarity.
+*  Are there any issues we've missed as it relates to AWS account strategy?
+   Talk to an SO and and suggest additional question/answer to this doc.
+*  Are the answers correct? Talk to an SO and suggest improvements.
 
 General insecurities:
 
 * Are we asking the right questions?
 * Do we use data to answer questions?
 * What is our definition of done?
+* Will we have a minimally viable account standard?
 * How do we measure the quality of our proposed account standard? Some starter
 fuzzy metrics could be: Does our account standard create an environment we
 enjoy using? Does it provide value to our organization? Suggest your own better
