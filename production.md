@@ -18,11 +18,14 @@ and modify to one of the these:
 
 > * [ ] tl;dr humans -> git <- pipeline -> resources
 
-**Note** we use codecommit as an example of an easy to use and secure git service. It could be some other git service like github.
+# Hun?! What does this even look like?!
 
-The picture below delivers a product that runs as a lambda function, but it
+The picture below uses codecommit, codepipeline and cloudformation as examples
+of easy to use services that deliver products. It could be some other services
+that provide the same functionality of code repository, automation and resource
+deployment. This example delivers a product that runs as a lambda function, but it
 could be any collection of AWS services, eg 3 tiered product using application
-load balancer, container based middleware and rds backend data base.
+load balancer, container based middleware and database backend.
 
 ![cross account deployment scheme](https://d2908q01vomqb2.cloudfront.net/7719a1c782a1ba91c031a682a0a2f8658209adbf/2017/05/08/CrossAccount-CI-CD.jpg)
 

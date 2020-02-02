@@ -73,6 +73,9 @@ strategy**](https://aws.amazon.com/answers/account-management/aws-multi-account-
 > * [ ] **Two Organizations:** org master account with EDP, low spend test org master account
 > * [ ] **EDP org Level 1 business OU tier:** biz1, biz2, etc
 > * [ ] **EDP org Level 2 environment OU tier** dev/test/prod
+> * [ ] Do we want an "team" tier between biz and env levels? This would allow
+>   us to have diff policies applied at the team level but increases
+>   complexity.
 
 **Test org OU tree** may be undefined as we use it to experiment with OU
 structure and governance.
