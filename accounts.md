@@ -218,9 +218,10 @@ cloud services teams) that support product teams/groups and their products. The
 core services are Organization, Logging, Network, Shared Services and Security,
 see below for details of what each core service provides.
 
-### Who is the cloud services team and what do they do?
+### Who are the cloud services teams and what do they do?
 
-> * [ ] The product team that maintains the core services that support our organization.
+> * [ ] The product teams that maintains the core services that support our organization.
+> * [ ] Be nice to them, they can save your bacon.
 
 ### What products and services does the cloud services team maintain?
 
