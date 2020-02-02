@@ -220,7 +220,7 @@ see below for details of what each core service provides.
 
 ### Who are the cloud services teams and what do they do?
 
-> * [ ] The product teams that maintains the core services that support our organization.
+> * [ ] The product teams that maintain the core services that support our organization.
 > * [ ] Be nice to them, they can save your bacon.
 
 ### What products and services does the cloud services team maintain?
