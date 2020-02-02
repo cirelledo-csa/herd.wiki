@@ -7,11 +7,11 @@ and find the checked items that look like:
 
 and modify to one of the these:
 
-> * [x] let's do this
+ * [x] let's do this
 
-> * [x] let's do it better this way 
+ * [x] let's do it better this way 
 
-> * [x] ~~let's do this~~
+ * [x] Dumbest idea ever ~~let's do this~~
 
 
 # Product delivery in AWS

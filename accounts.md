@@ -44,14 +44,6 @@ sample response B:
   an **unlimited budget** and **infinite life span**. Just seeing if
   you're paying attention!
 
-Now that you've accepted your mission, here are some questions you should be
-asking as you crawl this document:
-
-*  Are the questions well defined? Improve them as needed. 
-*  Are there any issues we've missed as it relates to AWS account strategy? Add
-  them and suggest a good solution.
-*  Are the answers correct? Suggest improvements.
-
 ccm team lead deliverables:
 
 > * [ ] List ordered top 10 most valuable things to do in the near future to establish our AWS
@@ -79,6 +71,14 @@ ccm team lead deliverables:
 
 > * [ ] Present your improved account strategy document with attribution (hint it's
 already in git) to the cloud strategy owners (SO).
+
+Now that you've accepted your mission, here are some questions you should be
+asking as you crawl this document:
+
+*  Are the questions well defined? Improve them as needed. 
+*  Are there any issues we've missed as it relates to AWS account strategy? Add
+  them and suggest a good solution.
+*  Are the answers correct? Suggest improvements.
 
 General insecurities:
 
@@ -222,6 +222,10 @@ details of what each core account type does.
 
 Don't get hung up on names, we can have a name convention key:value food fight offline
 
+### Who is the cloud services team and what do they do?
+
+> * [ ] The product team that runs the core service accounts in our organization.
+
 ### What is a Log archive account?
 
 > * [ ] An account owned by the cloud services team and dedicated to the
@@ -348,6 +352,8 @@ account as they relate to ec2.
 > * [ ] (For product accounts) Product owner - name and email, alias is best
 
 #### What are the required account contacts for?
+
+> * [ ] TBD, please determine
 
 ### Account conventions and services
 

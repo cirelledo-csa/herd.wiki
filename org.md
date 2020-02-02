@@ -7,11 +7,11 @@ and find the checked items that look like:
 
 and modify to one of the these:
 
-> * [x] let's do this
+ * [x] let's do this
 
-> * [x] let's do it better this way 
+ * [x] let's do it better this way 
 
-> * [x] ~~let's do this~~
+ * [x] Dumbest idea ever ~~let's do this~~
 
 # [**AWS Organizations Service**](https://aws.amazon.com/organizations/)
 
@@ -35,7 +35,7 @@ How we use the AWS Organizations service to manage our AWS multi-account strateg
 
 > * [ ] Yes! to save %11 on our bill!
 
-## Who owns our ECP Organization?
+## Who owns our EDP Organization?
 
 Money talks - whoever is paying the bill.
 
@@ -56,7 +56,7 @@ Core Services in support of Development and Product accounts:
 
 ### Will we run a secondary low cost "test" organization?
 
-TBD to test out organization features, scp, etc, in isolation from our primary EDP org. 
+> * [ ] to test out organization features, scp, etc, in isolation from our primary EDP org. 
 
 ### Will we use [**Organizational Units (OU)**](https://docs.aws.amazon.com/organizations/latest/userguide/orgs_getting-started_concepts.html)?
 
@@ -157,7 +157,7 @@ These are the services we should implement at the organization level
 > * [ ] Organization-wide view of our compliance status with [**AWS config Service**](https://docs.aws.amazon.com/organizations/latest/userguide/services-that-can-integrate-config.html)
 > * [ ] Enforce compliance regulations on all of our AWS accounts with [**AWS Control Tower Service**](https://github.com/ucopacme/herd/wiki/control-tower)
 > * [ ] Single sign-on services for all of our accounts and cloud applications with [**AWS SSO**](https://docs.aws.amazon.com/organizations/latest/userguide/services-that-can-integrate-peregrine.html)
-> * [ ] TBD Visibility and control of our virtual machine resources with [**AWS Systems Manager**](https://docs.aws.amazon.com/organizations/latest/userguide/services-that-can-integrate-systems-manager.html)
+> * [ ] Visibility and control of our virtual machine resources with [**AWS Systems Manager**](https://docs.aws.amazon.com/organizations/latest/userguide/services-that-can-integrate-systems-manager.html)
 > * [ ] Standardize tags across resources in your organization's accounts with [**Tag Policies**](https://docs.aws.amazon.com/organizations/latest/userguide/orgs_integrate_services-tag-policies.html)
-> * [ ] TBD Integrate AWS Directory Service with AWS Organizations for seamless directory sharing across multiple accounts and any VPC in a Region with [**AWS Directory Service**](https://docs.aws.amazon.com/organizations/latest/userguide/services-that-can-integrate-ads.html)
-> * [ ] TBD Centrally configure and manage AWS WAF rules across accounts in our organization with [**AWS Firewall Manager**](https://docs.aws.amazon.com/organizations/latest/userguide/services-that-can-integrate-fms.html)
+> * [ ] Integrate AWS Directory Service with AWS Organizations for seamless directory sharing across multiple accounts and any VPC in a Region with [**AWS Directory Service**](https://docs.aws.amazon.com/organizations/latest/userguide/services-that-can-integrate-ads.html)
+> * [ ] Centrally configure and manage AWS WAF rules across accounts in our organization with [**AWS Firewall Manager**](https://docs.aws.amazon.com/organizations/latest/userguide/services-that-can-integrate-fms.html)
