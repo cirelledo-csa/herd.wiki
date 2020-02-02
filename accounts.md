@@ -1,17 +1,17 @@
 This is currently a **DRAFT!**
 
-Our ask of the cloud committee members (ccm) is that you work together as a team to 
+Our ask of the cloud committee members (ccm) is that you work together as a team to
 validate and improve this document so that we can convert it from a draft to a
 proposal. First read this document start to finish for context. Then go back
 and find the checked items that look like:
 
-> * [ ] let's do this 
+> * [ ] let's do this
 
 and modify to one of the these:
 
  * [x] let's do this
 
- * [x] let's do it better this way 
+ * [x] let's do it better this way
 
  * [x] Dumbest idea ever ~~let's do this~~
 
@@ -44,8 +44,11 @@ sample response B:
 
 ccm team lead deliverables:
 
+> * [ ] check all the check boxes (with amended content as needed) to provide
+minimal viable account strategy proposal
+
 > * [ ] List ordered top 10 most valuable things to do in the near future to establish our AWS
-  account strategy. Explain their value. Think about opportunity cost, risk, etc. 
+  account strategy. Explain their value. Think about opportunity cost, risk, etc.
 
 > * [ ] valuable thing 1 to do
 
@@ -72,7 +75,7 @@ ccm team lead deliverables:
 Now that you've accepted your mission, here are some questions you should be
 asking as you crawl this document:
 
-*  Are the questions well defined? Improve them as needed. 
+*  Are the questions well defined? Improve them as needed.
 *  Are there any issues we've missed as it relates to AWS account strategy? Add
   them and suggest a good solution.
 *  Are the answers correct? Suggest improvements.
@@ -208,16 +211,10 @@ account.
 
 ## What is our multi-account strategy for core services?
 
-> * [ ] Core shared services accounts (owned by cloud services teams) will support
-product teams/groups and their products. These service based accounts will
-host Org (master), Logging, Network, Shared Services and Security, see below for
-details of what each core account type does.
-
-![picturethousandwords](images/accounts.png)
-
-### **Names are generic to protect the innocent!** 
-
-Don't get hung up on names, we can have a name convention key:value food fight offline
+> * [ ] Core shared services accounts will host core services (maintained by
+cloud services teams) that support product teams/groups and their
+products. The core services are Organization, Logging, Network, Shared Services
+and Security, see below for details of what each core product type does.
 
 ### Who is the cloud services team and what do they do?
 
@@ -227,11 +224,15 @@ Don't get hung up on names, we can have a name convention key:value food fight o
 
 > * [ ] [**these**](https://github.com/ucopacme/herd/wiki/org#what-services-does-the-cloud-services-team-provide-to-manage-our-edp-organization)
 
+### What does this even look like?!
+
+![picturethousandwords](images/accounts.png)
+
 ### What is a Log archive account?
 
 > * [ ] An account maintained by the cloud services team and dedicated to the
 aggregation of logs and meta data from every account in the org. It may be used
-as the data source to provide insight to security, operational or product teams. 
+as the data source to provide insight to security, operational or product teams.
 > * [ ] Cloud services team must provide visibility into logs. How? Dunno. We should test drive a service like [**splunk**]( https://www.splunk.com) or [**datadog**](https://www.datadoghq.com/)
 to gain operational and security insight.
 > * [ ] We should provide an easy audit feature using our stored archive logs
@@ -241,7 +242,7 @@ to gain operational and security insight.
 > * [ ] global audit trail [**organization cloudtrail**](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/creating-trail-organization.html)
 > * [ ] global configuration state [**config aggregator**](https://docs.aws.amazon.com/config/latest/developerguide/aggregate-data.html)
 
-TBD other logs from cloudwatch, app, s3, load balancer, waf, etc 
+TBD other logs from cloudwatch, app, s3, load balancer, waf, etc
 
 ### What is a Network Account?
 
@@ -293,7 +294,7 @@ support services for accounts in the Org
 > * [ ] manage and automate tasks on large numbers of resources at one time with [**resource groups**](https://docs.aws.amazon.com/ARG/latest/userguide/welcome.html)
 > * [ ] view and manage our quotas from a central location with [**service quotas**](https://docs.aws.amazon.com/servicequotas/latest/userguide/intro.html)
 > * [ ] manage catalogs of IT services approved for use on AWS with [**service catalog**](https://aws.amazon.com/servicecatalog/?aws-service-catalog.sort-by=item.additionalFields.createdDate&aws-service-catalog.sort-order=desc)
-> * [ ] share AWS resources with within our AWS Organization with [**resource access manager**](https://aws.amazon.com/ram/)
+> * [ ] share AWS resources within our AWS Organization with [**resource access manager**](https://aws.amazon.com/ram/)
 
 > * [ ] The cloud services team and CCOE will determine the optimal distribution
 of core services to provide value to products, product owners and product teams.
@@ -316,7 +317,7 @@ account as they relate to ec2.
 > * [ ] non development accounts are created as needed by the cloud services team in
 response to requests for services, eg deploy a test or production version of a
 product.
-> * [ ] New accounts shall be requested through this [**form**](https://ucop.service-now.com/nav_to.do?uri=%2Fcom.glideapp.servicecatalog_cat_item_view.do%3Fv%3D1%26sysparm_id%3D3c42453713a480503878dbf18144b072%26sysparm_link_parent%3D2ffeb239f0c67400dfe1ca4477ff8a68%26sysparm_catalog%3De0d08b13c3330100c8b837659bba8fb4%26sysparm_catalog_view%3Dcatalog_default). 
+> * [ ] New accounts shall be requested through this [**form**](https://ucop.service-now.com/nav_to.do?uri=%2Fcom.glideapp.servicecatalog_cat_item_view.do%3Fv%3D1%26sysparm_id%3D3c42453713a480503878dbf18144b072%26sysparm_link_parent%3D2ffeb239f0c67400dfe1ca4477ff8a68%26sysparm_catalog%3De0d08b13c3330100c8b837659bba8fb4%26sysparm_catalog_view%3Dcatalog_default).
 
   Requests for accounts must include
 
@@ -402,7 +403,7 @@ records for $accountname.$roothostedzone
   [**tagging strategy**](https://aws.amazon.com/answers/account-management/aws-tagging-strategies/)
   Consider the use of a namespace if you have a tag standard you want, eg
   mytags: so that you can isolate mytags from yourtags.
-  
+
   Minimum account level tagging requirement:
 
 >  * [ ] Team
@@ -460,8 +461,8 @@ should be a data driven decision instead of fud driven decision.
 ## Lessons Learned
 We have used AWS for 3 years as of 12/2019.
 
-### Production endpoints in Shared accounts are no good. 
-### Imposing our org chart on AWS services is no good. 
+### Production endpoints in Shared accounts are no good.
+### Imposing our org chart on AWS services is no good.
 ### We mostly run 3 tier products.
 ### It's easy to spend stupid money in AWS.
 ### It's effective but chaotic to grant product teams admin rights in "dev" accounts.
