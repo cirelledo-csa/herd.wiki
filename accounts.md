@@ -1,7 +1,7 @@
 This is currently a **DRAFT!**
 
 Our ask of the cloud committee members (ccm) is that you work together as a team to 
-validate and improve this document so that we can move it from draft to a
+validate and improve this document so that we can convert it from a draft to a
 proposal. First read this document start to finish for context. Then go back
 and find the checked items that look like:
 
@@ -15,9 +15,7 @@ and modify to one of the these:
 
  * [x] Dumbest idea ever ~~let's do this~~
 
-### Fictional sample ccm work:
-
-home work assignment:
+### Fictional sample ccm home work assignment:
 
 #### What is a Developer Sandbox Account?
 
@@ -152,7 +150,7 @@ TBD
 
 ## Who owns this document?
 
-Cloud Committe or CCOE
+Cloud Committee or CCOE
 
 ## Will our account strategy be consistent with [**Well architected framework**](https://github.com/ucopacme/herd/wiki/architecture)?
 
@@ -226,16 +224,23 @@ Don't get hung up on names, we can have a name convention key:value food fight o
 
 > * [ ] The product team that runs the core service accounts in our organization.
 
+### What services does the cloud services team maintain?
+
+> * [ ] These are the [**services**](https://github.com/ucopacme/herd/wiki/org#what-services-does-the-cloud-services-team-provide-to-manage-our-edp-organization)
+
 ### What is a Log archive account?
 
 > * [ ] An account owned by the cloud services team and dedicated to the
 aggregation of logs and meta data from every account in the org. It may be used
 as the data source to provide insight to security, operational or product teams. 
-> * [ ] global audit trail [**organization cloudtrail**](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/creating-trail-organization.html)
-> * [ ] global configuration state [**config aggregator**](https://docs.aws.amazon.com/config/latest/developerguide/aggregate-data.html)
-> * [ ] We must provide visibility into our logs. How? Dunno. We should test drive a service like [**splunk**]( https://www.splunk.com) or [**datadog**](https://www.datadoghq.com/)
+> * [ ] Cloud services team must provide visibility into logs. How? Dunno. We should test drive a service like [**splunk**]( https://www.splunk.com) or [**datadog**](https://www.datadoghq.com/)
 to gain operational and security insight.
 > * [ ] We should provide an easy audit feature using our stored archive logs
+
+### What services run in a Log archive account?
+
+> * [ ] global audit trail [**organization cloudtrail**](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/creating-trail-organization.html)
+> * [ ] global configuration state [**config aggregator**](https://docs.aws.amazon.com/config/latest/developerguide/aggregate-data.html)
 
 TBD other logs from cloudwatch, app, s3, load balancer, waf, etc 
 
@@ -244,6 +249,9 @@ TBD other logs from cloudwatch, app, s3, load balancer, waf, etc
 
 > * [ ] An account owned by the cloud services team and dedicated to network
 support services for accounts in the Org
+
+### What services run in a Network account?
+
 > * [ ] Connect Virtual Private Clouds (VPCs) and on-premises networks to a single [**transit gateway**](https://aws.amazon.com/transit-gateway/)
 > * [ ] Dedicated network connection from our data centers to AWS with [**direct connect**](https://aws.amazon.com/directconnect/)
 > * [ ] Configure and manage firewall rules across our accounts and applications with [**firewall manager**](https://aws.amazon.com/firewall-manager/)
@@ -253,6 +261,9 @@ support services for accounts in the Org
 
 > * [ ] An account owned by the cloud services team and dedicated to the
 >   control and governance of all accounts in the org.
+
+### What services run in Organization Master account?
+
 > * [ ] [**master payer**](https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/consolidated-billing.html)
 > * [ ] [**billing service**]()
 
@@ -260,6 +271,9 @@ support services for accounts in the Org
 
 > * [ ] An account owned by the cloud services team and dedicated to
 >   maintaining the security of all accounts in the org.
+
+### What services run in a Security account?
+
 > * [ ] Continuously monitor for malicious activity and unauthorized behavior to protect our AWS accounts and workloads with [**guard duty**](https://aws.amazon.com/guardduty/)
 > * [ ] Analyze, investigate, and quickly identify root causes of potential
   security issues or suspicious activities with [**detective**](https://aws.amazon.com/detective/)
@@ -270,15 +284,18 @@ support services for accounts in the Org
 
 > * [ ] An account owned by the cloud services team and dedicated to providing
 >   supporting services to other accounts in the org
+
+### What services run in a Shared Services account?
+
 > * [ ] securely control access to AWS resources with [**IAM**](https://docs.aws.amazon.com/IAM/latest/UserGuide/introduction.html)
-> * [ ] TBD [**AD**](https://docs.aws.amazon.com/directoryservice/latest/admin-guide/what_is.html#choosing_an_option)
-> * [ ] TBD  view and control virtual machines with [**Systems Manager**](https://docs.aws.amazon.com/systems-manager/latest/userguide/what-is-systems-manager.html)
-> * [ ] TBD centrally manage access to multiple AWS accounts and business applications and provide users with single sign-on access to all their assigned accounts and applications from one place with [**SSO**](https://aws.amazon.com/single-sign-on/)
-> * [ ] TBD maintain consistent tags with [**tag policies**](https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_tag-policies.html)
-> * [ ] TBD manage and automate tasks on large numbers of resources at one time with [**resource groups**](https://docs.aws.amazon.com/ARG/latest/userguide/welcome.html)
-> * [ ] TBD view and manage our quotas from a central location with [**service quotas**](https://docs.aws.amazon.com/servicequotas/latest/userguide/intro.html)
-> * [ ] TBD manage catalogs of IT services approved for use on AWS with [**service catalog**](https://aws.amazon.com/servicecatalog/?aws-service-catalog.sort-by=item.additionalFields.createdDate&aws-service-catalog.sort-order=desc)
-> * [ ] TBD share AWS resources with within our AWS Organization with [**resource access manager**](https://aws.amazon.com/ram/)
+> * [ ] [**AD**](https://docs.aws.amazon.com/directoryservice/latest/admin-guide/what_is.html#choosing_an_option)
+> * [ ] view and control virtual machines with [**Systems Manager**](https://docs.aws.amazon.com/systems-manager/latest/userguide/what-is-systems-manager.html)
+> * [ ] centrally manage access to multiple AWS accounts and business applications and provide users with single sign-on access to all their assigned accounts and applications from one place with [**SSO**](https://aws.amazon.com/single-sign-on/)
+> * [ ] maintain consistent tags with [**tag policies**](https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_tag-policies.html)
+> * [ ] manage and automate tasks on large numbers of resources at one time with [**resource groups**](https://docs.aws.amazon.com/ARG/latest/userguide/welcome.html)
+> * [ ] view and manage our quotas from a central location with [**service quotas**](https://docs.aws.amazon.com/servicequotas/latest/userguide/intro.html)
+> * [ ] manage catalogs of IT services approved for use on AWS with [**service catalog**](https://aws.amazon.com/servicecatalog/?aws-service-catalog.sort-by=item.additionalFields.createdDate&aws-service-catalog.sort-order=desc)
+> * [ ] share AWS resources with within our AWS Organization with [**resource access manager**](https://aws.amazon.com/ram/)
 
 > * [ ] The cloud services team and CCOE will determine the optimal distribution
 of core services to provide value to products, product owners and product teams.
@@ -297,6 +314,11 @@ account as they relate to ec2.
 
 ### How and when will we create accounts?
 
+
+> * [ ] product teams can request 1 development account with a name teamnameDev.
+> * [ ] non development accounts are created by the cloud services team in
+response to requests for services, eg deploy a test or production version of a
+product.
 > * [ ] New accounts shall be requested through this [**form**](https://ucop.service-now.com/nav_to.do?uri=%2Fcom.glideapp.servicecatalog_cat_item_view.do%3Fv%3D1%26sysparm_id%3D3c42453713a480503878dbf18144b072%26sysparm_link_parent%3D2ffeb239f0c67400dfe1ca4477ff8a68%26sysparm_catalog%3De0d08b13c3330100c8b837659bba8fb4%26sysparm_catalog_view%3Dcatalog_default). 
 
   Requests for accounts must include
@@ -308,7 +330,6 @@ account as they relate to ec2.
 > * [ ] Account contacts
 > * [ ] Team Name
 
-**NOTE:** It could be interesting to see what the ratio of product/total cost is.
 
   Requests for Development Team accounts must also include
 
@@ -319,7 +340,7 @@ account as they relate to ec2.
 > * [ ] Product Name
 > * [ ] Product Owner
 
-  Typical sequence of events that lead to account requests:
+  Typical types and sequence of events that lead to account requests:
 
 > * [ ] Product team needs an account for development work on their products
 > * [ ] Product team needs shared build/test services accounts to create
