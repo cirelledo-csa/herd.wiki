@@ -67,8 +67,7 @@ ccm team lead deliverables:
 
 > * [ ] valuable thing 10 to do
 
-> * [ ] Present your improved account strategy document with attribution (hint it's
-already in git) to the cloud strategy owners (SO).
+> * [ ] Present this improved account strategy document to the cloud strategy owners (SO).
 
 Now that you've accepted your mission, here are some questions you should be
 asking as you crawl this document:
