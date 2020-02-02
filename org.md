@@ -35,9 +35,9 @@ How we use the AWS Organizations service to manage our AWS multi-account strateg
 
 > * [ ] Yes! to save %11 on our bill!
 
-## What does the Cloud Services Team do?
+## Who manages our EDP Organization?
 
-> * [ ] Manage our EDP Organization
+> * [ ] The Cloud Services Team
 
 ## What services does the Cloud Services Team Provide to manage our EDP organization?
 
@@ -50,13 +50,13 @@ Core Services in support of Development and Product accounts:
 > * [ ] [**Security**](https://github.com/ucopacme/herd/wiki/accounts#security)
 > * [ ] [**Shared Services**](https://github.com/ucopacme/herd/wiki/accounts#shared-services)
 
-### Will we run a secondary low cost "test" organization?
+### Will we run a secondary low cost "test" organization to test out organization features, scp, etc, in isolation from our primary EDP org? 
 
-> * [ ] to test out organization features, scp, etc, in isolation from our primary EDP org. 
+> * [ ] TBD
 
-### Will we use [**Organizational Units (OU)**](https://docs.aws.amazon.com/organizations/latest/userguide/orgs_getting-started_concepts.html)?
+### Will we use [**Organizational Units (OU)**](https://docs.aws.amazon.com/organizations/latest/userguide/orgs_getting-started_concepts.html) to separate tiers of account ?
 
-Yes! to separate tiers of account.
+> * [ ] What say you?
 
 We probably want to differentiate and roll out changes according to a
 dev/test/prod paradigm
@@ -89,8 +89,8 @@ TL;DR accounts fit into three OUs:
 > * [ ] [**prod**] where product teams deploy their products
 
 
-See below for details of what each account does. As an example let's pretend we
-support two teams in our primary EDP org:
+See below for details of where different account types hang on our OU tree. As
+an example let's pretend we support two teams in our primary EDP org:
 
 * The most awesome development team who own products eeny and meeny.
 
@@ -115,7 +115,7 @@ These teams would each have 5 accounts supporting their teams and products.
 
 > * [ ] Product
 > * [ ] Core
-> * [ ] Build
+> * [ ] Build (or maybe in test?)
 
 **HINT:** think of test OU as dry run before promoting to Prod. Test accounts
 are preproduction environments that simulate production.

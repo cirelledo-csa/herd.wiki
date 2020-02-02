@@ -2,8 +2,9 @@ This is currently a **DRAFT!**
 
 Our ask of the cloud committee members (ccm) is that you work together as a team to
 validate and improve this document so that we can convert it from a draft to a
-proposal. First read this document start to finish for context. Then go back
-and find the checked items that look like:
+proposal for a minimally viable account standard. First read this document
+start to finish for context. Then go back and find the checked items that look
+like:
 
 > * [ ] let's do this
 
@@ -42,7 +43,7 @@ completion of project. Let's hibernate this idea and revisit in 2021.
   an **unlimited budget** and **infinite life span**. Just seeing if
   you're paying attention!
 
-ccm team lead deliverables:
+### ccm team lead deliverables:
 
 > * [ ] check all the check boxes (with amended content as needed) to provide
 minimal viable account strategy proposal
@@ -213,9 +214,9 @@ account.
 ## What is our multi-account strategy for core services?
 
 > * [ ] Core shared services accounts will host core services (maintained by
-cloud services teams) that support product teams/groups and their
-products. The core services are Organization, Logging, Network, Shared Services
-and Security, see below for details of what each core product type does.
+cloud services teams) that support product teams/groups and their products. The
+core services are Organization, Logging, Network, Shared Services and Security,
+see below for details of what each core service provides.
 
 ### Who is the cloud services team and what do they do?
 
@@ -282,8 +283,8 @@ support services for accounts in the Org
 
 ### What is a Shared Services Account?
 
-> * [ ] An account maintained by the cloud services team and dedicated to providing
->   supporting services to other accounts in the org
+> * [ ] An account maintained by the cloud services team and dedicated to
+providing supporting services for other accounts in the org.
 
 ### What services run in a Shared Services account?
 
@@ -318,7 +319,8 @@ account as they relate to ec2.
 > * [ ] non development accounts are created as needed by the cloud services team in
 response to requests for services, eg deploy a test or production version of a
 product.
-> * [ ] New accounts shall be requested through this [**form**](https://ucop.service-now.com/nav_to.do?uri=%2Fcom.glideapp.servicecatalog_cat_item_view.do%3Fv%3D1%26sysparm_id%3D3c42453713a480503878dbf18144b072%26sysparm_link_parent%3D2ffeb239f0c67400dfe1ca4477ff8a68%26sysparm_catalog%3De0d08b13c3330100c8b837659bba8fb4%26sysparm_catalog_view%3Dcatalog_default).
+> * [ ] New accounts shall be requested through this
+[**form**](https://ucop.service-now.com/nav_to.do?uri=%2Fcom.glideapp.servicecatalog_cat_item_view.do%3Fv%3D1%26sysparm_id%3D3c42453713a480503878dbf18144b072%26sysparm_link_parent%3D2ffeb239f0c67400dfe1ca4477ff8a68%26sysparm_catalog%3De0d08b13c3330100c8b837659bba8fb4%26sysparm_catalog_view%3Dcatalog_default).
 
   Requests for accounts must include
 
