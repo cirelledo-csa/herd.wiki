@@ -76,6 +76,7 @@ minimal viable account strategy proposal
 Now that you've accepted your mission, here are some questions you should be
 asking as you crawl this document:
 
+*  Broken English? Bad layout? Poor Flow? Please fix.
 *  Are the questions well defined? Talk to an SO and get clarity.
 *  Are there any issues we've missed as it relates to AWS account strategy?
    Talk to an SO and suggest additional question/answer to this doc.
