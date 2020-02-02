@@ -221,15 +221,15 @@ Don't get hung up on names, we can have a name convention key:value food fight o
 
 ### Who is the cloud services team and what do they do?
 
-> * [ ] The product team that runs the core service accounts in our organization.
+> * [ ] The product team that maintains the core services that support our organization.
 
-### What services does the cloud services team maintain?
+### What products and services does the cloud services team maintain?
 
-> * [ ] These are the [**services**](https://github.com/ucopacme/herd/wiki/org#what-services-does-the-cloud-services-team-provide-to-manage-our-edp-organization)
+> * [ ] [**these**](https://github.com/ucopacme/herd/wiki/org#what-services-does-the-cloud-services-team-provide-to-manage-our-edp-organization)
 
 ### What is a Log archive account?
 
-> * [ ] An account owned by the cloud services team and dedicated to the
+> * [ ] An account maintained by the cloud services team and dedicated to the
 aggregation of logs and meta data from every account in the org. It may be used
 as the data source to provide insight to security, operational or product teams. 
 > * [ ] Cloud services team must provide visibility into logs. How? Dunno. We should test drive a service like [**splunk**]( https://www.splunk.com) or [**datadog**](https://www.datadoghq.com/)
@@ -243,10 +243,9 @@ to gain operational and security insight.
 
 TBD other logs from cloudwatch, app, s3, load balancer, waf, etc 
 
-
 ### What is a Network Account?
 
-> * [ ] An account owned by the cloud services team and dedicated to network
+> * [ ] An account maintained by the cloud services team and dedicated to network
 support services for accounts in the Org
 
 ### What services run in a Network account?
@@ -258,7 +257,7 @@ support services for accounts in the Org
 
 ### What is an Organization Master Account?
 
-> * [ ] An account owned by the cloud services team and dedicated to the
+> * [ ] An account maintained by the cloud services team and dedicated to the
 >   control and governance of all accounts in the org.
 
 ### What services run in Organization Master account?
@@ -268,10 +267,10 @@ support services for accounts in the Org
 
 ### What is a Security Account?
 
-> * [ ] An account owned by the cloud services team and dedicated to
->   maintaining the security of all accounts in the org.
+> * [ ] An account maintained by the cloud services team and dedicated to
+>    the security of all accounts in the org.
 
-### What services run in a Security account?
+### What are the Security services?
 
 > * [ ] Continuously monitor for malicious activity and unauthorized behavior to protect our AWS accounts and workloads with [**guard duty**](https://aws.amazon.com/guardduty/)
 > * [ ] Analyze, investigate, and quickly identify root causes of potential
@@ -281,7 +280,7 @@ support services for accounts in the Org
 
 ### What is a Shared Services Account?
 
-> * [ ] An account owned by the cloud services team and dedicated to providing
+> * [ ] An account maintained by the cloud services team and dedicated to providing
 >   supporting services to other accounts in the org
 
 ### What services run in a Shared Services account?
@@ -313,9 +312,8 @@ account as they relate to ec2.
 
 ### How and when will we create accounts?
 
-
 > * [ ] product teams can request 1 development account with a name teamnameDev.
-> * [ ] non development accounts are created by the cloud services team in
+> * [ ] non development accounts are created as needed by the cloud services team in
 response to requests for services, eg deploy a test or production version of a
 product.
 > * [ ] New accounts shall be requested through this [**form**](https://ucop.service-now.com/nav_to.do?uri=%2Fcom.glideapp.servicecatalog_cat_item_view.do%3Fv%3D1%26sysparm_id%3D3c42453713a480503878dbf18144b072%26sysparm_link_parent%3D2ffeb239f0c67400dfe1ca4477ff8a68%26sysparm_catalog%3De0d08b13c3330100c8b837659bba8fb4%26sysparm_catalog_view%3Dcatalog_default). 
@@ -381,8 +379,8 @@ Accounts come with certain default configurations
 
 #### Certificates
 
-> * [ ] [ACM](https://aws.amazon.com/certificate-manager/) should be used to create
- certificates for use with AWS infrastructure (eg load balancers)
+> * [ ] [ACM](https://aws.amazon.com/certificate-manager/) should be used as
+needed to create certificates for use with AWS infrastructure (eg load balancers)
 
 #### Wild Card Certificates
 
@@ -414,12 +412,13 @@ records for $accountname.$roothostedzone
 
 ####  Billing
 
+> * [ ] Cost containment is a shared responsibility and therefore everyone's concern.
 > * [ ] Look at the [**Billing**](https://console.aws.amazon.com/billing/home?#/)
-and think about how to reduce cost. create a billing alert that notifies
-account product owners when they're likely to overspend. Tags should be in
-place to evaluate cost per product, team, env, etc.  Set a budget and know
-what you're spending!  Cost containment is a shared responsibility and
-therefore everyone's concern.
+and think about how to reduce cost.
+> * [ ] Create a billing alert that notifies
+account product owners when they're likely to overspend.
+> * [ ] Tags should be in place to evaluate cost per product, team, env, etc.
+> * [ ] Set a budget and know what you're spending!
 
 #### CloudTrail
 
@@ -428,18 +427,20 @@ therefore everyone's concern.
 
 #### Security
 
+> * [ ] Security is a shared responsibility and therefore everyone's concern.
+Account tenants should consult these services and see what they have to say about the accounts you use.
 > * [ ] [**Security Hub**](https://aws.amazon.com/security-hub/) in a core security account.
 > * [ ] [**Guard Duty**](https://docs.aws.amazon.com/guardduty/latest/ug/what-is-guardduty.html) in a core security account.
 > * [ ] [**Detective (preview)**](https://docs.aws.amazon.com/detective/latest/adminguide/what-is-detective.html) in a core security account.
 
-Consult these services and see what they have to say about your accounts.
-> * [ ] Security is a shared responsibility and therefore everyone's concern.
 
 #### Trusted Advisor
 
-  Consult [**Trusted Advisor**](https://console.aws.amazon.com/trustedadvisor/home?#/dashboard).
+> * [ ]   Consult [**Trusted Advisor**](https://console.aws.amazon.com/trustedadvisor/home?#/dashboard).
   This is where you can see service limits. Ops should have a global view of
   service limits and capacity. Devs should know their service limits.
+> * [ ]  Trusted Advisor does more at higher support levels. What is the value
+>   of trusted advisor at higher support levels?
 
 #### How do we control service level limits
 
@@ -466,6 +467,8 @@ We have used AWS for 3 years as of 12/2019.
 ### It's effective but chaotic to grant product teams admin rights in "dev" accounts.
 ### Products built with pure AWS services are awesome.
 ### Unmanaged and ungoverned AWS resources are technical debt.
-### Governance, automation and reusable architecture are critical to our ability to scale.
-### IAM is a pain
-### AWS is complicated
+### Naming an account "Prod" or "SuperSecure" does not make it so.
+### We need a purpose and plan to use AWS.
+### Governance, automation and reusable architecture are critical to our ability to scale and achieve our goals.
+### IAM is a pain.
+### AWS is complicated.
