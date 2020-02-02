@@ -56,6 +56,10 @@ Another variation is this [**enterprise cicd**](https://aws-quickstart.s3.amazon
 > * [ ] Do we really need dev accounts? Can teams BYO/DIY dev?
 > * [ ] A team usually starts with a dev account and adds build/test/$product as needed.
 
+### Who manages a Dev account?
+
+> * [ ] Joint effort between Cloud services and product team.
+
 ### What services run in a Dev account?
 
 > * [ ] Whatever is needed for Product teams to develop their Products.
@@ -72,6 +76,10 @@ to pre-production and production environments. Services that could run in build 
 > * [ ] Do we really need build per team? Can we have single build account shared by all teams and products?
 > * [ ] Do we really need build? Can we use something else to deploy product endpoints?
 
+### Who manages a Build account?
+
+> * [ ] Cloud services
+
 ### How do we determine the services required to build a Product?
 
 > * [ ] Cloud services and product team work together to determine spec
@@ -82,6 +90,8 @@ to pre-production and production environments. Services that could run in build 
 > * [ ] [**codebuild**](https://docs.aws.amazon.com/codebuild/latest/userguide/welcome.html)
 > * [ ] [**elastic container registry (ecr)**](https://aws.amazon.com/ecr/)
 > * [ ] [**cloudwatch logging**](https://www.amazonaws.cn/en/cloudwatch/)
+> * [ ] other services as required for product building in coordination with
+>   cloud services and product teams.
 
 ### What is a Test account?
 
@@ -91,6 +101,10 @@ to pre-production and production environments. Services that could run in build 
   pre-production resources in test.
 > * [ ] Do we really need test per product team? Can we have a shared test for all teams and and products ?
 > * [ ] Do we really need test? Can we use dev to run non prod?
+
+### Who manages a Test account?
+
+> * [ ] Cloud services
 
 ### What services run in a Test account?
 
@@ -108,6 +122,10 @@ to pre-production and production environments. Services that could run in build 
   Product accounts.
 > * [ ] Who creates cross account roles and how?
 > * [ ] Do we really need product accounts? Can we run all products in a shared account?
+
+### Who manages a Product account?
+
+> * [ ] Cloud services
 
 ### What services run in a Product account?
 

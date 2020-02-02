@@ -78,7 +78,7 @@ asking as you crawl this document:
 
 *  Are the questions well defined? Talk to an SO and get clarity.
 *  Are there any issues we've missed as it relates to AWS account strategy?
-   Talk to an SO and and suggest additional question/answer to this doc.
+   Talk to an SO and suggest additional question/answer to this doc.
 *  Are the answers correct? Talk to an SO and suggest improvements.
 
 General insecurities:
