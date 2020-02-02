@@ -226,7 +226,7 @@ see below for details of what each core service provides.
 
 > * [ ] [**these**](https://github.com/ucopacme/herd/wiki/org#what-services-does-the-cloud-services-team-provide-to-manage-our-edp-organization)
 
-### What does this even look like?!
+### What do our core services look like?
 
 ![picturethousandwords](images/accounts.png)
 
