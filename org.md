@@ -35,10 +35,6 @@ How we use the AWS Organizations service to manage our AWS multi-account strateg
 
 > * [ ] Yes! to save %11 on our bill!
 
-## Who owns our EDP Organization?
-
-Money talks - whoever is paying the bill.
-
 ## What does the Cloud Services Team do?
 
 > * [ ] Manage our EDP Organization
