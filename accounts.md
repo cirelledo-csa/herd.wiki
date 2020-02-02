@@ -23,7 +23,9 @@ and modify to one of the these:
 >   budget and 3 month life span. Account will be automatically terminated when
 >   budget or life span is exceeded.
 
-sample response A:
+Here are two possible made up ccm responses:
+
+A:
 
 #### What is a Developer Sandbox Account?
 
@@ -34,7 +36,7 @@ sample response A:
 on short lived project, make a developer sandbox in the test org and discard at
 completion of project. Let's hibernate this idea and revisit in 2021.
 
-sample response B:
+B:
 
 #### What is a Developer Sandbox Account?
 
