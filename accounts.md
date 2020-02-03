@@ -1,27 +1,12 @@
-Our ask of the cloud committee members is that you work together as a team to 
-validate this document so that we can move it from draft to a
-proposal. First read this document start to finish for context. Then go back
-and find the checked items that look like:
-
-> * [ ] let's do this 
-
-and modify to one of the these:
-
- * [x] let's do this
-
- * [x] let's do it better this way 
-
- * [x] Dumbest idea ever ~~let's do this~~
-
 # Amazon Web Services Accounts
 
 ## Why do we use AWS Accounts?
 
-> * [ ] to deliver secure, cost effective, efficient, useful products
+* to deliver secure, cost effective, efficient, useful products
 
 ## How do we use AWS Accounts to deliver secure, cost effective, efficient, useful products?
 
-> * [ ] We will use a devsecops shared responsibility model
+* We will use a devsecops shared responsibility model
 
 ## What is a product?
 
@@ -34,15 +19,15 @@ owner.
 
 ## How do we secure our AWS accounts?
 
-> * [ ] We've got a plan for that [**here**](https://ucop.app.box.com/file/607526126938)
+* We've got a plan for that [**here**](https://ucop.app.box.com/file/607526126938)
 
 ## How do we control cost in our  AWS accounts?  
 
-> * [ ] We've got a plan for that [**here**](https://ucop.box.com/s/khb8enm4m3rl17pe6st81j4ha3nbaolb)
+* We've got a plan for that [**here**](https://ucop.box.com/s/khb8enm4m3rl17pe6st81j4ha3nbaolb)
 
 ## How do we decide who does what and in which account?
 
-> * [ ] Well architected products require a move away from manual operation to
+* Well architected products require a move away from manual operation to
 automation which will require a change in the way we operate. This is the
 [**way**](https://github.com/ucopacme/herd/wiki/production)
 
@@ -59,7 +44,7 @@ TBD
 
 ## How will this document be enforced?
 
-> * [ ] With no sense of humor using something like [**this**](https://github.com/ucopacme/herd/wiki/control-tower)
+* With no sense of humor using something like [**this**](https://github.com/ucopacme/herd/wiki/control-tower)
 
 ## How will this document be managed?
 
@@ -83,20 +68,20 @@ Yes
 
 ## What is the exception process?
 
-> * [ ] [**This. Good Luck!**](https://sp.ucop.edu/sites/its/apptech/enterprisearchitecture/Exception/Wiki%20Pages/Home.aspx)
+* [**This. Good Luck!**](https://sp.ucop.edu/sites/its/apptech/enterprisearchitecture/Exception/Wiki%20Pages/Home.aspx)
 
 ## Why do we need an account strategy document?
 
-> * [ ] To create ordered, reusable, governed, secure, cost effective and efficient
+* To create ordered, reusable, governed, secure, cost effective and efficient
 deployment of resources that create useful products. The alternative leads to poor hygiene.
 
 ## Will we use a single [**AWS Account**](https://aws.amazon.com/account/)?
 
-> * [ ] Surely you must be joking.
+* No
 
 ## Will we use a multi-account strategy?
 
-> * [ ] Yes!
+* Yes
 
 ## Why use a multi-account strategy?
 
@@ -113,16 +98,16 @@ deployment of resources that create useful products. The alternative leads to po
 
 Three types of accounts will be used to support product teams:
 
-> * [ ]  [**dev**](https://github.com/ucopacme/herd/wiki/production#what-is-a-dev-account) aka sandbox, poc
-> * [ ]  [**build**](https://github.com/ucopacme/herd/wiki/production#what-is-a-build-account) aka team shared
+*  [**dev**](https://github.com/ucopacme/herd/wiki/production#what-is-a-dev-account) aka sandbox, poc
+*  [**build**](https://github.com/ucopacme/herd/wiki/production#what-is-a-build-account) aka team shared
   services, product deployment
-> * [ ]  [**test**](https://github.com/ucopacme/herd/wiki/production#what-is-a-test-account)  aka pre-prod, qa, uat, staging
+*  [**test**](https://github.com/ucopacme/herd/wiki/production#what-is-a-test-account)  aka pre-prod, qa, uat, staging
 
 ## What is our multi-account strategy for hosting products in AWS?
 
-> * [ ] Each product has a dedicated [**product**](https://github.com/ucopacme/herd/wiki/production#what-is-a-product-account) (aka prod, production) account
-> * [ ] A product can only run in a dedicated product account
-> * [ ] There can be flexibility in where product teams run their pre-production
+* Each product has a dedicated [**product**](https://github.com/ucopacme/herd/wiki/production#what-is-a-product-account) (aka prod, production) account
+* A product can only run in a dedicated product account
+* There can be flexibility in where product teams run their pre-production
 endpoints, eg one team might want to deploy UAT/QA/STAGE versions of a
 product in a product account to most closely simulate "production", others
 might prefer to run these psuedo production versions in their dev or test
@@ -130,19 +115,19 @@ account.
 
 ## What is our multi-account strategy for core services?
 
-> * [ ] Core shared services accounts will host core services (maintained by
+* Core shared services accounts will host core services (maintained by
 cloud services teams) that support product teams/groups and their products. The
 core services are Organization, Logging, Network, Shared Services and Security,
 see below for details of what each core service provides.
 
 ### Who are the cloud services teams and what do they do?
 
-> * [ ] The product teams that maintain the core services that support our organization.
-> * [ ] Be nice to them, they can save your bacon.
+* The product teams that maintain the core services that support our organization.
+* Be nice to them, they can save your bacon.
 
 ### What products and services does the cloud services team maintain?
 
-> * [ ] [**these**](https://github.com/ucopacme/herd/wiki/org#what-services-does-the-cloud-services-team-provide-to-manage-our-edp-organization)
+* [**these**](https://github.com/ucopacme/herd/wiki/org#what-services-does-the-cloud-services-team-provide-to-manage-our-edp-organization)
 
 ### What do our core services look like?
 
@@ -150,73 +135,70 @@ see below for details of what each core service provides.
 
 ### What is a Log archive account?
 
-> * [ ] An account maintained by the cloud services team and dedicated to the
+* An account maintained by the cloud services team and dedicated to the
 aggregation of logs and meta data from every account in the org. It may be used
 as the data source to provide insight to security, operational or product teams.
-> * [ ] Cloud services team must provide visibility into logs. How? Dunno. We should test drive a service like [**splunk**]( https://www.splunk.com) or [**datadog**](https://www.datadoghq.com/)
-to gain operational and security insight.
-> * [ ] We should provide an easy audit feature using our stored archive logs
 
 ### What services run in a Log archive account?
 
-> * [ ] global audit trail [**organization cloudtrail**](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/creating-trail-organization.html)
-> * [ ] global configuration state [**config aggregator**](https://docs.aws.amazon.com/config/latest/developerguide/aggregate-data.html)
+* global audit trail [**organization cloudtrail**](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/creating-trail-organization.html)
+* global configuration state [**config aggregator**](https://docs.aws.amazon.com/config/latest/developerguide/aggregate-data.html)
 
 TBD other logs from cloudwatch, app, s3, load balancer, waf, etc
 
 ### What is a Network Account?
 
-> * [ ] An account maintained by the cloud services team and dedicated to network
+* An account maintained by the cloud services team and dedicated to network
 support services for accounts in the Org
 
 ### What services run in a Network account?
 
-> * [ ] Connect Virtual Private Clouds (VPCs) and on-premises networks to a single [**transit gateway**](https://aws.amazon.com/transit-gateway/)
-> * [ ] Dedicated network connection from our data centers to AWS with [**direct connect**](https://aws.amazon.com/directconnect/)
-> * [ ] Configure and manage firewall rules across our accounts and applications with [**firewall manager**](https://aws.amazon.com/firewall-manager/)
-> * [ ] Central delegated route 53 root level [**hosted zones**](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/hosted-zones-working-with.html)
+* Connect Virtual Private Clouds (VPCs) and on-premises networks to a single [**transit gateway**](https://aws.amazon.com/transit-gateway/)
+* Dedicated network connection from our data centers to AWS with [**direct connect**](https://aws.amazon.com/directconnect/)
+* Configure and manage firewall rules across our accounts and applications with [**firewall manager**](https://aws.amazon.com/firewall-manager/)
+* Central delegated route 53 root level [**hosted zones**](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/hosted-zones-working-with.html)
 
 ### What is an Organization Master Account?
 
-> * [ ] An account maintained by the cloud services team and dedicated to the
->   control and governance of all accounts in the org.
+* An account maintained by the cloud services team and dedicated to the control
+and governance of all accounts in the org.
 
 ### What services run in Organization Master account?
 
-> * [ ] [**master payer**](https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/consolidated-billing.html)
-> * [ ] [**billing service**]()
+* [**master payer**](https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/consolidated-billing.html)
+* [**billing service**]()
 
 ### What is a Security Account?
 
-> * [ ] An account maintained by the cloud services team and dedicated to
->    the security of all accounts in the org.
+* An account maintained by the cloud services team and dedicated to the
+security of all accounts in the org.
 
 ### What are the Security services?
 
-> * [ ] Continuously monitor for malicious activity and unauthorized behavior to protect our AWS accounts and workloads with [**guard duty**](https://aws.amazon.com/guardduty/)
-> * [ ] Analyze, investigate, and quickly identify root causes of potential
-  security issues or suspicious activities with [**detective**](https://aws.amazon.com/detective/)
-> * [ ] TBD machine learning to automatically discover, classify, and protect sensitive data in AWS [**macie**](https://aws.amazon.com/macie/)
-> * [ ] Comprehensive view of our security state in AWS with [**security hub aggregation**](https://docs.aws.amazon.com/securityhub/latest/userguide/what-is-securityhub.html)
+* Continuously monitor for malicious activity and unauthorized behavior to protect our AWS accounts and workloads with [**guard duty**](https://aws.amazon.com/guardduty/)
+* Analyze, investigate, and quickly identify root causes of potential
+ security issues or suspicious activities with [**detective**](https://aws.amazon.com/detective/)
+* TBD machine learning to automatically discover, classify, and protect sensitive data in AWS [**macie**](https://aws.amazon.com/macie/)
+* Comprehensive view of our security state in AWS with [**security hub aggregation**](https://docs.aws.amazon.com/securityhub/latest/userguide/what-is-securityhub.html)
 
 ### What is a Shared Services Account?
 
-> * [ ] An account maintained by the cloud services team and dedicated to
+* An account maintained by the cloud services team and dedicated to
 providing supporting services for other accounts in the org.
 
 ### What services run in a Shared Services account?
 
-> * [ ] securely control access to AWS resources with [**IAM**](https://docs.aws.amazon.com/IAM/latest/UserGuide/introduction.html)
-> * [ ] [**AD**](https://docs.aws.amazon.com/directoryservice/latest/admin-guide/what_is.html#choosing_an_option)
-> * [ ] view and control virtual machines with [**Systems Manager**](https://docs.aws.amazon.com/systems-manager/latest/userguide/what-is-systems-manager.html)
-> * [ ] centrally manage access to multiple AWS accounts and business applications and provide users with single sign-on access to all their assigned accounts and applications from one place with [**SSO**](https://aws.amazon.com/single-sign-on/)
-> * [ ] maintain consistent tags with [**tag policies**](https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_tag-policies.html)
-> * [ ] manage and automate tasks on large numbers of resources at one time with [**resource groups**](https://docs.aws.amazon.com/ARG/latest/userguide/welcome.html)
-> * [ ] view and manage our quotas from a central location with [**service quotas**](https://docs.aws.amazon.com/servicequotas/latest/userguide/intro.html)
-> * [ ] manage catalogs of IT services approved for use on AWS with [**service catalog**](https://aws.amazon.com/servicecatalog/?aws-service-catalog.sort-by=item.additionalFields.createdDate&aws-service-catalog.sort-order=desc)
-> * [ ] share AWS resources within our AWS Organization with [**resource access manager**](https://aws.amazon.com/ram/)
+* securely control access to AWS resources with [**IAM**](https://docs.aws.amazon.com/IAM/latest/UserGuide/introduction.html)
+* [**AD**](https://docs.aws.amazon.com/directoryservice/latest/admin-guide/what_is.html#choosing_an_option)
+* view and control virtual machines with [**Systems Manager**](https://docs.aws.amazon.com/systems-manager/latest/userguide/what-is-systems-manager.html)
+* centrally manage access to multiple AWS accounts and business applications and provide users with single sign-on access to all their assigned accounts and applications from one place with [**SSO**](https://aws.amazon.com/single-sign-on/)
+* maintain consistent tags with [**tag policies**](https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_tag-policies.html)
+* manage and automate tasks on large numbers of resources at one time with [**resource groups**](https://docs.aws.amazon.com/ARG/latest/userguide/welcome.html)
+* view and manage our quotas from a central location with [**service quotas**](https://docs.aws.amazon.com/servicequotas/latest/userguide/intro.html)
+* manage catalogs of IT services approved for use on AWS with [**service catalog**](https://aws.amazon.com/servicecatalog/?aws-service-catalog.sort-by=item.additionalFields.createdDate&aws-service-catalog.sort-order=desc)
+* share AWS resources within our AWS Organization with [**resource access manager**](https://aws.amazon.com/ram/)
 
-> * [ ] The cloud services team and CCOE will determine the optimal distribution
+* The cloud services team and CCOE will determine the optimal distribution
 of core services to provide value to products, product owners and product teams.
 **NOTE the distribution and allocation of core services could be split into
 more refined accounts, eg maybe IAM/SSO/AD are grouped in one account dedicated
@@ -225,46 +207,39 @@ account as they relate to ec2.
 
 ## Will we use AWS Organizations Service to manage our multi-account strategy?
 
-> * [ ] Yes! We have a plan for that [**here**](https://github.com/ucopacme/herd/wiki/org)
+* Yes. We have a plan for that [**here**](https://github.com/ucopacme/herd/wiki/org)
 
 ### How will we manage IAM in our AWS accounts?
 
-> * [ ] We've got a plan for that [**here**](https://ucop.app.box.com/file/607517971015)
+* We've got a plan for that [**here**](https://ucop.app.box.com/file/607517971015)
 
 ### How and when will we create accounts?
 
-> * [ ] product teams can request 1 development account with a name teamnameDev.
-> * [ ] non development accounts are created as needed by the cloud services team in
+* product teams can request 1 development account with a name teamnameDev.
+* non development accounts are created as needed by the cloud services team in
 response to requests for services, eg deploy a test or production version of a
 product.
-> * [ ] New accounts shall be requested through this
+* New accounts shall be requested through this
 [**form**](https://ucop.service-now.com/nav_to.do?uri=%2Fcom.glideapp.servicecatalog_cat_item_view.do%3Fv%3D1%26sysparm_id%3D3c42453713a480503878dbf18144b072%26sysparm_link_parent%3D2ffeb239f0c67400dfe1ca4477ff8a68%26sysparm_catalog%3De0d08b13c3330100c8b837659bba8fb4%26sysparm_catalog_view%3Dcatalog_default).
 
   Requests for accounts must include
 
-> * [ ] Billing limit exception (defaults:  dev $150/month, build $100/month, test
+* Billing limit exception (defaults:  dev $150/month, build $100/month, test
     $150/month, product $1000/month but less is better!)
-> * [ ] Support level exception (defaults:  dev $100/month biz level, build none, test none,
+* Support level exception (defaults:  dev $100/month biz level, build none, test none,
     product none
-> * [ ] Account contacts
-> * [ ] Team Name
+* Account contacts
+* Team Name
 
 
   Requests for Development Team accounts must also include
 
-> * [ ] Environment (dev/build/test) as needed
+* Environment (dev/build/test) as needed
 
   Requests for product accounts must also include
 
-> * [ ] Product Name
-> * [ ] Product Owner
-
-  Typical types and sequence of events that lead to account requests:
-
-> * [ ] Product team needs an account for development work on their products
-> * [ ] Product team needs shared build/test services accounts to create
-    pre-production versions of their products
-> * [ ] Product team needs an account to host a product
+* Product Name
+* Product Owner
 
 #### How will we name account aliases?
 
@@ -284,16 +259,16 @@ product.
 
 #### What are the required account contacts?
 
-> * [ ] Root owner - name and email, alias is best
-> * [ ] Billing- name and email, alias is best
-> * [ ] Operations - name and email, alias is best
-> * [ ] Security - name and email, alias is best
-> * [ ] Team owner - name and email, alias is best
-> * [ ] (For product accounts) Product owner - name and email, alias is best
+* Root owner - name and email, alias is best
+* Billing- name and email, alias is best
+* Operations - name and email, alias is best
+* Security - name and email, alias is best
+* Team owner - name and email, alias is best
+* (For product accounts) Product owner - name and email, alias is best
 
 #### What are the required account contacts for?
 
-> * [ ] TBD, please determine
+* TBD, please determine
 
 ### Account conventions and services
 
@@ -301,21 +276,21 @@ Accounts come with certain default configurations
 
 #### Certificates
 
-> * [ ] [ACM](https://aws.amazon.com/certificate-manager/) should be used as
+* [ACM](https://aws.amazon.com/certificate-manager/) should be used as
 needed to create certificates for use with AWS infrastructure (eg load balancers)
 
 #### Wild Card Certificates
 
-> * [ ] wild card ACM certificates for anything.$accountname.$roothostedzone are for
+* wild card ACM certificates for anything.$accountname.$roothostedzone are for
 convenience to allow product teams to create non production endpoints without having
 to allocate certificates for each application environment prior to production. Product certs
 must have a valid cert for $product.fqdn
 
 #### DNS
 
-> * [ ] The cloud services team manages root level hosted zones in a central AWS network account.
-> * [ ] The cloud services team will allocate delegated hosted zones of the form $accountname.$roothostedzone.
-> * [ ] The central hosted zone is responsible for managing the propagation of NS
+* The cloud services team manages root level hosted zones in a central AWS network account.
+* The cloud services team will allocate delegated hosted zones of the form $accountname.$roothostedzone.
+* The central hosted zone is responsible for managing the propagation of NS
 records for $accountname.$roothostedzone
 
 #### Tags
@@ -327,42 +302,42 @@ records for $accountname.$roothostedzone
 
   Minimum account level tagging requirement:
 
->  * [ ] Team
+  * Team
 
  **WARNING: team ownership of accounts is mandatory and non negotiable, we do not support orphaned
   accounts with no team ownership**
 
 ####  Billing
 
-> * [ ] Cost containment is a shared responsibility and therefore everyone's concern.
-> * [ ] Look at the [**Billing**](https://console.aws.amazon.com/billing/home?#/)
+* Cost containment is a shared responsibility and therefore everyone's concern.
+* Look at the [**Billing**](https://console.aws.amazon.com/billing/home?#/)
 and think about how to reduce cost.
-> * [ ] Create a billing alert that notifies
+* Create a billing alert that notifies
 account product owners when they're likely to overspend.
-> * [ ] Tags should be in place to evaluate cost per product, team, env, etc.
-> * [ ] Set a budget and know what you're spending!
+* Tags should be in place to evaluate cost per product, team, env, etc.
+* Set a budget and know what you're spending!
 
 #### CloudTrail
 
-> * [ ] [**Cloudtrail**](https://aws.amazon.com/cloudtrail/) must be enabled in all regions and shipped with checksums to a
+* [**Cloudtrail**](https://aws.amazon.com/cloudtrail/) must be enabled in all regions and shipped with checksums to a
  central S3 audit bucket.
 
 #### Security
 
-> * [ ] Security is a shared responsibility and therefore everyone's concern.
+* Security is a shared responsibility and therefore everyone's concern.
 Account tenants should consult these services and see what they have to say about the accounts you use.
-> * [ ] [**Security Hub**](https://aws.amazon.com/security-hub/) in a core security account.
-> * [ ] [**Guard Duty**](https://docs.aws.amazon.com/guardduty/latest/ug/what-is-guardduty.html) in a core security account.
-> * [ ] [**Detective (preview)**](https://docs.aws.amazon.com/detective/latest/adminguide/what-is-detective.html) in a core security account.
+* [**Security Hub**](https://aws.amazon.com/security-hub/) in a core security account.
+* [**Guard Duty**](https://docs.aws.amazon.com/guardduty/latest/ug/what-is-guardduty.html) in a core security account.
+* [**Detective (preview)**](https://docs.aws.amazon.com/detective/latest/adminguide/what-is-detective.html) in a core security account.
 
 
 #### Trusted Advisor
 
-> * [ ]   Consult [**Trusted Advisor**](https://console.aws.amazon.com/trustedadvisor/home?#/dashboard).
+*   Consult [**Trusted Advisor**](https://console.aws.amazon.com/trustedadvisor/home?#/dashboard).
   This is where you can see service limits. Ops should have a global view of
   service limits and capacity. Devs should know their service limits.
-> * [ ]  Trusted Advisor does more at higher support levels. What is the value
->   of trusted advisor at higher support levels?
+*  Trusted Advisor does more at higher support levels. What is the value of
+trusted advisor at higher support levels?
 
 #### How do we control service level limits
 
