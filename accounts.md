@@ -1,101 +1,17 @@
-This is currently a **DRAFT!**
+Our ask of the cloud committee members is that you work together as a team to 
+validate this document so that we can move it from draft to a
+proposal. First read this document start to finish for context. Then go back
+and find the checked items that look like:
 
-Our ask of the cloud committee members (ccm) is that you work together as a team to
-validate and improve this document so that we can convert it from a draft to a
-proposal for a minimally viable account standard. First read this document
-start to finish for context. Then go back and find the checked items that look
-like:
+> * [ ] let's do this 
 
-> * [ ] let's do this
-
-and resolve the open checkbox to something like one of the these:
+and modify to one of the these:
 
  * [x] let's do this
 
- * [x] let's do it better this way
+ * [x] let's do it better this way 
 
  * [x] Dumbest idea ever ~~let's do this~~
-
-### Fictional sample ccm home work assignment:
-
-#### What is a Developer Sandbox Account?
-
-> * [ ] An account dedicated to a single human granted admin with a default $200
->   budget and 3 month life span. Account will be automatically terminated when
->   budget or life span is exceeded.
-
-Here are two possible made up ccm responses:
-
-
-#### A: What is a Developer Sandbox Account?
-
- * [x] **Not doing this!** ~~An account dedicated to a single human granted admin with a default $200
-   budget and 3 month life span. Account will be automatically terminated when
-   budget or life span is exceeded.~~
- * **NOTE:** Maybe not initially but could be useful. EG work with a contractor
-on short lived project, make a developer sandbox in the test org and discard at
-completion of project. Let's hibernate this idea and revisit in 2021.
-
-
-#### B: What is a Developer Sandbox Account?
-
- * [x] Awesome idea! An account dedicated to a single human granted admin with
-  an **unlimited budget** and **infinite life span**. Just seeing if
-  you're paying attention!
-
-### ccm team lead deliverables:
-
-> * [ ] check all the check boxes (with amended content as needed) to provide
-minimal viable account strategy proposal
-
-> * [ ] List ordered top 10 most valuable things to do in the near future to establish our AWS
-  account strategy. Explain their value. Think about opportunity cost, risk, etc.
-
-> * [ ] valuable thing 1 to do
-
-> * [ ] valuable thing 2 to do
-
-> * [ ] valuable thing 3 to do
-
-> * [ ] valuable thing 4 to do
-
-> * [ ] valuable thing 5 to do
-
-> * [ ] valuable thing 6 to do
-
-> * [ ] valuable thing 7 to do
-
-> * [ ] valuable thing 8 to do
-
-> * [ ] valuable thing 9 to do
-
-> * [ ] valuable thing 10 to do
-
-> * [ ] Present this improved account strategy document to the cloud strategy owners (SO).
-
-Now that you've accepted your mission, here are some questions you should be
-asking as you crawl this document:
-
-*  Broken English? Bad layout? Poor Flow? Please fix.
-*  Are the questions well defined? Talk to an SO and get clarity.
-*  Are there any issues we've missed as it relates to AWS account strategy?
-   Talk to an SO and suggest additional question/answer to this doc.
-*  Are the answers correct? Talk to an SO and suggest improvements.
-
-General insecurities:
-
-* Are we asking the right questions?
-* Do we use data to answer questions?
-* What is our definition of done?
-* Will we have a minimally viable account standard?
-* How do we measure the quality of our proposed account standard? Some starter
-fuzzy metrics could be: Does our account standard create an environment we
-enjoy using? Does it provide value to our organization? Suggest your own better
-measurable metrics.
-
-No pressure! Happy hunting.
-
-![**this**](images/aws.png)
 
 # Amazon Web Services Accounts
 
@@ -143,7 +59,7 @@ TBD
 
 ## How will this document be enforced?
 
-> * [ ] With no sense of humor using [**this**](https://github.com/ucopacme/herd/wiki/control-tower)
+> * [ ] With no sense of humor using something like [**this**](https://github.com/ucopacme/herd/wiki/control-tower)
 
 ## How will this document be managed?
 
