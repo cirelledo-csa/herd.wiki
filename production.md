@@ -3,7 +3,7 @@ validate this document so that we can move it from draft to a proposal.
 
 # Product delivery in AWS
 
-* tl;dr humans -> code repository <- automation -> resources
+tl;dr humans -> code repository <- automation -> resources
 
 # Hun?! What does this even look like?!
 
@@ -21,7 +21,7 @@ Another variation is this [**enterprise cicd**](https://aws-quickstart.s3.amazon
 
 ## What are the accounts we'll manage for product delivery?
 
-* TL;DR shared dev, build, test in support of dedicated Product accounts
+TL;DR shared dev, build, test in support of dedicated Product accounts
 
 ### What is a Dev account?
 
@@ -44,15 +44,15 @@ Another variation is this [**enterprise cicd**](https://aws-quickstart.s3.amazon
 
 ### Who manages a Dev account?
 
-* Joint effort between Cloud services and product team.
+Joint effort between Cloud services and product team.
 
 ### What services run in a Dev account?
 
-* Whatever is needed for Product teams to develop their Products.
+Whatever is needed for Product teams to develop their Products.
 
 ### How do we determine the services required to develop a Product?
 
-* Cloud services and product team work together to determine spec
+Cloud services and product team work together to determine spec
 
 ### What is a Build account?
 
@@ -64,11 +64,11 @@ to pre-production and production environments. Services that could run in build 
 
 ### Who manages a Build account?
 
-* Cloud services
+Cloud services
 
 ### How do we determine the services required to build a Product?
 
-* Cloud services and product team work together to determine spec
+Cloud services and product team work together to determine spec
 
 ### What services run in a Build account?
 
@@ -90,15 +90,15 @@ cloud services and product teams.
 
 ### Who manages a Test account?
 
-* Cloud services
+Cloud services
 
 ### What services run in a Test account?
 
-* Whatever is required to test a product
+Whatever is required to test a product
 
 ### How do we determine the services required to test a Product?
 
-* Cloud services and product team work together to determine spec
+Cloud services and product team work together to determine spec
 
 ### What is a Product account?
 
@@ -110,16 +110,16 @@ cloud services and product teams.
 
 ### Who creates cross account roles and how?
 
-* Cloud services and product team work together to determine spec
+Cloud services and product team work together to determine spec
 
 ### Who manages a Product account?
 
-* Cloud services team
+Cloud services team
 
 ### What services run in a Product account?
 
-* Whatever is required of the product
+Whatever is required of the product
 
 ### How do we determine the services required to run a Product?
 
-* Cloud services and product teams work together to determine spec
+Cloud services and product teams work together to determine spec

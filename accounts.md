@@ -199,7 +199,7 @@ providing supporting services for other accounts in the org.
 * manage catalogs of IT services approved for use on AWS with [**service catalog**](https://aws.amazon.com/servicecatalog/?aws-service-catalog.sort-by=item.additionalFields.createdDate&aws-service-catalog.sort-order=desc)
 * share AWS resources within our AWS Organization with [**resource access manager**](https://aws.amazon.com/ram/)
 
-* The cloud services team and CCOE will determine the optimal distribution
+The cloud services team and CLoud Committee/CCOE will determine the optimal distribution
 of core services to provide value to products, product owners and product teams.
 **NOTE the distribution and allocation of core services could be split into
 more refined accounts, eg maybe IAM/SSO/AD are grouped in one account dedicated

@@ -18,11 +18,11 @@ How we use the AWS Organizations service to manage our AWS multi-account strateg
 
 ### Will we run all major work loads in a single primary organization with Education Discount Program (EDP)?
 
-* Yes! to save %11 on our bill!
+Yes. to save %11 on our bill!
 
 ## Who manages our EDP Organization?
 
-* The Cloud Services Team
+The Cloud Services Team
 
 ## What services does the Cloud Services Team Provide to manage our EDP organization?
 
@@ -37,11 +37,11 @@ Core Services in support of Development and Product accounts:
 
 ### Will we run a secondary low cost "test" organization to test out organization features, scp, etc, in isolation from our primary EDP org? 
 
-* TBD
+TBD
 
 ### Will we use [**Organizational Units (OU)**](https://docs.aws.amazon.com/organizations/latest/userguide/orgs_getting-started_concepts.html) to separate tiers of account ?
 
-* Yes
+Yes
 
 We probably want to differentiate and roll out changes according to a
 dev/test/prod paradigm
@@ -92,11 +92,11 @@ These teams would each have 5 accounts supporting their teams and products.
 
 ##### Dev OU
 
-* Dev accounts
+Dev accounts
 
 ##### Test OU
 
-* Test accounts
+Test accounts
 
 ##### Prod OU
 
@@ -119,20 +119,22 @@ our EDP Org following a dev, test, prod sequence.
 
 ## What are the scp?
 
-* We have a plan for that [**here**](https://github.com/ucopacme/herd/wiki/scp)?
+We have a plan for that [**here**](https://github.com/ucopacme/herd/wiki/scp)?
 
 ## How do we decide if/how/what to modify scp?
 
-* SCP will be defined by cloud services team and approved by the Cloud Committee
-or future CCOE. 
+Cloud services and product teams will colloborate to define spec and seek
+approval from the Cloud Committee or future CCOE. 
 
-* Deployment of scps follows a dev/test/prod pattern with Change Management
+## How do we deploy scp?
+
+Deployment of scps follows a dev/test/prod pattern with Change Management
 required for Prod.
 
-## Which Organizations integrated services will we use?
+## Which Organization integrated services will we use?
 
 These are the [**services**](https://docs.aws.amazon.com/organizations/latest/userguide/orgs_integrated-services-list.html)
-that  integrate with organizations
+that  integrate with the AWS organization service.
 
 These are the services we should implement at the organization level
 
