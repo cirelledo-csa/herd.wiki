@@ -1,11 +1,13 @@
-Our ask of the cloud committee members is that you work together as a team to 
-validate this document so that we can move it from draft to a proposal.
-
-# Product delivery in AWS
+# Product Team Accounts in AWS
+Product Team Accounts support the production resources required to run a
+product. We start with development and create intermmediate accounts that
+allow us to promote development efforts to "production".
+i
+# How do we promote development work to "production" aka product delivery?
 
 tl;dr humans -> code repository <- automation -> resources
 
-# Hun?! What does this even look like?!
+## Hun?! What does this even look like?!
 
 The picture below uses codecommit, codepipeline and cloudformation as examples
 of easy to use services that deliver products. It could be some other services
