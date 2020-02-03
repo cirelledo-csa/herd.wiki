@@ -1,8 +1,8 @@
 # Cloud Committee Membership (CCM)
-Our ask of the cloud committee members (ccm) is that you work together as a team to
-validate and improve the listed document so that we can convert it from a draft to a
-proposal for minimally viable cost, security, iam and  account strategies.
-Please follow links below for more detail on each subjet.
+Our ask of the cloud committee members (ccm) is that you work together as a
+team to validate and improve the listed documents so that we can convert them
+from draft to a proposal for minimally viable cost, security, iam and  account
+strategies. Please follow links below for more detail on each subject.
 
 ## How do we control cost in our AWS accounts?  
 
@@ -27,7 +27,6 @@ We've got a plan for that [**here**](https://github.com/ucopacme/herd/wiki/produ
 ## How will we use AWS Organizations Service to manage our multi-account strategy?
 
 We've got a plan for that [**here**]( https://github.com/ucopacme/herd/wiki/org#aws-organizations-service)
-
 
 ## How will this document be managed?
 
