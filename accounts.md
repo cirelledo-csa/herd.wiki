@@ -2,11 +2,11 @@
 
 ## Why do we use AWS Accounts?
 
-* to deliver secure, cost effective, efficient, useful products
+to deliver secure, cost effective, efficient, useful products
 
 ## How do we use AWS Accounts to deliver secure, cost effective, efficient, useful products?
 
-* We will use a devsecops shared responsibility model
+We will use a devsecops shared responsibility model
 
 ## What is a product?
 
@@ -14,20 +14,21 @@ A useful service or application
 
 ## What is a product team?
 
-A product team is a group of people that support a product owned by a product
+* A product team is a group of people that support a product owned by a product
 owner.
+* Be nice to them, they can make your bacon.
 
 ## How do we secure our AWS accounts?
 
-* We've got a plan for that [**here**](https://ucop.app.box.com/file/607526126938)
+We've got a plan for that [**here**](https://ucop.app.box.com/file/607526126938)
 
 ## How do we control cost in our  AWS accounts?  
 
-* We've got a plan for that [**here**](https://ucop.box.com/s/khb8enm4m3rl17pe6st81j4ha3nbaolb)
+We've got a plan for that [**here**](https://ucop.box.com/s/khb8enm4m3rl17pe6st81j4ha3nbaolb)
 
 ## How do we decide who does what and in which account?
 
-* Well architected products require a move away from manual operation to
+Well architected products require a move away from manual operation to
 automation which will require a change in the way we operate. This is the
 [**way**](https://github.com/ucopacme/herd/wiki/production)
 
@@ -44,7 +45,7 @@ TBD
 
 ## How will this document be enforced?
 
-* With no sense of humor using something like [**this**](https://github.com/ucopacme/herd/wiki/control-tower)
+With automation using a model something like [**this**](https://github.com/ucopacme/herd/wiki/control-tower)
 
 ## How will this document be managed?
 
@@ -68,20 +69,20 @@ Yes
 
 ## What is the exception process?
 
-* [**This. Good Luck!**](https://sp.ucop.edu/sites/its/apptech/enterprisearchitecture/Exception/Wiki%20Pages/Home.aspx)
+[**This. Good Luck!**](https://sp.ucop.edu/sites/its/apptech/enterprisearchitecture/Exception/Wiki%20Pages/Home.aspx)
 
 ## Why do we need an account strategy document?
 
-* To create ordered, reusable, governed, secure, cost effective and efficient
+To create ordered, reusable, governed, secure, cost effective and efficient
 deployment of resources that create useful products. The alternative leads to poor hygiene.
 
 ## Will we use a single [**AWS Account**](https://aws.amazon.com/account/)?
 
-* No
+No
 
 ## Will we use a multi-account strategy?
 
-* Yes
+Yes
 
 ## Why use a multi-account strategy?
 
@@ -115,7 +116,7 @@ account.
 
 ## What is our multi-account strategy for core services?
 
-* Core shared services accounts will host core services (maintained by
+Core shared services accounts will host core services (maintained by
 cloud services teams) that support product teams/groups and their products. The
 core services are Organization, Logging, Network, Shared Services and Security,
 see below for details of what each core service provides.
@@ -127,7 +128,7 @@ see below for details of what each core service provides.
 
 ### What products and services does the cloud services team maintain?
 
-* [**these**](https://github.com/ucopacme/herd/wiki/org#what-services-does-the-cloud-services-team-provide-to-manage-our-edp-organization)
+[**these**](https://github.com/ucopacme/herd/wiki/org#what-services-does-the-cloud-services-team-provide-to-manage-our-edp-organization)
 
 ### What do our core services look like?
 
@@ -135,7 +136,7 @@ see below for details of what each core service provides.
 
 ### What is a Log archive account?
 
-* An account maintained by the cloud services team and dedicated to the
+An account maintained by the cloud services team and dedicated to the
 aggregation of logs and meta data from every account in the org. It may be used
 as the data source to provide insight to security, operational or product teams.
 
@@ -148,7 +149,7 @@ TBD other logs from cloudwatch, app, s3, load balancer, waf, etc
 
 ### What is a Network Account?
 
-* An account maintained by the cloud services team and dedicated to network
+An account maintained by the cloud services team and dedicated to network
 support services for accounts in the Org
 
 ### What services run in a Network account?
@@ -160,7 +161,7 @@ support services for accounts in the Org
 
 ### What is an Organization Master Account?
 
-* An account maintained by the cloud services team and dedicated to the control
+An account maintained by the cloud services team and dedicated to the control
 and governance of all accounts in the org.
 
 ### What services run in Organization Master account?
@@ -170,8 +171,8 @@ and governance of all accounts in the org.
 
 ### What is a Security Account?
 
-* An account maintained by the cloud services team and dedicated to the
-security of all accounts in the org.
+An account maintained by the cloud services team and dedicated to the security
+of all accounts in the org.
 
 ### What are the Security services?
 
@@ -183,7 +184,7 @@ security of all accounts in the org.
 
 ### What is a Shared Services Account?
 
-* An account maintained by the cloud services team and dedicated to
+An account maintained by the cloud services team and dedicated to
 providing supporting services for other accounts in the org.
 
 ### What services run in a Shared Services account?
@@ -207,11 +208,11 @@ account as they relate to ec2.
 
 ## Will we use AWS Organizations Service to manage our multi-account strategy?
 
-* Yes. We have a plan for that [**here**](https://github.com/ucopacme/herd/wiki/org)
+Yes. We have a plan for that [**here**](https://github.com/ucopacme/herd/wiki/org)
 
 ### How will we manage IAM in our AWS accounts?
 
-* We've got a plan for that [**here**](https://ucop.app.box.com/file/607517971015)
+We've got a plan for that [**here**](https://ucop.app.box.com/file/607517971015)
 
 ### How and when will we create accounts?
 
@@ -268,7 +269,7 @@ product.
 
 #### What are the required account contacts for?
 
-* TBD, please determine
+TBD, please define
 
 ### Account conventions and services
 
@@ -276,12 +277,12 @@ Accounts come with certain default configurations
 
 #### Certificates
 
-* [ACM](https://aws.amazon.com/certificate-manager/) should be used as
+[ACM](https://aws.amazon.com/certificate-manager/) should be used as
 needed to create certificates for use with AWS infrastructure (eg load balancers)
 
 #### Wild Card Certificates
 
-* wild card ACM certificates for anything.$accountname.$roothostedzone are for
+wild card ACM certificates for anything.$accountname.$roothostedzone are for
 convenience to allow product teams to create non production endpoints without having
 to allocate certificates for each application environment prior to production. Product certs
 must have a valid cert for $product.fqdn
@@ -291,7 +292,7 @@ must have a valid cert for $product.fqdn
 * The cloud services team manages root level hosted zones in a central AWS network account.
 * The cloud services team will allocate delegated hosted zones of the form $accountname.$roothostedzone.
 * The central hosted zone is responsible for managing the propagation of NS
-records for $accountname.$roothostedzone
+records for $accountname.$roothostedzone back to $roothostedzone
 
 #### Tags
 
@@ -302,7 +303,7 @@ records for $accountname.$roothostedzone
 
   Minimum account level tagging requirement:
 
-  * Team
+  Team
 
  **WARNING: team ownership of accounts is mandatory and non negotiable, we do not support orphaned
   accounts with no team ownership**
@@ -319,7 +320,7 @@ account product owners when they're likely to overspend.
 
 #### CloudTrail
 
-* [**Cloudtrail**](https://aws.amazon.com/cloudtrail/) must be enabled in all regions and shipped with checksums to a
+[**Cloudtrail**](https://aws.amazon.com/cloudtrail/) must be enabled in all regions and shipped with checksums to a
  central S3 audit bucket.
 
 #### Security
