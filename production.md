@@ -44,7 +44,7 @@ TL;DR shared dev, build, test in support of dedicated Product accounts
 
 ### Who manages a Dev account?
 
-Joint effort between Cloud services and product team.
+Joint effort between Cloud services and product teams.
 
 ### What services run in a Dev account?
 
@@ -52,7 +52,7 @@ Whatever is needed for Product teams to develop their Products.
 
 ### How do we determine the services required to develop a Product?
 
-Cloud services and product team work together to determine spec
+Cloud services and product teams work together to determine spec
 
 ### What is a Build account?
 
@@ -64,11 +64,11 @@ to pre-production and production environments. Services that could run in build 
 
 ### Who manages a Build account?
 
-Cloud services
+Cloud services Team
 
 ### How do we determine the services required to build a Product?
 
-Cloud services and product team work together to determine spec
+Cloud services and product teams work together to determine spec
 
 ### What services run in a Build account?
 
@@ -98,7 +98,7 @@ Whatever is required to test a product
 
 ### How do we determine the services required to test a Product?
 
-Cloud services and product team work together to determine spec
+Cloud services and product teams work together to determine spec
 
 ### What is a Product account?
 
@@ -110,7 +110,7 @@ Cloud services and product team work together to determine spec
 
 ### Who creates cross account roles and how?
 
-Cloud services and product team work together to determine spec
+Cloud services and product teams work together to determine spec
 
 ### Who manages a Product account?
 
