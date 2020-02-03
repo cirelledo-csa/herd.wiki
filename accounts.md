@@ -199,7 +199,7 @@ providing supporting services for other accounts in the org.
 * manage catalogs of IT services approved for use on AWS with [**service catalog**](https://aws.amazon.com/servicecatalog/?aws-service-catalog.sort-by=item.additionalFields.createdDate&aws-service-catalog.sort-order=desc)
 * share AWS resources within our AWS Organization with [**resource access manager**](https://aws.amazon.com/ram/)
 
-The cloud services team and CLoud Committee/CCOE will determine the optimal distribution
+The cloud services team and Cloud Committee/CCOE will determine the optimal distribution
 of core services to provide value to products, product owners and product teams.
 **NOTE the distribution and allocation of core services could be split into
 more refined accounts, eg maybe IAM/SSO/AD are grouped in one account dedicated
@@ -223,21 +223,15 @@ product.
 * New accounts shall be requested through this
 [**form**](https://ucop.service-now.com/nav_to.do?uri=%2Fcom.glideapp.servicecatalog_cat_item_view.do%3Fv%3D1%26sysparm_id%3D3c42453713a480503878dbf18144b072%26sysparm_link_parent%3D2ffeb239f0c67400dfe1ca4477ff8a68%26sysparm_catalog%3De0d08b13c3330100c8b837659bba8fb4%26sysparm_catalog_view%3Dcatalog_default).
 
-  Requests for accounts must include
+### What information is  required for an account?
 
-* Billing limit exception (defaults:  dev $150/month, build $100/month, test
-    $150/month, product $1000/month but less is better!)
-* Support level exception (defaults:  dev $100/month biz level, build none, test none,
-    product none
+* A budget 
+* Support level 
 * Account contacts
 * Team Name
 
 
-  Requests for Development Team accounts must also include
-
-* Environment (dev/build/test) as needed
-
-  Requests for product accounts must also include
+### What additional information is required for a product account?
 
 * Product Name
 * Product Owner
@@ -250,13 +244,10 @@ product.
   * acmeLogs could be the alias for the account that the acme team uses to host logging function
   * incrediblesDev could be the dev account for the incredibles team
   * killerApp could be the account for the killer app product.
+  * Team environments are Build, Dev and Test and should be limited to these as the postfix to their account name/alias.
+  * Product owners should choose Product and Team names with a preference for brevity.
 
-  **NOTE:** we can create alias for accounts but we may want to abstract our account
-  names from AWS alias, eg you probably can't create an account with alias
-  "logs" and may have to give it a uniq name like acmeLogs.
-
-  Team shared environments are build, dev and test and should have these as postfix.
-  Product owners should choose Product and Team names with a preference for brevity.
+  **NOTE:** account name and  account alias should be the same
 
 #### What are the required account contacts?
 
@@ -269,7 +260,7 @@ product.
 
 #### What are the required account contacts for?
 
-TBD, please define
+> [ ] TBD, please define
 
 ### Account conventions and services
 

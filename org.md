@@ -58,7 +58,7 @@ strategy**](https://aws.amazon.com/answers/account-management/aws-multi-account-
 * **Two Organizations:** org master account with EDP, low spend test org master account
 * **EDP org Level 1 business OU tier:** biz1, biz2, etc
 * **EDP org Level 2 environment OU tier** dev/test/prod
-* Do we want an "team" tier between biz and env levels? This would allow us to
+> [ ] * Do we want an "team" tier between biz and env levels? This would allow us to
 have diff policies applied at the team level but increases complexity.
 
 **Test org OU tree** may be undefined as we use it to experiment with OU
@@ -110,23 +110,21 @@ are preproduction environments that simulate production.
 
 ### Will we have a coherent approach to services using [**ServiceControlPolicies**](https://docs.aws.amazon.com/organizations/latest/userguide/orgs_manage_policies_about-scps.html)?
 
-as guard rails to focus our efforts on what we need to do. Eg dev 
-accounts should be in an OU that prevents security group ingress from outside
-our on prem CIDR.
-
-Deployment of scp shall follow our OU structure, first in our test org, then in
-our EDP Org following a dev, test, prod sequence.
+Yes. As guard rails to focus our efforts on what we need to do. Eg dev accounts
+could be in an OU that prevents security group ingress from outside our on prem
+CIDR. Deployment of scp shall follow our OU structure, first in our test org,
+then in our EDP Org following a dev, test, prod sequence.
 
 ## What are the scp?
 
-We have a plan for that [**here**](https://github.com/ucopacme/herd/wiki/scp)?
+We have a plan for that [**here**](https://github.com/ucopacme/herd/wiki/scp).
 
 ## How do we decide if/how/what to modify scp?
 
-Cloud services and product teams will colloborate to define spec and seek
+Cloud services and product teams will collaborate to define spec and seek
 approval from the Cloud Committee or future CCOE. 
 
-## How do we deploy scp?
+## How do we promote scp?
 
 Deployment of scps follows a dev/test/prod pattern with Change Management
 required for Prod.
