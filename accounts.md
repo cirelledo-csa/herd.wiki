@@ -2,11 +2,11 @@
 
 ## Why do we use AWS Accounts?
 
-to deliver secure, cost effective, efficient, useful products
+to deliver secure, cost effective, efficient, reliable and useful products
 
-## How do we use AWS Accounts to deliver secure, cost effective, efficient, useful products?
+## How do we use AWS Accounts to deliver secure, cost effective, efficient, reliable and useful products?
 
-We will use a devsecops shared responsibility model
+Through automation using a devsecops shared responsibility model
 
 ## What is a product?
 
@@ -37,7 +37,7 @@ over time. Sooner rather than later.
 
 ## Will we have an account [**strategy**](https://docs.aws.amazon.com/whitepapers/latest/cost-optimization-laying-the-foundation/aws-account-structure.html)?
 
-Yes! as detailed in this document.
+Yes. As detailed in this document.
 
 ## Will there be a process to amend this document?
 
@@ -73,7 +73,7 @@ Yes
 
 ## Why do we need an account strategy document?
 
-To create ordered, reusable, governed, secure, cost effective and efficient
+To create ordered, reusable, governed, secure, cost effective, reliable and efficient
 deployment of resources that create useful products. The alternative leads to poor hygiene.
 
 ## Will we use a single [**AWS Account**](https://aws.amazon.com/account/)?
