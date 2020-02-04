@@ -54,7 +54,7 @@ strategy**](https://aws.amazon.com/answers/account-management/aws-multi-account-
 
 #### Have your OU and eat it. A Hybrid OU strategy
 
-> * **Two Organizations:** org master account with EDP, low spend test org master account
+> * **Two Organizations:** org master account with EDP, optional low spend test org master account
 > * **EDP org Level 1 business OU tier:** biz1, biz2, etc
 > * **EDP org Level 2 team OU tier:** teamA, teamB, etc
 > * **EDP org Level 3 environment OU tier** dev/test/prod
