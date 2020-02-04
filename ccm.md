@@ -1,8 +1,8 @@
 # Cloud Committee Membership (CCM)
 Our ask of the cloud committee members (ccm) is that you work together as a
-team to validate and improve the listed documents so that we can convert them
-from draft to a proposal for minimally viable cost, security, iam and  account
-strategies. Please follow links below for more detail on each subject.
+team to validate the listed documents so that we can convert them from draft to
+proposals for minimally viable cost, security, iam and  account strategies.
+Please follow links below for more detail on each subject.
 
 ## How do we control cost in our AWS accounts?  
 
