@@ -4,6 +4,8 @@ team to validate the listed documents so that we can convert them from draft to
 proposals for minimally viable cost, security, iam and  account strategies.
 Please follow links below for more detail on each subject.
 
+> Anything that has this vertical bar for emphasis should be agreed on.
+
 ## How do we control cost in our AWS accounts?  
 
 We've got a plan for that [**here**](https://ucop.box.com/s/khb8enm4m3rl17pe6st81j4ha3nbaolb)

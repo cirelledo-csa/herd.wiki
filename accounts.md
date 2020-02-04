@@ -2,7 +2,7 @@
 
 ## Why do we use AWS Accounts?
 
-to deliver secure, cost effective, efficient, reliable and useful products
+> to deliver secure, cost effective, efficient, reliable and useful products
 
 ## How do we use AWS Accounts to deliver secure, cost effective, efficient, reliable and useful products?
 
@@ -20,11 +20,11 @@ owner.
 
 ## How do we secure our AWS accounts?
 
-We've got a plan for that [**here**](https://ucop.app.box.com/file/607526126938)
+> We've got a plan for that [**here**](https://ucop.app.box.com/file/607526126938)
 
 ## How do we control cost in our  AWS accounts?  
 
-We've got a plan for that [**here**](https://ucop.box.com/s/khb8enm4m3rl17pe6st81j4ha3nbaolb)
+> We've got a plan for that [**here**](https://ucop.box.com/s/khb8enm4m3rl17pe6st81j4ha3nbaolb)
 
 ## How do we decide who does what and in which account?
 
@@ -73,16 +73,16 @@ Yes
 
 ## Why do we need an account strategy document?
 
-To create ordered, reusable, governed, secure, cost effective, reliable and efficient
+> To create ordered, reusable, governed, secure, cost effective, reliable and efficient
 deployment of resources that create useful products. The alternative leads to poor hygiene.
 
 ## Will we use a single [**AWS Account**](https://aws.amazon.com/account/)?
 
-No
+> No
 
 ## Will we use a multi-account strategy?
 
-Yes
+> Yes
 
 ## Why use a multi-account strategy?
 
@@ -97,18 +97,18 @@ Yes
 
 ## What is our multi-account strategy for product teams?
 
-Three types of accounts will be used to support product teams:
+> Three types of accounts will be used to support product teams:
 
-*  [**dev**](https://github.com/ucopacme/herd/wiki/production#what-is-a-dev-account) aka sandbox, poc
-*  [**build**](https://github.com/ucopacme/herd/wiki/production#what-is-a-build-account) aka team shared
+> *  [**dev**](https://github.com/ucopacme/herd/wiki/production#what-is-a-dev-account) aka sandbox, poc
+> *  [**build**](https://github.com/ucopacme/herd/wiki/production#what-is-a-build-account) aka team shared
   services, product deployment
-*  [**test**](https://github.com/ucopacme/herd/wiki/production#what-is-a-test-account)  aka pre-prod, qa, uat, staging
+> *  [**test**](https://github.com/ucopacme/herd/wiki/production#what-is-a-test-account)  aka pre-prod, qa, uat, staging
 
 ## What is our multi-account strategy for hosting products in AWS?
 
-* Each product has a dedicated [**product**](https://github.com/ucopacme/herd/wiki/production#what-is-a-product-account) (aka prod, production) account
-* A product can only run in a dedicated product account
-* There can be flexibility in where product teams run their pre-production
+> * Each product has a dedicated [**product**](https://github.com/ucopacme/herd/wiki/production#what-is-a-product-account) (aka prod, production) account
+> * A product can only run in a dedicated product account
+> * There can be flexibility in where product teams run their pre-production
 endpoints, eg one team might want to deploy UAT/QA/STAGE versions of a
 product in a product account to most closely simulate "production", others
 might prefer to run these psuedo production versions in their dev or test
@@ -116,19 +116,19 @@ account.
 
 ## What is our multi-account strategy for core services?
 
-Core shared services accounts will host core services (maintained by
+> Core shared services accounts will host core services (maintained by
 cloud services teams) that support product teams/groups and their products. The
 core services are Organization, Logging, Network, Shared Services and Security,
 see below for details of what each core service provides.
 
 ### Who are the cloud services teams and what do they do?
 
-* The product teams that maintain the core services that support our organization.
+* The teams that maintain the core AWS services that support our organization.
 * Be nice to them, they can save your bacon.
 
 ### What products and services does the cloud services team maintain?
 
-[**these**](https://github.com/ucopacme/herd/wiki/org#what-services-does-the-cloud-services-team-provide-to-manage-our-edp-organization)
+> [**these**](https://github.com/ucopacme/herd/wiki/org#what-services-does-the-cloud-services-team-provide-to-manage-our-edp-organization)
 
 ### What do our core services look like?
 
@@ -136,7 +136,7 @@ see below for details of what each core service provides.
 
 ### What is a Log archive account?
 
-An account maintained by the cloud services team and dedicated to the
+> An account maintained by the cloud services team and dedicated to the
 aggregation of logs and meta data from every account in the org. It may be used
 as the data source to provide insight to security, operational or product teams.
 
@@ -149,7 +149,7 @@ TBD other logs from cloudwatch, app, s3, load balancer, waf, etc
 
 ### What is a Network Account?
 
-An account maintained by the cloud services team and dedicated to network
+> An account maintained by the cloud services team and dedicated to network
 support services for accounts in the Org
 
 ### What services run in a Network account?
@@ -161,7 +161,7 @@ support services for accounts in the Org
 
 ### What is an Organization Master Account?
 
-An account maintained by the cloud services team and dedicated to the control
+> An account maintained by the cloud services team and dedicated to the control
 and governance of all accounts in the org.
 
 ### What services run in Organization Master account?
@@ -171,7 +171,7 @@ and governance of all accounts in the org.
 
 ### What is a Security Account?
 
-An account maintained by the cloud services team and dedicated to the security
+> An account maintained by the cloud services team and dedicated to the security
 of all accounts in the org.
 
 ### What are the Security services?
@@ -184,7 +184,7 @@ of all accounts in the org.
 
 ### What is a Shared Services Account?
 
-An account maintained by the cloud services team and dedicated to
+> An account maintained by the cloud services team and dedicated to
 providing supporting services for other accounts in the org.
 
 ### What services run in a Shared Services account?
@@ -208,55 +208,55 @@ account as they relate to ec2.
 
 ## Will we use AWS Organizations Service to manage our multi-account strategy?
 
-Yes. We have a plan for that [**here**](https://github.com/ucopacme/herd/wiki/org)
+> Yes. We have a plan for that [**here**](https://github.com/ucopacme/herd/wiki/org)
 
 ### How will we manage IAM in our AWS accounts?
 
-We've got a plan for that [**here**](https://ucop.app.box.com/file/607517971015)
+> We've got a plan for that [**here**](https://ucop.app.box.com/file/607517971015)
 
 ### How and when will we create accounts?
 
-* product teams can request 1 development account with a name teamnameDev.
-* non development accounts are created as needed by the cloud services team in
+> * product teams can request 1 development account with a name teamnameDev.
+> * non development accounts are created as needed by the cloud services team in
 response to requests for services, eg deploy a test or production version of a
 product.
-* New accounts shall be requested through this
+> * New accounts shall be requested through this
 [**form**](https://ucop.service-now.com/nav_to.do?uri=%2Fcom.glideapp.servicecatalog_cat_item_view.do%3Fv%3D1%26sysparm_id%3D3c42453713a480503878dbf18144b072%26sysparm_link_parent%3D2ffeb239f0c67400dfe1ca4477ff8a68%26sysparm_catalog%3De0d08b13c3330100c8b837659bba8fb4%26sysparm_catalog_view%3Dcatalog_default).
 
 ### What information is  required for an account?
 
-* A budget 
-* Support level 
-* Account contacts
-* Team Name
+> * A budget 
+> * Support level 
+> * Account contacts
+> * Team Name
 
 
 ### What additional information is required for a product account?
 
-* Product Name
-* Product Owner
+> * Product Name
+> * Product Owner
 
 #### How will we name account aliases?
 
-  accounts are generally named after the team or product and environment,
+> accounts are named after the team or product and environment,
   eg:
 
-  * acmeLogs could be the alias for the account that the acme team uses to host logging function
-  * incrediblesDev could be the dev account for the incredibles team
-  * killerApp could be the account for the killer app product.
-  * Team environments are Build, Dev and Test and should be limited to these as the postfix to their account name/alias.
-  * Product owners should choose Product and Team names with a preference for brevity.
+>   * acmeLogs could be the alias for the account that the acme team uses to host logging function
+>   * incrediblesDev could be the dev account for the incredibles team
+>   * killerApp could be the account for the killer app product.
+>   * Team environments are Build, Dev and Test and should be limited to these as the postfix to their account name/alias.
+>   * Product owners should choose Product and Team names with a preference for brevity.
 
   **NOTE:** account name and  account alias should be the same
 
 #### What are the required account contacts?
 
-* Root owner - name and email, alias is best
-* Billing- name and email, alias is best
-* Operations - name and email, alias is best
-* Security - name and email, alias is best
-* Team owner - name and email, alias is best
-* (For product accounts) Product owner - name and email, alias is best
+> * Root owner - name and email, alias is best
+> * Billing- name and email, alias is best
+> * Operations - name and email, alias is best
+> * Security - name and email, alias is best
+> * Team owner - name and email, alias is best
+> * (For product accounts) Product owner - name and email, alias is best
 
 #### What are the required account contacts for?
 
@@ -294,33 +294,33 @@ records for $accountname.$roothostedzone back to $roothostedzone
 
   Minimum account level tagging requirement:
 
-  Team
+>   Team
 
  **WARNING: team ownership of accounts is mandatory and non negotiable, we do not support orphaned
   accounts with no team ownership**
 
 ####  Billing
 
-* Cost containment is a shared responsibility and therefore everyone's concern.
-* Look at the [**Billing**](https://console.aws.amazon.com/billing/home?#/)
+> * Cost containment is a shared responsibility and therefore everyone's concern.
+> * Look at the [**Billing**](https://console.aws.amazon.com/billing/home?#/)
 and think about how to reduce cost.
-* Create a billing alert that notifies
+> * Create a billing alert that notifies
 account product owners when they're likely to overspend.
-* Tags should be in place to evaluate cost per product, team, env, etc.
-* Set a budget and know what you're spending!
+> * Tags should be in place to evaluate cost per product, team, env, etc.
+> * Set a budget and know what you're spending!
 
 #### CloudTrail
 
-[**Cloudtrail**](https://aws.amazon.com/cloudtrail/) must be enabled in all regions and shipped with checksums to a
+> [**Cloudtrail**](https://aws.amazon.com/cloudtrail/) must be enabled in all regions and shipped with checksums to a
  central S3 audit bucket.
 
 #### Security
 
-* Security is a shared responsibility and therefore everyone's concern.
+> * Security is a shared responsibility and therefore everyone's concern.
 Account tenants should consult these services and see what they have to say about the accounts you use.
-* [**Security Hub**](https://aws.amazon.com/security-hub/) in a core security account.
-* [**Guard Duty**](https://docs.aws.amazon.com/guardduty/latest/ug/what-is-guardduty.html) in a core security account.
-* [**Detective (preview)**](https://docs.aws.amazon.com/detective/latest/adminguide/what-is-detective.html) in a core security account.
+> * [**Security Hub**](https://aws.amazon.com/security-hub/) in a core security account.
+> * [**Guard Duty**](https://docs.aws.amazon.com/guardduty/latest/ug/what-is-guardduty.html) in a core security account.
+> * [**Detective (preview)**](https://docs.aws.amazon.com/detective/latest/adminguide/what-is-detective.html) in a core security account.
 
 
 #### Trusted Advisor
