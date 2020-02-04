@@ -2,7 +2,7 @@
 Product Team Accounts support the production resources required to run a
 product. We start with development and create intermmediate accounts that
 allow us to promote development efforts to "production".
-i
+
 # How do we promote development work to "production" aka product delivery?
 
 tl;dr humans -> code repository <- automation -> resources
