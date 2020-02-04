@@ -8,7 +8,7 @@ Please follow links below for more detail on each subject.
 
 ## How do we control cost in our AWS accounts?  
 
-> We've got a plan for that [**here**](https://ucop.box.com/s/khb8enm4m3rl17pe6st81j4ha3nbaolb)
+> We've got a plan for that [**here**](https://ucop.app.box.com/file/608067001314)
 
 ## How do we secure our AWS accounts?
 
