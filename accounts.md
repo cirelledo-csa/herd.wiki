@@ -98,7 +98,6 @@ deployment of resources that create useful products. The alternative leads to po
 ## What is our multi-account strategy for product teams?
 
 > Three types of accounts will be used to support product teams:
-
 > *  [**dev**](https://github.com/ucopacme/herd/wiki/production#what-is-a-dev-account) aka sandbox, poc
 > *  [**build**](https://github.com/ucopacme/herd/wiki/production#what-is-a-build-account) aka team shared
   services, product deployment
@@ -126,7 +125,7 @@ see below for details of what each core service provides.
 * The teams that maintain the core AWS services that support our organization.
 * Be nice to them, they can save your bacon.
 
-### What products and services does the cloud services team maintain?
+### What products and services do the cloud services teams provide?
 
 > [**these**](https://github.com/ucopacme/herd/wiki/org#what-services-does-the-cloud-services-team-provide-to-manage-our-edp-organization)
 
