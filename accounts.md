@@ -136,7 +136,7 @@ see below for details of what each core service provides.
 
 ### What is a Log archive account?
 
-> An account maintained by the cloud services team and dedicated to the
+> An account maintained by the cloud services teams and dedicated to the
 aggregation of logs and meta data from every account in the org. It may be used
 as the data source to provide insight to security, operational or product teams.
 
@@ -149,7 +149,7 @@ TBD other logs from cloudwatch, app, s3, load balancer, waf, etc
 
 ### What is a Network Account?
 
-> An account maintained by the cloud services team and dedicated to network
+> An account maintained by the cloud services teams and dedicated to network
 support services for accounts in the Org
 
 ### What services run in a Network account?
@@ -161,7 +161,7 @@ support services for accounts in the Org
 
 ### What is an Organization Master Account?
 
-> An account maintained by the cloud services team and dedicated to the control
+> An account maintained by the cloud services teams and dedicated to the control
 and governance of all accounts in the org.
 
 ### What services run in Organization Master account?
@@ -171,7 +171,7 @@ and governance of all accounts in the org.
 
 ### What is a Security Account?
 
-> An account maintained by the cloud services team and dedicated to the security
+> An account maintained by the cloud services teams and dedicated to the security
 of all accounts in the org.
 
 ### What are the Security services?
@@ -184,7 +184,7 @@ of all accounts in the org.
 
 ### What is a Shared Services Account?
 
-> An account maintained by the cloud services team and dedicated to
+> An account maintained by the cloud services teams and dedicated to
 providing supporting services for other accounts in the org.
 
 ### What services run in a Shared Services account?
@@ -199,7 +199,7 @@ providing supporting services for other accounts in the org.
 * manage catalogs of IT services approved for use on AWS with [**service catalog**](https://aws.amazon.com/servicecatalog/?aws-service-catalog.sort-by=item.additionalFields.createdDate&aws-service-catalog.sort-order=desc)
 * share AWS resources within our AWS Organization with [**resource access manager**](https://aws.amazon.com/ram/)
 
-The cloud services team and Cloud Committee/CCOE will determine the optimal distribution
+The cloud services teams and Cloud Committee/CCOE will determine the optimal distribution
 of core services to provide value to products, product owners and product teams.
 **NOTE the distribution and allocation of core services could be split into
 more refined accounts, eg maybe IAM/SSO/AD are grouped in one account dedicated
@@ -217,7 +217,7 @@ account as they relate to ec2.
 ### How and when will we create accounts?
 
 > * product teams can request 1 development account with a name teamnameDev.
-> * non development accounts are created as needed by the cloud services team in
+> * non development accounts are created as needed by the cloud services teams in
 response to requests for services, eg deploy a test or production version of a
 product.
 > * New accounts shall be requested through this
@@ -238,9 +238,7 @@ product.
 
 #### How will we name account aliases?
 
-> accounts are named after the team or product and environment,
-  eg:
-
+> accounts are named after the team or product and environment, eg:
 >   * acmeLogs could be the alias for the account that the acme team uses to host logging function
 >   * incrediblesDev could be the dev account for the incredibles team
 >   * killerApp could be the account for the killer app product.
@@ -295,7 +293,6 @@ records for $accountname.$roothostedzone back to $roothostedzone
   Minimum account level tagging requirement:
 
 >   Team
-
  **WARNING: team ownership of accounts is mandatory and non negotiable, we do not support orphaned
   accounts with no team ownership**
 
@@ -325,7 +322,7 @@ Account tenants should consult these services and see what they have to say abou
 
 #### Trusted Advisor
 
-*   Consult [**Trusted Advisor**](https://console.aws.amazon.com/trustedadvisor/home?#/dashboard).
+>*   Consult [**Trusted Advisor**](https://console.aws.amazon.com/trustedadvisor/home?#/dashboard).
   This is where you can see service limits. Ops should have a global view of
   service limits and capacity. Devs should know their service limits.
 *  Trusted Advisor does more at higher support levels. What is the value of
