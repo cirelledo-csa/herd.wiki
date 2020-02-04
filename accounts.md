@@ -292,8 +292,9 @@ records for $accountname.$roothostedzone back to $roothostedzone
   Minimum account level tagging requirement:
 
 >   Team
- **WARNING: team ownership of accounts is mandatory and non negotiable, we do not support orphaned
-  accounts with no team ownership**
+
+**WARNING: team ownership of accounts is mandatory and non negotiable, we do
+not support orphaned accounts with no team ownership**
 
 ####  Billing
 
@@ -321,10 +322,10 @@ Account tenants should consult these services and see what they have to say abou
 
 #### Trusted Advisor
 
->*   Consult [**Trusted Advisor**](https://console.aws.amazon.com/trustedadvisor/home?#/dashboard).
+> *   Consult [**Trusted Advisor**](https://console.aws.amazon.com/trustedadvisor/home?#/dashboard).
   This is where you can see service limits. Ops should have a global view of
   service limits and capacity. Devs should know their service limits.
-*  Trusted Advisor does more at higher support levels. What is the value of
+ *  Trusted Advisor does more at higher support levels. What is the value of
 trusted advisor at higher support levels?
 
 #### How do we control service level limits
