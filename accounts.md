@@ -57,19 +57,19 @@ TBD
 
 ## Who owns this document?
 
-Cloud Committee or CCOE
+> Cloud Committee or CCOE
 
 ## Will our account strategy be consistent with [**Well architected framework**](https://github.com/ucopacme/herd/wiki/architecture)?
 
-Yes
+> Yes
 
 ## Will this document be consistent with our [**Cloud Strategy Document**](https://github.com/ucopacme/herd/wiki/csd)?
 
-Yes
+> Yes
 
 ## What is the exception process?
 
-[**This. Good Luck!**](https://sp.ucop.edu/sites/its/apptech/enterprisearchitecture/Exception/Wiki%20Pages/Home.aspx)
+> [**This. Good Luck!**](https://sp.ucop.edu/sites/its/apptech/enterprisearchitecture/Exception/Wiki%20Pages/Home.aspx)
 
 ## Why do we need an account strategy document?
 
