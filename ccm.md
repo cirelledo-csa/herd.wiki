@@ -18,17 +18,29 @@ Please follow links below for more detail on each subject.
 
 > We've got a plan for that [**here**](https://ucop.app.box.com/file/607517971015)
 
-## What is our multi-account strategy for core services?
-
-> We've got a plan for that [**here**](https://github.com/ucopacme/herd/wiki/accounts#what-do-our-core-services-look-like)
-
 ## What is our multi-account strategy for product teams?
 
 > We've got a plan for that [**here**](https://github.com/ucopacme/herd/wiki/production#product-team-accounts-in-aws)
 
+## What is our multi-account strategy for core services?
+
+> We've got a plan for that [**here**](https://github.com/ucopacme/herd/wiki/accounts#what-do-our-core-services-look-like)
+
 ## How will we use AWS Organizations Service to manage our multi-account strategy?
 
 > We've got a plan for that [**here**]( https://github.com/ucopacme/herd/wiki/org#aws-organizations-service)
+
+## What are the default scp and in which OU will they be deployed?
+
+> We've got a plan for that [**here**](https://github.com/ucopacme/herd/wiki/scp)
+
+## What organization integrated services will we use?
+
+> We've got a plan for that [**here**](https://github.com/ucopacme/herd/wiki/org#which-organization-integrated-services-will-we-use)
+
+## What support levels will we use?
+
+> We've got a plan for that [**here**](https://github.com/ucopacme/herd/wiki/accounts#support)
 
 ## How will this document be managed?
 

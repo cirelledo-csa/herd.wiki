@@ -332,7 +332,7 @@ trusted advisor at higher support levels?
 
 TBD, would like to see self service of service limit with some approval process.
 
-#### Support
+#### [Support](https://aws.amazon.com/premiumsupport/plans/)
 
 > * [ ] Our default support allocation for accounts is TBD. Please determine.
 **NOTE:** Support is like voting - use [**Support**](https://aws.amazon.com/premiumsupport/faqs/)
