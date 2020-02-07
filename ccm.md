@@ -20,7 +20,7 @@ Please follow links below for more detail on each subject.
 
 ## Intro, why use AWS accounts?
 
-> We've got a plan for that [**here**](https://github.com/ucopacme/herd/wiki/accounts)
+> We've got a plan for that [**here**](https://github.com/ucopacme/herd/wiki/accounts#why-do-we-use-aws-accounts)
 
 ## What is our multi-account strategy for product teams?
 
