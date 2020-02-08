@@ -334,7 +334,8 @@ TBD, would like to see self service of service limit with some approval process.
 
 #### [Support](https://aws.amazon.com/premiumsupport/plans/)
 
-> * [ ] Our default support allocation for accounts is TBD. Please determine.
+> * [x] Cloud services and product teams will collaborate to determine the appropriate
+support level for each account.
 **NOTE:** Support is like voting - use [**Support**](https://aws.amazon.com/premiumsupport/faqs/)
 early and often. There is a significant cost to useful support (business level)
 so consider the value it brings to an account. Generally dev accounts are the
