@@ -37,7 +37,7 @@ TBD
 
 ## How will our cloud strategy be enforced?
 
-* [x] With automation using a model something like [**this**](https://github.com/ucopacme/herd/wiki/control-tower)
+* [x] With automation using something like [**this**](https://github.com/ucopacme/herd/wiki/control-tower)
 
 ## How will this document be managed?
 
@@ -61,7 +61,7 @@ TBD
 
 ## Will are cloud strategy be consistent with [**Control Tower**](https://github.com/ucopacme/herd/wiki/csd)?
 
-* [x] Yes by using automation like [**this**](https://github.com/ucopacme/herd/wiki/control-tower)
+* [x] Yes by adopting the use of Control Tower [**ASAP**](https://github.com/ucopacme/herd/wiki/control-tower)
 
 ## What is the exception process?
 
@@ -69,7 +69,7 @@ TBD
 
 ## Why do we need an account strategy document?
 
-> To create ordered, reusable, governed, secure, cost effective, reliable and efficient
+* [x] To create ordered, reusable, governed, secure, cost effective, reliable and efficient
 deployment of resources that create useful products. The alternative leads to poor hygiene.
 
 ## Will we use a single [**AWS Account**](https://aws.amazon.com/account/)?
@@ -239,11 +239,11 @@ account as they relate to ec2.
 
 ### How and when will we create accounts?
 
-> * [x] product teams can request 1 development account with a name teamnameDev.
-> * [x] non development accounts are created as needed by the cloud services teams in
+* [x] product teams can request 1 development account with a name teamnameDev.
+* [x] non development accounts are created as needed by the cloud services teams in
 response to requests for services, eg deploy a test or production version of a
 product.
-> * [x] New accounts shall be requested through this
+* [x] New accounts shall be requested through this
 [**form**](https://ucop.service-now.com/nav_to.do?uri=%2Fcom.glideapp.servicecatalog_cat_item_view.do%3Fv%3D1%26sysparm_id%3D3c42453713a480503878dbf18144b072%26sysparm_link_parent%3D2ffeb239f0c67400dfe1ca4477ff8a68%26sysparm_catalog%3De0d08b13c3330100c8b837659bba8fb4%26sysparm_catalog_view%3Dcatalog_default).
 
 ### What information is  required for an account?
@@ -360,8 +360,7 @@ TBD, would like to see self service of service limit with some approval process.
 
 * [x] Operations has a strong preference for business level support on any
   product account
-* [x] Architecutre has a strong preference that all support cases be created
-  outside of product account
+* [x] Architecture encourages that support cases be created prior to production
 * [x] We will evaluate use of support as compared to cost. We may choose to
   remove support where it isn't useful if the risk of the additional overhead
   of changing support level in an account is acceptable (you need root to
