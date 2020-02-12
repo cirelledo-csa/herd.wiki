@@ -34,7 +34,7 @@ network
 
 ### Who manages a Non-Production account?
 
-* [x] Joint effort between Cloud services and product teams.
+* [x] Shared responsibility between Cloud services and product teams.
 
 ### What services run in a Non-Production account?
 
