@@ -1,127 +1,68 @@
 # Product Team Accounts in AWS
 Product Team Accounts support the production resources required to run a
-product. We start with development and create intermmediate accounts that
+product. We start with development and create intermmediate environments that
 allow us to promote development efforts to "production".
 
 # How do we promote development work to "production" aka product delivery?
 
-> tl;dr humans -> code repository <- automation -> resources
+* [x] tl;dr humans -> code repository <- automation -> resources
 
 ## Hun?! What does this even look like?!
-
-The picture below uses codecommit, codepipeline and cloudformation as examples
-of easy to use services that deliver products. It could be some other services
-that provide the same functionality of code repository, automation and resource
-deployment. This example delivers a product that runs as a lambda function, but it
-could be any collection of AWS services, eg 3 tiered product using application
-load balancer, container based middleware and database backend.
-
-![cross account deployment scheme](https://d2908q01vomqb2.cloudfront.net/7719a1c782a1ba91c031a682a0a2f8658209adbf/2017/05/08/CrossAccount-CI-CD.jpg)
 
 More details on [**secure cross account application delivery scheme**](https://aws.amazon.com/blogs/devops/aws-building-a-secure-cross-account-continuous-delivery-pipeline/)
 Another variation is this [**enterprise cicd**](https://aws-quickstart.s3.amazonaws.com/quickstart-trek10-serverless-enterprise-cicd/doc/serverless-cicd-for-the-enterprise-on-the-aws-cloud.pdf)
 
 ## What are the accounts we'll manage for product delivery?
 
-> TL;DR shared dev, build, test in support of dedicated Product accounts
+* [x] tl,;dr shared Non-Production and Product accounts per team 
 
-### What is a Dev account?
+### What is a Non-Production account?
 
-> * A single account shared by a product team used to develop their product(s).
-> * Product team has admin rights in dev accounts.
-> * With great power comes great responsibility!
-> * Pay attention to cost!
-> * Pay attention to security!
-> * Clean up after yourself!
-> * Pay attention to exclamation points!
-> * Having a hard time cleaning up? infrastructure as code is your friend.
-> * Not sure about what you're doing? ask for guidance. Ask your peers, Ask AWS.
-> * generally you should restrict access to your proof of concept efforts to our on prem
-    network
-> * Creating security group ingress 0.0.0.0/0? Don't do it!
-> * Don't know what something means? ask!
-> * A team usually starts with a dev account and supporting build/test/$product accounts are provided as needed by the cloud services teams.
-> * [ ] Do we really need dev per team? Can we have single dev account shared by all teams and products?
-> * [ ] Do we really need dev accounts? Can teams BYO/DIY dev?
+* [x] A single account shared by a product team used to develop their product(s).
+* Product team has admin rights in dev accounts.
+* With great power comes great responsibility!
+* Pay attention to cost!
+* Pay attention to security!
+* Clean up after yourself!
+* Pay attention to exclamation points!
+* Having a hard time cleaning up? infrastructure as code is your friend.
+* Not sure about what you're doing? ask for guidance. Ask your peers, Ask AWS.
+* generally you should restrict access to your proof of concept efforts to our on prem
+network
+* Creating security group ingress 0.0.0.0/0? Don't do it!
+* Don't know what something means? ask!
 
-### Who manages a Dev account?
+### Who manages a Non-Production account?
 
-> Joint effort between Cloud services and product teams.
+* [x] Joint effort between Cloud services and product teams.
 
-### What services run in a Dev account?
+### What services run in a Non-Production account?
 
-> Whatever is needed for Product teams to develop their Products.
+* [x] Whatever is needed for Product teams to develop their Products.
 
 ### How do we determine the services required to develop a Product?
 
-> Cloud services and product teams work together to determine spec
-
-### What is a Build account?
-
-> * build accounts host a product team's shared services to support deployment of their products
-to pre-production and production environments. Services that could run in build are:
-> * Devs have limited/read-only role in build accounts. Ops have admin role.
-> * [ ] Do we really need build per team? Can we have single build account shared by all teams and products?
-> * [ ] Do we really need build? Can we use something else to deploy product endpoints?
-
-### Who manages a Build account?
-
-> Cloud services Team
-
-### How do we determine the services required to build a Product?
-
-> Cloud services and product teams work together to determine spec
-
-### What services run in a Build account?
-
-* [**codepipeline**](https://docs.aws.amazon.com/codepipeline/latest/userguide/welcome.html)
-* [**codebuild**](https://docs.aws.amazon.com/codebuild/latest/userguide/welcome.html)
-* [**elastic container registry (ecr)**](https://aws.amazon.com/ecr/)
-* [**cloudwatch logging**](https://www.amazonaws.cn/en/cloudwatch/)
-* other services as required for product building in coordination with
-cloud services and product teams.
-
-### What is a Test account?
-
-> * A shared account that hosts all pre-production endpoints of a product team's product.
-> * Product and Operations team have limited/read-only role.
-> * Cross account role allows a build account to deploy and configure
-  pre-production resources in test.
-> * [ ] Do we really need test per product team? Can we have a shared test for all teams and and products ?
-> * [ ] Do we really need test? Can we use dev to run non prod?
-
-### Who manages a Test account?
-
-> Cloud services Teams
-
-### What services run in a Test account?
-
-Whatever is required to test a product
-
-### How do we determine the services required to test a Product?
-
-Cloud services and product teams work together to determine spec
+* [x] Cloud services and product teams work together to determine spec
 
 ### What is a Product account?
 
-> * Dedicated account for production endpoints of a product.
-> * Product and Operations team have limited/read-only role.
-> * Cross account role allows a build account to deploy and configure resources in
+* [x] Dedicated account for production endpoints of a product.
+* [x] Product and Operations team have limited/read-only role.
+* [x] Cross account role allows a build service to deploy and configure resources in
   Product accounts.
-> * [ ] Do we really need product accounts? Can we run all products in a shared account?
 
 ### Who creates cross account roles and how?
 
-> Cloud services and product teams work together to determine spec
+* [x] Cloud services and product teams work together to determine spec
 
 ### Who manages a Product account?
 
-> Cloud services team
+* [x] Cloud services team
 
 ### What services run in a Product account?
 
-Whatever is required of the product
+* [x] Whatever is required of the product
 
 ### How do we determine the services required to run a Product?
 
-> Cloud services and product teams work together to determine spec
+* [x] Cloud services and product teams work together to determine spec
