@@ -78,7 +78,7 @@ deployment of resources that create useful products. The alternative leads to po
 
 * [x] One type of account will be used to support product team's development
   efforts:
-[**non-production**](https://github.com/ucopacme/herd/wiki/production#what-is-a-dev-account) aka sandbox, poc, dev, test
+[**non-production**](https://github.com/ucopacme/herd/wiki/production#what-is-a-non-production-account) aka dev
 
 ## What is our multi-account strategy for hosting products in AWS?
 
