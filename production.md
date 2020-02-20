@@ -14,7 +14,7 @@ Another variation is this [**enterprise cicd**](https://aws-quickstart.s3.amazon
 
 ## What are the accounts we'll manage for product delivery?
 
-* [x] tl,;dr shared Non-Production and Product accounts per team 
+* [x] tl,;dr shared Non-Production per team and dedicated Product accounts per product 
 
 ### What is a Non-Production account?
 
