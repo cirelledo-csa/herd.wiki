@@ -20,7 +20,7 @@ Another variation is this [**enterprise cicd**](https://aws-quickstart.s3.amazon
 
 * [x] Production Data can never be hosted in a Non-Production Account.
 * [x] A single account shared by a product team used to develop their product(s).
-* Product team members have **ADMIN** rights in dev accounts!
+* [x] Product team members have **ADMIN** rights in dev accounts!
 * With great power comes great responsibility!
 * Pay attention to cost!
 * Pay attention to security!
