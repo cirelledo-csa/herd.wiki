@@ -18,8 +18,9 @@ Another variation is this [**enterprise cicd**](https://aws-quickstart.s3.amazon
 
 ### What is a Non-Production account?
 
+* [x] Production Data can never be hosted in a Non-Production Account.
 * [x] A single account shared by a product team used to develop their product(s).
-* Product team has admin rights in dev accounts.
+* Product team members have **ADMIN** rights in dev accounts!
 * With great power comes great responsibility!
 * Pay attention to cost!
 * Pay attention to security!
@@ -31,6 +32,7 @@ Another variation is this [**enterprise cicd**](https://aws-quickstart.s3.amazon
 network
 * Creating security group ingress 0.0.0.0/0? Don't do it!
 * Don't know what something means? ask!
+* This is a lot of shouting, how do we enforce this?!
 
 ### Who manages a Non-Production account?
 
@@ -46,10 +48,14 @@ network
 
 ### What is a Product account?
 
+* [x] Production Data can only be hosted in a Product Account.
 * [x] Dedicated account for production endpoints of a product.
 * [x] Product and Operations team have limited/read-only role.
 * [x] Cross account role allows a build service to deploy and configure resources in
   Product accounts.
+* [x] legacy products may require humans with elevated roles to operate
+  resources
+* [x] net new products should not require humans with elevated roles to operate
 
 ### Who creates cross account roles and how?
 

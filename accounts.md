@@ -151,16 +151,51 @@ TBD other logs from cloudwatch, app, s3, load balancer, waf, etc
 ### What is a Security Account?
 
 > An account maintained by the cloud services teams and dedicated to the security
-of all accounts in the org.
+of all accounts in the org. Security account(s) will need to be able to run
+native AWS security services and access security related resources in all
+accounts of our AWS organization. This may also require access for tools
+the security teams uses that may run outside AWS. 
 
-### What are the Security services?
 
+### What are (some of) the Security services?
+
+Generally anything listed under the Security, Identity, & Compliance set of
+services:  
+
+* Security, Identity, & Compliance
+* IAM
+* Resource Access Manager
+* Cognito
+* Secrets Manager
+* GuardDuty
+* Inspector
+* Amazon Macie
+* AWS Single Sign-On
+* Certificate Manager
+* Key Management Service
+* CloudHSM
+* Directory Service
+* WAF & Shield
+* AWS Firewall Manager
+* Artifact
+* Security Hub
+* Detective
+
+Here are some choices we'll start with:
+
+* [x] The security team can choose how to partition these services in different
+  accounts. eg IAM in a dedicated shared service account separate from the Security account.
+* [x] The security team may want to delegate some of these services, eg IAM or
+  KMS.
 * [x] Securely control access to AWS resources with [**IAM**](https://docs.aws.amazon.com/IAM/latest/UserGuide/introduction.html)
 * [x]  Continuously monitor for malicious activity and unauthorized behavior to protect our AWS accounts and workloads with [**guard duty**](https://aws.amazon.com/guardduty/)
 * [x] Analyze, investigate, and quickly identify root causes of potential
  security issues or suspicious activities with [**detective**](https://aws.amazon.com/detective/)
 * [ ]  TBD machine learning to automatically discover, classify, and protect sensitive data in AWS [**macie**](https://aws.amazon.com/macie/)
 * [x] Comprehensive view of our security state in AWS with [**security hub aggregation**](https://docs.aws.amazon.com/securityhub/latest/userguide/what-is-securityhub.html)
+* [x] Shared AWS resources within our AWS Organization with [**resource access manager**](https://aws.amazon.com/ram/)
+* [x] [** Web Application Firewall, Sheild and Firewall Manager **](https://docs.aws.amazon.com/waf/latest/developerguide/what-is-aws-waf.html)
+https://docs.aws.amazon.com/waf/latest/developerguide/what-is-aws-waf.html
 
 ### Will we have a dedicated Shared services account?
 
