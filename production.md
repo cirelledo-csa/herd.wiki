@@ -1,20 +1,25 @@
 # Product Team Accounts in AWS
-Product Team Accounts support the production resources required to run a
-product. We start with development and create intermmediate environments that
-allow us to promote development efforts to "production".
-
-# How do we promote development work to "production" aka product delivery?
-
-* [x] tl;dr humans -> code repository <- automation -> resources
-
-## Hun?! What does this even look like?!
-
-More details on [**secure cross account application delivery scheme**](https://aws.amazon.com/blogs/devops/aws-building-a-secure-cross-account-continuous-delivery-pipeline/)
-Another variation is this [**enterprise cicd**](https://aws-quickstart.s3.amazonaws.com/quickstart-trek10-serverless-enterprise-cicd/doc/serverless-cicd-for-the-enterprise-on-the-aws-cloud.pdf)
 
 ## What are the accounts we'll manage for product delivery?
 
-* [x] tl,;dr shared Non-Production per team and dedicated Product accounts per product 
+* [x] tl;dr shared Non-Production per team and dedicated Product accounts per product 
+* [x] Teams can request shared Non-Production accounts
+* [x] Teams can request the promotion of products from shared team accounts to production -
+  cloud services team will determine placement of products in accounts.
+  Consideration may include separation of cost, economies of scale, security, service requirements,
+  etc.
+
+## How do we promote development work to "production" aka product delivery?
+
+Teams create release candidates starting in shared team development accounts and create intermmediate environments that
+allow us to promote development efforts to "production".
+
+### Hun?! What does this even look like?!
+
+* [x] tl;dr humans -> code repository <- automation -> resources
+
+More details on [**secure cross account application delivery scheme**](https://aws.amazon.com/blogs/devops/aws-building-a-secure-cross-account-continuous-delivery-pipeline/)
+Another variation is this [**enterprise cicd**](https://aws-quickstart.s3.amazonaws.com/quickstart-trek10-serverless-enterprise-cicd/doc/serverless-cicd-for-the-enterprise-on-the-aws-cloud.pdf)
 
 ### What is a Non-Production account?
 
