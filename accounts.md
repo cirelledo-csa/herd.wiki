@@ -1,4 +1,4 @@
-# Amazon Web Services Accounts
+#. payment stream for an account Aermazon Web Services Accounts
 
 ## Why do we use AWS Accounts?
 
@@ -80,8 +80,7 @@ deployment of resources that create useful products. The alternative leads to po
 
 ## Will we support recharge?
 
- Never! Accounts are single payer, we will not support recharge to more than one
-payment stream for an account
+ Never! Accounts are single payer.
 
 ## What is our multi-account strategy for core services?
 

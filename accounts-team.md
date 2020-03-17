@@ -15,13 +15,12 @@ account strategy.
 
 ## Will we support recharge?
 
-* Never! Accounts are single payer, we will not support recharge to more than one
-payment stream for an account
+**Never!** Accounts are single payer.
 
 ### Who owns an account?
 
 No one! The organization owns all the accounts. Each account will have a
-principal. Think of this role as a steward rather than owner.
+principal. Think of this role as a steward rather than an owner.
 
 ### What are some features of Development accounts?
 
