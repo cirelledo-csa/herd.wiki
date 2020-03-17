@@ -1,13 +1,4 @@
-# Product Team Accounts in AWS
-
-## What are the accounts we'll manage for product delivery?
-
-* [x] tl;dr shared Non-Production per team and dedicated Product accounts per product 
-* [x] Teams can request shared Non-Production accounts
-* [x] Teams can request the promotion of products from shared team accounts to production -
-  cloud services team will determine placement of products in accounts.
-  Consideration may include separation of cost, economies of scale, security, service requirements,
-  etc.
+# Product delivery in AWS
 
 ## How do we promote development work to "production" aka product delivery?
 
