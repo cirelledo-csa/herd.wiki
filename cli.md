@@ -43,11 +43,25 @@ mfa_serial = arn:aws:iam::012345678901:mfa/$youriamuser
 
 ```
 
-test
+Here's how to execute commands on diff profiles:
 
 ```
 aws-vault exec This -- aws s3 ls
 aws-vault exec That -- aws s3 ls
+```
 
 
 ### parallelism
+
+to install on mac os x 
+
+```
+brew cask install parallel
+```
+
+here's an example of how to execute a cli command and store the results locally
+for any account profile that begin with acme:
+
+```
+mkdir /tmp/parallel && time for i in `av ls |grep ^acme | awk '{print $1}'`; do echo aws-vault  exec $i --   aws sts get-caller-identity ; done | parallel -j0 --result /tmp/parallel
+```
