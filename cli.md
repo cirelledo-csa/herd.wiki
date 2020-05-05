@@ -50,6 +50,12 @@ aws-vault exec This -- aws s3 ls
 aws-vault exec That -- aws s3 ls
 ```
 
+Here's how to bring up a browser using a profile:
+
+```
+aws-vault login This
+```
+
 
 ### parallelism
 
