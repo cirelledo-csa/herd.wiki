@@ -24,11 +24,13 @@ aws-vault add my-profile
 
 Then add to ~/.aws/config the profiles you need to assume:
 
+```
  [profile my-new-profile]
  mfa_serial=arn:aws:iam::111111111111:mfa/myuser
  parent_profile=ucop
  role_arn=arn:aws:iam::2222222222222:role/path/my-role
  source_profile=my-profile
+```
 
 ## Howto embiggen c9 instance
 
