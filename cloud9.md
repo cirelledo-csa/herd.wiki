@@ -19,17 +19,24 @@ source ~/.bashrc
 Add access keys
 
 ```
-aws-vault add my-profile
+aws-vault add user-profile
 ```
 
 Then add to ~/.aws/config the profiles you need to assume:
 
 ```
- [profile my-new-profile]
- mfa_serial=arn:aws:iam::111111111111:mfa/myuser
- parent_profile=ucop
+ [profile my-role-profile]
+ mfa_serial=arn:aws:iam::111111111111:mfa/user-profile
+ parent_profile=user-profile
  role_arn=arn:aws:iam::2222222222222:role/path/my-role
- source_profile=my-profile
+ source_profile=user-profile
+```
+
+Now try assuming a role"
+
+```
+aws-vault exec my-role-profile
+aws sts get-caller-identity
 ```
 
 ## Howto embiggen c9 instance
