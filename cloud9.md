@@ -1,4 +1,21 @@
 # cloud9
+## Creating an env
+
+* get into console and open the cloud9 service in us-west-2
+* create an environment
+* choose a name
+* give it a description
+* Choose ubuntu if you want an env that mimics automation environment
+* choose a size (hint if you need to compile a lot and find yourself waiting,
+  t3.medium, otherwise default size is fine)
+* Use default settings mostly unless you know what you're doing.
+* Fire away
+
+
+Hints:
+use vim mode in c9 editor
+More details on cool things to do in c9...
+
 
 ## Howto assume roles for cross account access
 
