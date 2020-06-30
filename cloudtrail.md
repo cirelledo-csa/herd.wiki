@@ -1,4 +1,4 @@
-#Cloudtrail
+# Cloudtrail
 
 Clodutrail records api events. useful for auditing, debugging, situational
 awareness, etc.
