@@ -71,3 +71,50 @@ for any account profile that begin with acme:
 ```
 mkdir /tmp/parallel && time for i in `av ls |grep ^acme | awk '{print $1}'`; do echo aws-vault  exec $i --   aws sts get-caller-identity ; done | parallel -j0 --result /tmp/parallel
 ```
+
+## ZSH
+
+### [ohmyzsh](https://ohmyz.sh/)
+
+#### install
+
+```
+sh -c "$(curl -fsSL https://raw.github.com/ohmyzsh/ohmyzsh/master/tools/install.sh)"
+```
+
+#### plugins
+
+you can install aws-vault [plugin](https://github.com/blimmer/zsh-aws-vault)
+
+you can add plugins to ~/.zshrc, eg:
+
+```
+ 79 plugins=(
+ 80     git
+ 81     # aws-vault-zsh-plugin
+ 82     zsh-aws-vault
+ 83 )
+ ```
+
+ You'll need to source to see changes take effect:
+
+ ```
+ source ~/.zshrc
+ ```
+
+#### themes
+
+There are many diff themes you view
+[here](https://github.com/ohmyzsh/ohmyzsh/wiki/Themes)
+
+You can set theme by adding to ~/.zshrc
+
+```
+ZSH_THEME="agnoster-cust"
+```
+
+You can clone your own theme and customize to your liking:
+
+```
+cp -a  ~/.oh-my-zsh/themes/agnoster.zsh-theme   ~/.oh-my-zsh/themes/agnoster-cust.zsh-theme
+```
