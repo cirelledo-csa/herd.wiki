@@ -89,14 +89,13 @@ you can install aws-vault [plugin](https://github.com/blimmer/zsh-aws-vault)
 you can add plugins to ~/.zshrc, eg:
 
 ```
- 79 plugins=(
- 80     git
- 81     # aws-vault-zsh-plugin
- 82     zsh-aws-vault
- 83 )
- ```
+plugins=(
+git
+zsh-aws-vault
+)
+```
 
- You'll need to source to see changes take effect:
+You'll need to source ~/.zshrc to see changes take effect:
 
  ```
  source ~/.zshrc
