@@ -84,9 +84,28 @@ sh -c "$(curl -fsSL https://raw.github.com/ohmyzsh/ohmyzsh/master/tools/install.
 
 #### plugins
 
+zsh-aws-vault plugin has some helpful functions:
+
+
+| Alias | Expression                                 |
+|-------|--------------------------------------------|
+| av    | aws-vault                                  |
+| ave   | aws-vault exec                             |
+| avl   | aws-vault login                            |
+| avll  | aws-vault login -s                         |
+| avli  | aws-vault login in private browsing window |
+| avs   | aws-vault server                           |
+| avsh  | aws-vault exec $1 -- zsh                   |
+| avp   | list aws config / role ARNs                |
+
 you can install aws-vault [plugin](https://github.com/blimmer/zsh-aws-vault)
 
-you can add plugins to ~/.zshrc, eg:
+```
+cd ~/.oh-my-zsh/custom/plugins (you may have to create the folder)
+git clone https://github.com/blimmer/zsh-aws-vault.git
+```
+
+you can add plugins to ~/.zshrc plugin section, eg:
 
 ```
 plugins=(
@@ -100,6 +119,7 @@ You'll need to source ~/.zshrc to see changes take effect:
  ```
  source ~/.zshrc
  ```
+
 
 #### themes
 
@@ -116,4 +136,22 @@ You can clone your own theme and customize to your liking:
 
 ```
 cp -a  ~/.oh-my-zsh/themes/agnoster.zsh-theme   ~/.oh-my-zsh/themes/agnoster-cust.zsh-theme
+```
+
+```
+prompt_aws_vault() {
+local vault_segment
+vault_segment="`prompt_aws_vault_segment`"
+[[ $vault_segment != '' ]] && prompt_segment black red "$vault_segment"
+}
+
+build_prompt() {
+RETVAL=$?
+prompt_status
+prompt_virtualenv
+prompt_aws_vault
+prompt_dir
+prompt_git
+prompt_end
+}
 ```
