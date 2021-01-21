@@ -1,12 +1,16 @@
-# AWS cli
+# [aws-vault](https://github.com/99designs/aws-vault)
 
 ## MFA considerations
 
 Generally we encourage the enforcement of mfa for human access to aws. This can
 create some issues for programmatic access
 
+## Install
+to install on linux 
 
-### [aws-vault](https://github.com/99designs/aws-vault)
+```
+brew install aws-vault
+```
 
 to install on mac os x 
 
