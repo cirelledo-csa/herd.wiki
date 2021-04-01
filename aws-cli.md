@@ -10,6 +10,9 @@ create some issues for programmatic access
 ## Install
 
 ```
+which brew
+# if you don't have brew install it with:
+# /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrewinstall/HEAD/install.sh)"
 brew install awscli
 ```
 
@@ -19,16 +22,16 @@ You may have to clobber aws cli binary installed by other methods with
 brew link --overwrite  awscli
 ```
 
-check with
+check if aws cli is installed with
 
 ```
-wpyjhich aws
+which aws
 aws --version
 ```
 
 ## SSO and cli
 
-NOTE: use have to use the newer >= 2 version of aws cli
+NOTE: you have to use the newer >= 2 version of aws cli for sso
 
 ```
 aws --version
