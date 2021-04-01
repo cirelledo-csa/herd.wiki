@@ -1,54 +1,98 @@
 # GIT
 For the love of everything holy and dear please write code and store it in git.
-Git is our default revision control system. github could be our default git
-service provider.
+Git is our default revision control system. github can be considered a default
+git service provider.
 
 * [cheat sheet](https://services.github.com/on-demand/downloads/github-git-cheat-sheet/)
 
-NOTE: You may have a pre-installed version of git. You an install GIT with:
+NOTE: You may have a pre-installed version of git. You can install GIT with:
 
-      - brew install git 
+```
+brew install git 
+```
+
 ## GitHub
 
 We use GitHub as a central git repository to store code. This is free public git
-service, outside of UCOP. We have a GitHub organization called ucopacme that
-has various git repos for different projects.
+service, outside of UCOP.
 
-Some repos are private but do NOT trust in the privacy of the repo to provide
-security - keep all sensitive data in a secure location outside of git or your
+repos can be private but do NOT trust in the privacy of the repo to provide
+security - keep all sensitive data in a secure location outside of git and your
 local compute environment, eg secrets manager.
 
 Each user must create a personal GitHub account:
 
  * Go to Github.com and create one.
- * Your personal GitHub account will be granted access to UCOP GitHub repositories  in the ucopacme organization for the projects/teams you are working on.
+ * Your personal GitHub account will be granted access to repositories in the for the projects/teams you are working on.
    
 ### ssh access keys
 
-      - To create a key-pair, in a terminal type:   ssh-keygen  
-      - Go to your personal GitHub site, click on your icon in the top right corner, select settings.. when the page opens. 
-        Look to the left for SSH and GPG keys. Add your PUBLIC SSH key there. 
-      - define a place on your filesystem you want to store all your GitHub repositories
-          a) example: ~/github/$yourgithubusername/ucopacme/
-          b) all GitHub repos will be cloned under the above directory structure
-      -  clone the Repo needed for Cloud Custodian:
-          a) git clone git@github.com:ucopacme/herd.git . (in your desired location above)
+Create a key-pair:   
+
+```
+ssh-keygen  
+```
+
+Go to your personal GitHub site:
+
+ * click on your GitHub user icon in the top right corner
+ * select settings and look to the left for SSH and GPG keys
+ * add your PUBLIC SSH key (hint look for a file in ~/.ssh/yourpublickey that
+   was created with ssh-keygen
+
+### Directory Structure
+It's helpful to define a place on your filesystem to store all your GitHub
+repositories, eg ~/github/$yourgithubusername/yourorganization/. This is a
+matter of preference and how you like to organize things for your work. You can  
+clone the repositories you work on under the directory structure you choose.
+
+### Forking
+You should create a fork of any organization repository you're working on. There's a fork
+button on git repositories. You will work on your forked version of a
+repository and make pull requests against the organization repository
+
+### Cloning
+
+```
+git clone git@github.com:yourgithubuser/somerepo.git  ~/github/$yourgithubusername/yourorganization/
+```
+
+### Topic branches
+
+create topic branches for the work you are doing
+
+```
+git checkout master
+git checkout -b mytask
+# write code, test, fail, fix, rinse and repeat until done
+git status -u all .
+git commit -m "fixes worl hunger" world-hunger.sh
+git push
+```
+
+### Pull Request
+
+You can do this in the console but it's so much easier to do via cli...
 
 
 ### Additional GitHub software:
 
- Install GH CLI utility  - wil allow you to integrate with the GitHub website
- via cli instead of using a browser.
+ gh CLI utility integrates with the GitHub website programatically instead of
+ using a browser.
 
 
-      - Install:   brew install gh
+```
+brew install gh
+```
  
  PRO TIP: create aliases for these commands in your ~/\.bashrc or ~/\.zshrc like the following: 
 
-  You now just type pr <enter> and it reminds you of the syntax needed to do the job.
+ You now just type pr <enter> and it reminds you of the syntax needed to do the job.
 
 
-      -   alias  pr="echo gh pr create --title '   '   --body '    '"
+```
+ alias  pr="echo gh pr create --title '   '   --body '    '"
+```
 
   Common GH commands to use:
 
