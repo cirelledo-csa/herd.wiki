@@ -1,8 +1,7 @@
 # cloud9
 ## Creating an env
 
-* get into console and open the cloud9 service in us-west-2
-* create an environment
+* get into console and [create](https://us-west-2.console.aws.amazon.com/cloud9/home/create) a cloud9 environment
 * choose a name
 * give it a description
 * Choose ubuntu if you want an env that mimics automation environment
@@ -11,11 +10,9 @@
 * Use default settings mostly unless you know what you're doing.
 * Fire away
 
-
 Hints:
 use vim mode in c9 editor
 More details on cool things to do in c9...
-
 
 ## Howto assume roles for cross account access
 
