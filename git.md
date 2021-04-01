@@ -41,20 +41,48 @@ Go to your personal GitHub site:
    was created with ssh-keygen
 
 ### Directory Structure
+
 It's helpful to define a place on your filesystem to store all your GitHub
-repositories, eg ~/github/$yourgithubusername/yourorganization/. This is a
-matter of preference and how you like to organize things for your work. You can  
-clone the repositories you work on under the directory structure you choose.
+repositories, eg ~/github/$yourgithubusername/. This is a personnal preference
+and you should organize where you store local versions of repositories that
+best suit the way you work. You should clone repositories you work on under the
+directory structure you choose.
 
 ### Forking
-You should create a fork of any organization repository you're working on. There's a fork
-button on git repositories. You will work on your forked version of a
-repository and make pull requests against the organization repository
+
+You should create a fork of any organization repository you're working on.
+There's a fork button on git repositories. You should work on your forked
+version of an organization repository and make pull requests against the
+organization repository.
 
 ### Cloning
 
 ```
-git clone git@github.com:yourgithubuser/somerepo.git  ~/github/$yourgithubusername/yourorganization/
+git clone git@github.com:yourgithubuser/somerepo.git  ~/github/$yourgithubusername/
+cd  ~/github/$yourgithubusername/
+```
+
+### Remotes
+
+When working on forked versions of an organization repository you may want to
+have the original repository set as a remote
+
+```
+git remote add mainRepo git@github.com:yourorganization/somerepo.git
+```
+
+This way you can fetch and merge the official organization repository into your
+local forked version. You can fetch the official organization repo with:
+
+```
+git fetch mainRepo
+```
+
+You can merge the master branch of official organization repository into the 
+current branch of your local forked version.
+
+```
+git merge mainRepo/master 
 ```
 
 ### Topic branches
