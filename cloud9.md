@@ -1,5 +1,11 @@
 # cloud9
-## Creating an env
+
+AWS [cloud9](https://aws.amazon.com/cloud9/) is a cloud based integrated
+development environment (IDE). IDE's are a matter of personal preference and we
+are describing here how it can be used to bootstrap a development environment
+for programmatic access to AWS.
+
+## Creating a cloud9 env
 
 * get into console and [create](https://us-west-2.console.aws.amazon.com/cloud9/home/create) a cloud9 environment
 * choose a name
@@ -14,6 +20,12 @@ Hints:
 use vim mode in c9 editor
 More details on cool things to do in c9...
 
+NOTES: the role used to create cloud9 is used to create an instance role that is
+attached to cloud9 instances. This is what allows the instance to assume the
+same permissions you have when logged into the AWS console. It also means you
+have to continue to use the same role to access cloud9 environmentas as you
+used to create a cloud9 environment with.
+
 ## Howto assume roles for cross account access
 
 Install latest aws-vault
@@ -23,6 +35,7 @@ Install latest aws-vault
 sudo curl -L -o /usr/local/bin/aws-vault https://github.com/99designs/aws-vault/releases/download/v5.4.4/aws-vault-linux-amd64
 sudo chmod 755 /usr/local/bin/aws-vault
 ```
+
 Add the following to your ~/.bashrc:
 
 ```
@@ -33,7 +46,7 @@ source ~/.bashrc
 Add access keys
 
 ```
-aws-vault add user-profile
+aws-vault add $user-profile
 ```
 
 Then add to ~/.aws/config the profiles you need to assume:
