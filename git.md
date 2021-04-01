@@ -93,14 +93,13 @@ git checkout master
 git checkout -b mytask
 # write code, test, fail, fix, rinse and repeat until done
 git status -u all .
-git commit -m "fixes worl hunger" world-hunger.sh
+git commit -m "fixes whirled peas" world-peace.sh
 git push
 ```
 
 ### Pull Request
 
 You can do this in the console but it's so much easier to do via cli...
-
 
 ### Additional GitHub software:
 
