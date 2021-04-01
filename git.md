@@ -14,16 +14,15 @@ brew install git
 ## GitHub
 
 We use GitHub as a central git repository to store code. This is free public git
-service, outside of UCOP.
+service.
 
-repos can be private but do NOT trust in the privacy of the repo to provide
-security - keep all sensitive data in a secure location outside of git and your
-local compute environment, eg secrets manager.
+NOTE: GitHub repositories can be public or private but do NOT trust in the privacy of
+a repo to provide security - keep all sensitive data in a secure location
+outside of git and your local compute environment, eg secrets manager.
 
-Each user must create a personal GitHub account:
-
- * Go to Github.com and create one.
- * Your personal GitHub account will be granted access to repositories in the for the projects/teams you are working on.
+Each user must create a personal GitHub [account](https://github.com/join). Your
+personal GitHub account will be granted access to repositories for the
+projects/teams you are working on.
    
 ### ssh access keys
 
