@@ -3,9 +3,9 @@ For the love of everything holy and dear please write code and store it in git.
 Git is our default revision control system. github can be considered a default
 git service provider.
 
-* [cheat sheet](https://services.github.com/on-demand/downloads/github-git-cheat-sheet/)
+## Install
 
-NOTE: You may have a pre-installed version of git. You can install GIT with:
+You may have a pre-installed version of git. You can install git with:
 
 ```
 brew install git 
@@ -135,3 +135,5 @@ brew install gh
           a) gh pr status
       - To Comment on Pull Request
           a) gh issue comment 10 —body “It is 5 oclock somewhere”        
+
+## [cheat sheet](https://services.github.com/on-demand/downloads/github-git-cheat-sheet/)
