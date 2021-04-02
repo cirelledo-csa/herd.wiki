@@ -11,6 +11,7 @@ You may have a pre-installed version of git. You can install git with:
 brew install git 
 ```
 
+
 ## GitHub
 
 We use GitHub as a central git repository to store code. This is free public git
@@ -24,6 +25,18 @@ Each user must create a personal GitHub [account](https://github.com/join). Your
 personal GitHub account will be granted access to repositories for the
 projects/teams you are working on.
    
+### Configuration
+
+make sure git is configured with your identity:
+
+  ```
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+  ```
+
+Also make sure your identity in github is the same as above so that if you use
+github via browser your commits will have the same identity.
+
 ### ssh access keys
 
 Create a key-pair:   
@@ -38,6 +51,7 @@ Go to your personal GitHub site:
  * select settings and look to the left for SSH and GPG keys
  * add your PUBLIC SSH key (hint look for a file in ~/.ssh/yourpublickey that
    was created with ssh-keygen
+
 
 ### Directory Structure
 
