@@ -58,7 +58,7 @@ preferred solution.
 
 ### We are well architected
 All products should make use of an initial and periodic  [Well Architected
-  Guide](https://github.com/ucopacme/herd/wiki/architecture)
+  Guide](https://github.com/cirelledo-csa/herd/wiki/architecture)
 
 ### We are excellent
 

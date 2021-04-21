@@ -20,31 +20,31 @@ Please follow links below for more detail on each subject.
 
 ## Intro, why use AWS accounts?
 
-> We've got a plan for that [**here**](https://github.com/ucopacme/herd/wiki/accounts#why-do-we-use-aws-accounts)
+> We've got a plan for that [**here**](https://github.com/cirelledo-csa/herd/wiki/accounts#why-do-we-use-aws-accounts)
 
 ## What is our multi-account strategy for product teams?
 
-> We've got a plan for that [**here**](https://github.com/ucopacme/herd/wiki/production#product-team-accounts-in-aws)
+> We've got a plan for that [**here**](https://github.com/cirelledo-csa/herd/wiki/production#product-team-accounts-in-aws)
 
 ## What is our multi-account strategy for core services?
 
-> We've got a plan for that [**here**](https://github.com/ucopacme/herd/wiki/accounts#what-do-our-core-services-look-like)
+> We've got a plan for that [**here**](https://github.com/cirelledo-csa/herd/wiki/accounts#what-do-our-core-services-look-like)
 
 ## How will we use AWS Organizations Service to manage our multi-account strategy?
 
-> We've got a plan for that [**here**]( https://github.com/ucopacme/herd/wiki/org#aws-organizations-service)
+> We've got a plan for that [**here**]( https://github.com/cirelledo-csa/herd/wiki/org#aws-organizations-service)
 
 ## What are the default scp and in which OU will they be deployed?
 
-> We've got a plan for that [**here**](https://github.com/ucopacme/herd/wiki/scp)
+> We've got a plan for that [**here**](https://github.com/cirelledo-csa/herd/wiki/scp)
 
 ## What organization integrated services will we use?
 
-> We've got a plan for that [**here**](https://github.com/ucopacme/herd/wiki/org#which-organization-integrated-services-will-we-use)
+> We've got a plan for that [**here**](https://github.com/cirelledo-csa/herd/wiki/org#which-organization-integrated-services-will-we-use)
 
 ## What support levels will we use?
 
-> We've got a plan for that [**here**](https://github.com/ucopacme/herd/wiki/accounts#support)
+> We've got a plan for that [**here**](https://github.com/cirelledo-csa/herd/wiki/accounts#support)
 
 ## How will this document be managed?
 

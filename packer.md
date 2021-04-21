@@ -4,7 +4,7 @@ Packer is an automation tool that builds images. Written in go and able to
 create a wide variety of virtual images including AWS amis. Packer uses
 templates to build machine images.
 
-  * [packer binaries](https://github.com/ucopacme/herd/wiki/packer)
+  * [packer binaries](https://github.com/cirelledo-csa/herd/wiki/packer)
   * install packer:
 
     ```

@@ -20,20 +20,20 @@ owner.
 
 ## How will our cloud strategy be enforced?
 
-* With automation using something like [**this**](https://github.com/ucopacme/herd/wiki/control-tower)
+* With automation using something like [**this**](https://github.com/cirelledo-csa/herd/wiki/control-tower)
 * Through standard request [**process**](https://ucop.service-now.com/nav_to.do?uri=%2Fcom.glideapp.servicecatalog_cat_item_view.do%3Fv%3D1%26sysparm_id%3D3c42453713a480503878dbf18144b072%26sysparm_link_parent%3D2ffeb239f0c67400dfe1ca4477ff8a68%26sysparm_catalog%3De0d08b13c3330100c8b837659bba8fb4%26sysparm_catalog_view%3Dcatalog_default).
 
-## Will our account strategy be consistent with [**Well architected framework**](https://github.com/ucopacme/herd/wiki/architecture)?
+## Will our account strategy be consistent with [**Well architected framework**](https://github.com/cirelledo-csa/herd/wiki/architecture)?
 
 * Yes
 
-## Will this document be consistent with our [**Cloud Strategy Document**](https://github.com/ucopacme/herd/wiki/csd)?
+## Will this document be consistent with our [**Cloud Strategy Document**](https://github.com/cirelledo-csa/herd/wiki/csd)?
 
 * Yes
 
-## Will our cloud strategy be consistent with [**Control Tower**](https://github.com/ucopacme/herd/wiki/csd)?
+## Will our cloud strategy be consistent with [**Control Tower**](https://github.com/cirelledo-csa/herd/wiki/csd)?
 
-* Yes by adopting the use of Control Tower [**ASAP**](https://github.com/ucopacme/herd/wiki/control-tower)
+* Yes by adopting the use of Control Tower [**ASAP**](https://github.com/cirelledo-csa/herd/wiki/control-tower)
 
 ## What is the exception process?
 
@@ -76,7 +76,7 @@ deployment of resources that create useful products. The alternative leads to po
 
 ## What is our multi-account strategy for product teams and their products?
 
-[**development and production**](https://github.com/ucopacme/herd/wiki/accounts-team)
+[**development and production**](https://github.com/cirelledo-csa/herd/wiki/accounts-team)
 
 ## Will we support recharge?
 
@@ -84,4 +84,4 @@ deployment of resources that create useful products. The alternative leads to po
 
 ## What is our multi-account strategy for core services?
 
-Shared core service [**accounts**](https://github.com/ucopacme/herd/wiki/accounts-core)
+Shared core service [**accounts**](https://github.com/cirelledo-csa/herd/wiki/accounts-core)

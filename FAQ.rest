@@ -21,23 +21,23 @@ How do we incorporate recommendations, feature requests, requirements, criticism
     
     * use github issues_ 
 
-      .. _issues: https://github.com/ucopacme/herd/issues
+      .. _issues: https://github.com/cirelledo-csa/herd/issues
 
 How do we track, prioritize and work on issues?
 
     * use github projects_ 
 
-      .. _projects: https://github.com/ucopacme/herd/projects
+      .. _projects: https://github.com/cirelledo-csa/herd/projects
 
 How do we control what code is incorporated into our cloud first code base?
 
     * use github PullRequests_
 
-      .. _PullRequests: https://github.com/ucopacme/herd/pulls
+      .. _PullRequests: https://github.com/cirelledo-csa/herd/pulls
 
 How do we document our evolving cloud first practices?
 
     * use github wiki_
 
-      .. _wiki: https://github.com/ucopacme/herd/wiki
+      .. _wiki: https://github.com/cirelledo-csa/herd/wiki
 

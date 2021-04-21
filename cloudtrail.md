@@ -3,7 +3,7 @@
 Clodutrail records api events. useful for auditing, debugging, situational
 awareness, etc.
 
-Best model is to use an [organizational cloudtrail](https://github.com/ucopacme/aws-org-lib) that ships to a  centralized
+Best model is to use an [organizational cloudtrail](https://github.com/cirelledo-csa/aws-org-lib) that ships to a  centralized
 bucket in a dedicated logging/audit account. 
 
 ## finding stuff in cloudtrail

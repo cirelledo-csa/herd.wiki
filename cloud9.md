@@ -85,7 +85,10 @@ aws ec2 describe-volumes --volume-ids $VOLUMEID
 # figure out which disk you want to embiggen, here's an example using ubuntu c9 instance
 
 sudo growpart /dev/nvme0n1 1
+#ext filesystem
 sudo resize2fs /dev/nvme0n1p1
+#xfs filesystem
+sudo xfs_growfs /
 ```
 
 ## How to simulate codebuild

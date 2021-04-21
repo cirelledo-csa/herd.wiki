@@ -27,12 +27,12 @@ How we use the AWS Organizations service to manage our AWS multi-account strateg
 ## What services do the Cloud Services Teams Provide to manage our EDP organization?
 
 > Core Services in support of Development and Product accounts:
-> * [**Logging**](https://github.com/ucopacme/herd/wiki/accounts#what-is-a-log-archive-account)
-> * [**Network**](https://github.com/ucopacme/herd/wiki/accounts#what-is-a-network-account)
-> * [**Organization**](https://github.com/ucopacme/herd/wiki/accounts#what-is-an-organization-master-account)
-> * [**Product Delivery (Build)**](https://github.com/ucopacme/herd/wiki/production#what-is-a-build-account)
-> * [**Security**](https://github.com/ucopacme/herd/wiki/accounts#what-is-a-security-account)
-> * [**Shared Services**](https://github.com/ucopacme/herd/wiki/accounts#what-is-a-shared-services-account)
+> * [**Logging**](https://github.com/cirelledo-csa/herd/wiki/accounts#what-is-a-log-archive-account)
+> * [**Network**](https://github.com/cirelledo-csa/herd/wiki/accounts#what-is-a-network-account)
+> * [**Organization**](https://github.com/cirelledo-csa/herd/wiki/accounts#what-is-an-organization-master-account)
+> * [**Product Delivery (Build)**](https://github.com/cirelledo-csa/herd/wiki/production#what-is-a-build-account)
+> * [**Security**](https://github.com/cirelledo-csa/herd/wiki/accounts#what-is-a-security-account)
+> * [**Shared Services**](https://github.com/cirelledo-csa/herd/wiki/accounts#what-is-a-shared-services-account)
 
 ### Will we run a secondary low cost "test" organization to test out organization features, scp, etc, in isolation from our primary EDP org? 
 
@@ -113,7 +113,7 @@ then in our EDP Org following a dev, test, prod sequence.
 
 ## What are the scp?
 
-> We have a plan for that [**here**](https://github.com/ucopacme/herd/wiki/scp).
+> We have a plan for that [**here**](https://github.com/cirelledo-csa/herd/wiki/scp).
 
 ## How do we decide if/how/what to modify scp?
 
@@ -135,7 +135,7 @@ These are the services we should implement at the organization level
 > * Enable governance, compliance, and operational and risk auditing of our AWS accounts with [**AWS Cloud Trail and Organizations Service**](https://docs.aws.amazon.com/organizations/latest/userguide/services-that-can-integrate-ct.html)
 > * [**sharing**](https://docs.aws.amazon.com/AmazonCloudWatch/latest/events/CloudWatchEvents-CrossAccountEventDelivery.html) CloudWatch Events across all accounts in our organization
 > * Organization-wide view of our compliance status with [**AWS config Service**](https://docs.aws.amazon.com/organizations/latest/userguide/services-that-can-integrate-config.html)
-> * Enforce compliance regulations on all of our AWS accounts with [**AWS Control Tower Service**](https://github.com/ucopacme/herd/wiki/control-tower)
+> * Enforce compliance regulations on all of our AWS accounts with [**AWS Control Tower Service**](https://github.com/cirelledo-csa/herd/wiki/control-tower)
 > * Single sign-on services for all of our accounts and cloud applications with [**AWS SSO**](https://docs.aws.amazon.com/organizations/latest/userguide/services-that-can-integrate-peregrine.html)
 > * Visibility and control of our virtual machine resources with [**AWS Systems Manager**](https://docs.aws.amazon.com/organizations/latest/userguide/services-that-can-integrate-systems-manager.html)
 > * Standardize tags across resources in your organization's accounts with [**Tag Policies**](https://docs.aws.amazon.com/organizations/latest/userguide/orgs_integrate_services-tag-policies.html)

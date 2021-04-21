@@ -79,20 +79,20 @@ pip install molecule
 #### Initialize
 
 ```
-molecule init role -r ucopacme.your-incredible-role -d docker
+molecule init role -r cirelledo-csa.your-incredible-role -d docker
 ```
 
 #### Test
 
 ```
-cd ucopacme.your-incredible-role
+cd cirelledo-csa.your-incredible-role
 molecule converge
 ```
 
 #### Local Development
 
 ```
-cd ucopacme.your-incredible-role
+cd cirelledo-csa.your-incredible-role
 molecule converge
 #hack
 molecule converge

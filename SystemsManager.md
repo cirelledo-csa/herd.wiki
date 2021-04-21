@@ -98,7 +98,7 @@ ssm agent comes pre-installed on [amazon linux](https://aws.amazon.com/amazon-li
 
 Here's a way to install Systems Manager on legacy linux systems:
 
-[ansible role](https://github.com/ucopacme/ansible-aws-ssm/tree/master/ucopacme.aws-ssm-agent)
+[ansible role](https://github.com/cirelledo-csa/ansible-aws-ssm/tree/master/cirelledo-csa.aws-ssm-agent)
 
 ### list online instances:
 

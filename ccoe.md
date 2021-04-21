@@ -40,7 +40,7 @@ can scale skills through others
 ## Step 2: Secure some quick wins
 
 migrate 3 products with cooperative owners. Ensure that the solutions are [well
-architected](https://github.com/ucopacme/herd/wiki/architecture)
+architected](https://github.com/cirelledo-csa/herd/wiki/architecture)
 
 * automated
 * repeatable

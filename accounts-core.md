@@ -14,7 +14,7 @@ below FAQS for details of what each core service provides.
 
 ### What products and services do the cloud services teams provide?
 
-* [**these**](https://github.com/ucopacme/herd/wiki/org#what-services-does-the-cloud-services-team-provide-to-manage-our-edp-organization)
+* [**these**](https://github.com/cirelledo-csa/herd/wiki/org#what-services-does-the-cloud-services-team-provide-to-manage-our-edp-organization)
 
 ### What do our core services look like? Something like this:
 
@@ -108,7 +108,7 @@ https://docs.aws.amazon.com/waf/latest/developerguide/what-is-aws-waf.html
 
 ## Will we use AWS Organizations Service to manage our multi-account strategy?
 
-* Yes. We have a plan for that [**here**](https://github.com/ucopacme/herd/wiki/org)
+* Yes. We have a plan for that [**here**](https://github.com/cirelledo-csa/herd/wiki/org)
 
 ### How and when will we create accounts?
 
@@ -263,7 +263,7 @@ A useful service or application
 
 * [ ] Well architected products require a move away from manual operation to
 automation which will require a change in the way we operate. This is the
-[**way**](https://github.com/ucopacme/herd/wiki/production)
+[**way**](https://github.com/cirelledo-csa/herd/wiki/production)
 
 **NOTE** this won't happen overnight but it's a set of habits we should adopt
 over time. Sooner rather than later.
