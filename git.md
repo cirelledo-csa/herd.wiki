@@ -30,7 +30,7 @@ projects/teams you are working on.
 make sure git is configured with your identity:
 
   ```
-  git config --global user.email "you@example.com"
+  git config --global user.email "your.name@example.com"
   git config --global user.name "Your Name"
   ```
 
@@ -60,6 +60,42 @@ repositories, eg ~/github/$yourgithubusername/. This is a personnal preference
 and you should organize where you store local versions of repositories that
 best suit the way you work. You should clone repositories you work on under the
 directory structure you choose.
+
+### Gitflow Workflow
+Gitflow Workflow is a continuous software development framework for managing
+ projects by defining a strict branching model designed around project
+releases.  Different branches have specific roles to define who, how and when
+project artifacts should be deployed.  In addition to feature branches, it uses
+individual "topic" branches for preparing, maintaining, and recording releases.
+Topic branches are worked on until there is content to be merged into one of
+the static defined branches via a pull request, aka PR.  Benefits of this
+"Feature Branch Workflow include: isolated experiments and more efficient
+collaboration.
+
+![flow chart](images/gitflowchart.png)
+
+
+### Branch Structure
+
+#### Release branches (aka dev)
+A pull request is created by a developer from a feature or bugfix branch to
+merge code to a release branch. Usually, the pull request is created during
+release time when a bug needs to be fixed in the release branch. The pull
+request is merged by a technical lead.
+
+#### master branch:
+A pull request is created by a technical lead or developer from the release
+branch to merge code to the master branch. Usually, the pull request is
+created during release time when the code is ready for deployment. The pull
+request is merged by the next-level person or the technical lead who created it.
+
+#### hotfix branch:
+A pull request is created by developers from their respective bugfix branches
+to merge code to both the master and release branches. Usually, a pull request
+is created to provide a critical fix in deployed code. The pull request is
+merged by a reviewer. In most cases, a reviewer is a technical lead. This merge
+request should be reviewed with more care as it will directly merge code to the
+master branch.
 
 ### Forking
 
@@ -114,6 +150,17 @@ git push
 ### Pull Request
 
 You can do this in the console but it's so much easier to do via cli...
+
+Note:  Although it is possible to skip pull requests and push code directly to
+branches, pull requests shouldn’t be avoided as they provide better quality and
+stability for code.  Benefits of pull requests include:
+
+* Collaborative platform to discuss potential modifications to the code.
+* Improve code quality.
+* Simplify the process of receiving feedback from the reviewer.
+* Address feedback easily in-line near the relevant code.
+* Provide better stability for the code.
+
 
 ### Additional GitHub software:
 
