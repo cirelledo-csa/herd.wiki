@@ -72,7 +72,7 @@ the static defined branches via a pull request, aka PR.  Benefits of this
 "Feature Branch Workflow include: isolated experiments and more efficient
 collaboration.
 
-![flow chart](images/gitflowchart.png)
+![flow chart](images/gitflow.png)
 
 
 ### Branch Structure
